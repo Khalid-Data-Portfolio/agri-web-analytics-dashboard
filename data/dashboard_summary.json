@@ -1,0 +1,7318 @@
+{
+  "generated_at": "2026-06-15",
+  "source_note": "Synthetic privacy-safe web analytics modeled after public GA4-style event data. No client records, IP addresses, emails, or real images are included.",
+  "metrics": {
+    "visits": 42730,
+    "interactions": 38269,
+    "users": 1250,
+    "diagnoses": 2504,
+    "diagnosis_success_rate": 0.7176517571884984
+  },
+  "pages": [
+    {
+      "page_name": "الرئيسية",
+      "visits": 8529,
+      "interactions": 6236,
+      "users": 1245,
+      "sessions": 6992,
+      "interaction_rate": 0.7311525383984054
+    },
+    {
+      "page_name": "المحاصيل والنباتات",
+      "visits": 6419,
+      "interactions": 4835,
+      "users": 1232,
+      "sessions": 5521,
+      "interaction_rate": 0.7532325907462222
+    },
+    {
+      "page_name": "الحشرات",
+      "visits": 4442,
+      "interactions": 3233,
+      "users": 1193,
+      "sessions": 3971,
+      "interaction_rate": 0.7278253039171544
+    },
+    {
+      "page_name": "المبيدات",
+      "visits": 4325,
+      "interactions": 3126,
+      "users": 1184,
+      "sessions": 3867,
+      "interaction_rate": 0.7227745664739884
+    },
+    {
+      "page_name": "تشخيص الصور",
+      "visits": 3953,
+      "interactions": 9574,
+      "users": 1180,
+      "sessions": 3586,
+      "interaction_rate": 2.421958006577283
+    },
+    {
+      "page_name": "الاسمدة",
+      "visits": 3763,
+      "interactions": 2755,
+      "users": 1170,
+      "sessions": 3459,
+      "interaction_rate": 0.7321286207812915
+    },
+    {
+      "page_name": "التربة والري",
+      "visits": 3358,
+      "interactions": 2504,
+      "users": 1140,
+      "sessions": 3092,
+      "interaction_rate": 0.7456819535437761
+    },
+    {
+      "page_name": "العناصر الغذائية",
+      "visits": 2952,
+      "interactions": 2190,
+      "users": 1097,
+      "sessions": 2746,
+      "interaction_rate": 0.741869918699187
+    },
+    {
+      "page_name": "التقويم الزراعي",
+      "visits": 2635,
+      "interactions": 1987,
+      "users": 1080,
+      "sessions": 2466,
+      "interaction_rate": 0.7540796963946869
+    },
+    {
+      "page_name": "مخطط البرنامج",
+      "visits": 2354,
+      "interactions": 1829,
+      "users": 1023,
+      "sessions": 2230,
+      "interaction_rate": 0.7769753610875106
+    }
+  ],
+  "page_daily": [
+    {
+      "date": "2026-05-02",
+      "page_name": "الاسمدة",
+      "visits": 52,
+      "interactions": 46,
+      "users": 47,
+      "sessions": 47
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "التربة والري",
+      "visits": 56,
+      "interactions": 36,
+      "users": 51,
+      "sessions": 51
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "التقويم الزراعي",
+      "visits": 31,
+      "interactions": 27,
+      "users": 29,
+      "sessions": 29
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "الحشرات",
+      "visits": 67,
+      "interactions": 51,
+      "users": 51,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "الرئيسية",
+      "visits": 139,
+      "interactions": 110,
+      "users": 110,
+      "sessions": 112
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "العناصر الغذائية",
+      "visits": 47,
+      "interactions": 32,
+      "users": 42,
+      "sessions": 43
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "المبيدات",
+      "visits": 86,
+      "interactions": 65,
+      "users": 70,
+      "sessions": 71
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 88,
+      "interactions": 54,
+      "users": 76,
+      "sessions": 81
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "تشخيص الصور",
+      "visits": 45,
+      "interactions": 108,
+      "users": 43,
+      "sessions": 44
+    },
+    {
+      "date": "2026-05-02",
+      "page_name": "مخطط البرنامج",
+      "visits": 37,
+      "interactions": 34,
+      "users": 35,
+      "sessions": 35
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "الاسمدة",
+      "visits": 84,
+      "interactions": 59,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "التربة والري",
+      "visits": 89,
+      "interactions": 70,
+      "users": 79,
+      "sessions": 84
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "التقويم الزراعي",
+      "visits": 80,
+      "interactions": 53,
+      "users": 68,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "الحشرات",
+      "visits": 110,
+      "interactions": 55,
+      "users": 100,
+      "sessions": 101
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "الرئيسية",
+      "visits": 194,
+      "interactions": 153,
+      "users": 153,
+      "sessions": 164
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "العناصر الغذائية",
+      "visits": 77,
+      "interactions": 73,
+      "users": 71,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "المبيدات",
+      "visits": 109,
+      "interactions": 84,
+      "users": 93,
+      "sessions": 95
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 178,
+      "interactions": 130,
+      "users": 137,
+      "sessions": 146
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "تشخيص الصور",
+      "visits": 93,
+      "interactions": 236,
+      "users": 87,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-03",
+      "page_name": "مخطط البرنامج",
+      "visits": 67,
+      "interactions": 52,
+      "users": 63,
+      "sessions": 64
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "الاسمدة",
+      "visits": 89,
+      "interactions": 74,
+      "users": 80,
+      "sessions": 83
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "التربة والري",
+      "visits": 70,
+      "interactions": 69,
+      "users": 60,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "التقويم الزراعي",
+      "visits": 46,
+      "interactions": 39,
+      "users": 39,
+      "sessions": 41
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "الحشرات",
+      "visits": 89,
+      "interactions": 76,
+      "users": 75,
+      "sessions": 78
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "الرئيسية",
+      "visits": 190,
+      "interactions": 150,
+      "users": 144,
+      "sessions": 156
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "العناصر الغذائية",
+      "visits": 61,
+      "interactions": 33,
+      "users": 57,
+      "sessions": 59
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "المبيدات",
+      "visits": 88,
+      "interactions": 60,
+      "users": 79,
+      "sessions": 84
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 117,
+      "interactions": 96,
+      "users": 105,
+      "sessions": 108
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "تشخيص الصور",
+      "visits": 75,
+      "interactions": 187,
+      "users": 64,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-04",
+      "page_name": "مخطط البرنامج",
+      "visits": 58,
+      "interactions": 40,
+      "users": 51,
+      "sessions": 52
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "الاسمدة",
+      "visits": 104,
+      "interactions": 75,
+      "users": 95,
+      "sessions": 97
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "التربة والري",
+      "visits": 80,
+      "interactions": 56,
+      "users": 71,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "التقويم الزراعي",
+      "visits": 69,
+      "interactions": 47,
+      "users": 64,
+      "sessions": 64
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "الحشرات",
+      "visits": 118,
+      "interactions": 81,
+      "users": 105,
+      "sessions": 108
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "الرئيسية",
+      "visits": 208,
+      "interactions": 132,
+      "users": 161,
+      "sessions": 170
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "العناصر الغذائية",
+      "visits": 69,
+      "interactions": 45,
+      "users": 60,
+      "sessions": 64
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "المبيدات",
+      "visits": 118,
+      "interactions": 86,
+      "users": 102,
+      "sessions": 104
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 181,
+      "interactions": 159,
+      "users": 145,
+      "sessions": 150
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "تشخيص الصور",
+      "visits": 89,
+      "interactions": 209,
+      "users": 77,
+      "sessions": 83
+    },
+    {
+      "date": "2026-05-05",
+      "page_name": "مخطط البرنامج",
+      "visits": 67,
+      "interactions": 54,
+      "users": 63,
+      "sessions": 63
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "الاسمدة",
+      "visits": 81,
+      "interactions": 58,
+      "users": 76,
+      "sessions": 76
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "التربة والري",
+      "visits": 75,
+      "interactions": 49,
+      "users": 67,
+      "sessions": 68
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "التقويم الزراعي",
+      "visits": 49,
+      "interactions": 41,
+      "users": 46,
+      "sessions": 46
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "الحشرات",
+      "visits": 83,
+      "interactions": 60,
+      "users": 75,
+      "sessions": 78
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "الرئيسية",
+      "visits": 197,
+      "interactions": 146,
+      "users": 152,
+      "sessions": 162
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "العناصر الغذائية",
+      "visits": 65,
+      "interactions": 48,
+      "users": 61,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "المبيدات",
+      "visits": 86,
+      "interactions": 62,
+      "users": 79,
+      "sessions": 81
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 160,
+      "interactions": 119,
+      "users": 125,
+      "sessions": 131
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "تشخيص الصور",
+      "visits": 94,
+      "interactions": 237,
+      "users": 87,
+      "sessions": 92
+    },
+    {
+      "date": "2026-05-06",
+      "page_name": "مخطط البرنامج",
+      "visits": 48,
+      "interactions": 37,
+      "users": 47,
+      "sessions": 47
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "الاسمدة",
+      "visits": 71,
+      "interactions": 56,
+      "users": 61,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "التربة والري",
+      "visits": 79,
+      "interactions": 54,
+      "users": 72,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "التقويم الزراعي",
+      "visits": 47,
+      "interactions": 34,
+      "users": 46,
+      "sessions": 46
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "الحشرات",
+      "visits": 94,
+      "interactions": 79,
+      "users": 78,
+      "sessions": 82
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "الرئيسية",
+      "visits": 187,
+      "interactions": 140,
+      "users": 142,
+      "sessions": 151
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "العناصر الغذائية",
+      "visits": 75,
+      "interactions": 55,
+      "users": 66,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "المبيدات",
+      "visits": 112,
+      "interactions": 89,
+      "users": 94,
+      "sessions": 97
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 127,
+      "interactions": 96,
+      "users": 100,
+      "sessions": 102
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "تشخيص الصور",
+      "visits": 80,
+      "interactions": 187,
+      "users": 69,
+      "sessions": 71
+    },
+    {
+      "date": "2026-05-07",
+      "page_name": "مخطط البرنامج",
+      "visits": 51,
+      "interactions": 47,
+      "users": 44,
+      "sessions": 47
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "الاسمدة",
+      "visits": 68,
+      "interactions": 57,
+      "users": 60,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "التربة والري",
+      "visits": 71,
+      "interactions": 43,
+      "users": 66,
+      "sessions": 67
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "التقويم الزراعي",
+      "visits": 51,
+      "interactions": 37,
+      "users": 44,
+      "sessions": 45
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "الحشرات",
+      "visits": 93,
+      "interactions": 64,
+      "users": 83,
+      "sessions": 85
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "الرئيسية",
+      "visits": 168,
+      "interactions": 125,
+      "users": 129,
+      "sessions": 139
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "العناصر الغذائية",
+      "visits": 69,
+      "interactions": 51,
+      "users": 60,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "المبيدات",
+      "visits": 102,
+      "interactions": 69,
+      "users": 90,
+      "sessions": 93
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 163,
+      "interactions": 129,
+      "users": 123,
+      "sessions": 130
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "تشخيص الصور",
+      "visits": 74,
+      "interactions": 177,
+      "users": 68,
+      "sessions": 71
+    },
+    {
+      "date": "2026-05-08",
+      "page_name": "مخطط البرنامج",
+      "visits": 70,
+      "interactions": 64,
+      "users": 61,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "الاسمدة",
+      "visits": 71,
+      "interactions": 46,
+      "users": 65,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "التربة والري",
+      "visits": 55,
+      "interactions": 45,
+      "users": 52,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "التقويم الزراعي",
+      "visits": 35,
+      "interactions": 37,
+      "users": 32,
+      "sessions": 33
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "الحشرات",
+      "visits": 81,
+      "interactions": 73,
+      "users": 70,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "الرئيسية",
+      "visits": 127,
+      "interactions": 83,
+      "users": 108,
+      "sessions": 110
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "العناصر الغذائية",
+      "visits": 43,
+      "interactions": 34,
+      "users": 40,
+      "sessions": 41
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "المبيدات",
+      "visits": 88,
+      "interactions": 59,
+      "users": 73,
+      "sessions": 77
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 121,
+      "interactions": 69,
+      "users": 96,
+      "sessions": 100
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "تشخيص الصور",
+      "visits": 67,
+      "interactions": 149,
+      "users": 58,
+      "sessions": 58
+    },
+    {
+      "date": "2026-05-09",
+      "page_name": "مخطط البرنامج",
+      "visits": 37,
+      "interactions": 30,
+      "users": 34,
+      "sessions": 36
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "الاسمدة",
+      "visits": 94,
+      "interactions": 77,
+      "users": 85,
+      "sessions": 90
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "التربة والري",
+      "visits": 89,
+      "interactions": 63,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "التقويم الزراعي",
+      "visits": 64,
+      "interactions": 54,
+      "users": 61,
+      "sessions": 63
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "الحشرات",
+      "visits": 110,
+      "interactions": 72,
+      "users": 93,
+      "sessions": 97
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "الرئيسية",
+      "visits": 202,
+      "interactions": 134,
+      "users": 157,
+      "sessions": 166
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "العناصر الغذائية",
+      "visits": 79,
+      "interactions": 70,
+      "users": 69,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "المبيدات",
+      "visits": 93,
+      "interactions": 58,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 147,
+      "interactions": 118,
+      "users": 119,
+      "sessions": 128
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "تشخيص الصور",
+      "visits": 87,
+      "interactions": 219,
+      "users": 77,
+      "sessions": 80
+    },
+    {
+      "date": "2026-05-10",
+      "page_name": "مخطط البرنامج",
+      "visits": 56,
+      "interactions": 46,
+      "users": 54,
+      "sessions": 54
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "الاسمدة",
+      "visits": 92,
+      "interactions": 76,
+      "users": 76,
+      "sessions": 83
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "التربة والري",
+      "visits": 60,
+      "interactions": 46,
+      "users": 55,
+      "sessions": 56
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "التقويم الزراعي",
+      "visits": 62,
+      "interactions": 49,
+      "users": 58,
+      "sessions": 60
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "الحشرات",
+      "visits": 82,
+      "interactions": 70,
+      "users": 70,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "الرئيسية",
+      "visits": 184,
+      "interactions": 125,
+      "users": 147,
+      "sessions": 154
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "العناصر الغذائية",
+      "visits": 60,
+      "interactions": 44,
+      "users": 53,
+      "sessions": 54
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "المبيدات",
+      "visits": 103,
+      "interactions": 81,
+      "users": 93,
+      "sessions": 96
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 139,
+      "interactions": 97,
+      "users": 112,
+      "sessions": 118
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "تشخيص الصور",
+      "visits": 82,
+      "interactions": 185,
+      "users": 71,
+      "sessions": 72
+    },
+    {
+      "date": "2026-05-11",
+      "page_name": "مخطط البرنامج",
+      "visits": 57,
+      "interactions": 46,
+      "users": 54,
+      "sessions": 55
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "الاسمدة",
+      "visits": 95,
+      "interactions": 77,
+      "users": 86,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "التربة والري",
+      "visits": 87,
+      "interactions": 65,
+      "users": 72,
+      "sessions": 75
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "التقويم الزراعي",
+      "visits": 80,
+      "interactions": 59,
+      "users": 70,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "الحشرات",
+      "visits": 114,
+      "interactions": 83,
+      "users": 104,
+      "sessions": 106
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "الرئيسية",
+      "visits": 186,
+      "interactions": 135,
+      "users": 145,
+      "sessions": 148
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "العناصر الغذائية",
+      "visits": 72,
+      "interactions": 49,
+      "users": 65,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "المبيدات",
+      "visits": 96,
+      "interactions": 66,
+      "users": 87,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 145,
+      "interactions": 120,
+      "users": 119,
+      "sessions": 121
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "تشخيص الصور",
+      "visits": 95,
+      "interactions": 222,
+      "users": 85,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-12",
+      "page_name": "مخطط البرنامج",
+      "visits": 50,
+      "interactions": 35,
+      "users": 47,
+      "sessions": 48
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "الاسمدة",
+      "visits": 96,
+      "interactions": 71,
+      "users": 90,
+      "sessions": 91
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "التربة والري",
+      "visits": 96,
+      "interactions": 79,
+      "users": 87,
+      "sessions": 90
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "التقويم الزراعي",
+      "visits": 90,
+      "interactions": 50,
+      "users": 87,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "الحشرات",
+      "visits": 134,
+      "interactions": 88,
+      "users": 118,
+      "sessions": 124
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "الرئيسية",
+      "visits": 237,
+      "interactions": 189,
+      "users": 182,
+      "sessions": 199
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "العناصر الغذائية",
+      "visits": 73,
+      "interactions": 56,
+      "users": 68,
+      "sessions": 69
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "المبيدات",
+      "visits": 126,
+      "interactions": 97,
+      "users": 101,
+      "sessions": 107
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 196,
+      "interactions": 159,
+      "users": 159,
+      "sessions": 167
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "تشخيص الصور",
+      "visits": 83,
+      "interactions": 187,
+      "users": 75,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-13",
+      "page_name": "مخطط البرنامج",
+      "visits": 73,
+      "interactions": 48,
+      "users": 68,
+      "sessions": 69
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "الاسمدة",
+      "visits": 89,
+      "interactions": 76,
+      "users": 84,
+      "sessions": 85
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "التربة والري",
+      "visits": 86,
+      "interactions": 61,
+      "users": 78,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "التقويم الزراعي",
+      "visits": 53,
+      "interactions": 45,
+      "users": 49,
+      "sessions": 50
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "الحشرات",
+      "visits": 123,
+      "interactions": 91,
+      "users": 98,
+      "sessions": 105
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "الرئيسية",
+      "visits": 224,
+      "interactions": 164,
+      "users": 175,
+      "sessions": 182
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "العناصر الغذائية",
+      "visits": 70,
+      "interactions": 52,
+      "users": 64,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "المبيدات",
+      "visits": 96,
+      "interactions": 72,
+      "users": 85,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 184,
+      "interactions": 150,
+      "users": 151,
+      "sessions": 157
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "تشخيص الصور",
+      "visits": 88,
+      "interactions": 213,
+      "users": 79,
+      "sessions": 80
+    },
+    {
+      "date": "2026-05-14",
+      "page_name": "مخطط البرنامج",
+      "visits": 57,
+      "interactions": 38,
+      "users": 56,
+      "sessions": 56
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "الاسمدة",
+      "visits": 75,
+      "interactions": 50,
+      "users": 68,
+      "sessions": 68
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "التربة والري",
+      "visits": 59,
+      "interactions": 35,
+      "users": 52,
+      "sessions": 55
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "التقويم الزراعي",
+      "visits": 46,
+      "interactions": 36,
+      "users": 42,
+      "sessions": 42
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "الحشرات",
+      "visits": 85,
+      "interactions": 49,
+      "users": 66,
+      "sessions": 71
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "الرئيسية",
+      "visits": 156,
+      "interactions": 117,
+      "users": 122,
+      "sessions": 126
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "العناصر الغذائية",
+      "visits": 46,
+      "interactions": 30,
+      "users": 44,
+      "sessions": 44
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "المبيدات",
+      "visits": 89,
+      "interactions": 68,
+      "users": 80,
+      "sessions": 82
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 94,
+      "interactions": 82,
+      "users": 82,
+      "sessions": 85
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "تشخيص الصور",
+      "visits": 60,
+      "interactions": 141,
+      "users": 52,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-15",
+      "page_name": "مخطط البرنامج",
+      "visits": 37,
+      "interactions": 32,
+      "users": 33,
+      "sessions": 35
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "الاسمدة",
+      "visits": 73,
+      "interactions": 56,
+      "users": 67,
+      "sessions": 68
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "التربة والري",
+      "visits": 73,
+      "interactions": 62,
+      "users": 63,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "التقويم الزراعي",
+      "visits": 47,
+      "interactions": 35,
+      "users": 42,
+      "sessions": 43
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "الحشرات",
+      "visits": 89,
+      "interactions": 75,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "الرئيسية",
+      "visits": 153,
+      "interactions": 131,
+      "users": 125,
+      "sessions": 128
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "العناصر الغذائية",
+      "visits": 64,
+      "interactions": 64,
+      "users": 61,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "المبيدات",
+      "visits": 76,
+      "interactions": 52,
+      "users": 69,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 110,
+      "interactions": 81,
+      "users": 88,
+      "sessions": 91
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "تشخيص الصور",
+      "visits": 83,
+      "interactions": 204,
+      "users": 73,
+      "sessions": 77
+    },
+    {
+      "date": "2026-05-16",
+      "page_name": "مخطط البرنامج",
+      "visits": 41,
+      "interactions": 31,
+      "users": 38,
+      "sessions": 38
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "الاسمدة",
+      "visits": 86,
+      "interactions": 73,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "التربة والري",
+      "visits": 52,
+      "interactions": 39,
+      "users": 50,
+      "sessions": 50
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "التقويم الزراعي",
+      "visits": 58,
+      "interactions": 45,
+      "users": 51,
+      "sessions": 52
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "الحشرات",
+      "visits": 99,
+      "interactions": 76,
+      "users": 87,
+      "sessions": 94
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "الرئيسية",
+      "visits": 168,
+      "interactions": 128,
+      "users": 132,
+      "sessions": 139
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "العناصر الغذائية",
+      "visits": 74,
+      "interactions": 55,
+      "users": 65,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "المبيدات",
+      "visits": 81,
+      "interactions": 60,
+      "users": 73,
+      "sessions": 75
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 138,
+      "interactions": 104,
+      "users": 118,
+      "sessions": 123
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "تشخيص الصور",
+      "visits": 89,
+      "interactions": 203,
+      "users": 83,
+      "sessions": 86
+    },
+    {
+      "date": "2026-05-17",
+      "page_name": "مخطط البرنامج",
+      "visits": 58,
+      "interactions": 46,
+      "users": 55,
+      "sessions": 55
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "الاسمدة",
+      "visits": 66,
+      "interactions": 47,
+      "users": 54,
+      "sessions": 60
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "التربة والري",
+      "visits": 70,
+      "interactions": 51,
+      "users": 65,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "التقويم الزراعي",
+      "visits": 53,
+      "interactions": 39,
+      "users": 45,
+      "sessions": 48
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "الحشرات",
+      "visits": 81,
+      "interactions": 62,
+      "users": 71,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "الرئيسية",
+      "visits": 160,
+      "interactions": 130,
+      "users": 127,
+      "sessions": 135
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "العناصر الغذائية",
+      "visits": 70,
+      "interactions": 35,
+      "users": 60,
+      "sessions": 62
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "المبيدات",
+      "visits": 75,
+      "interactions": 43,
+      "users": 67,
+      "sessions": 67
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 122,
+      "interactions": 103,
+      "users": 102,
+      "sessions": 106
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "تشخيص الصور",
+      "visits": 65,
+      "interactions": 154,
+      "users": 58,
+      "sessions": 60
+    },
+    {
+      "date": "2026-05-18",
+      "page_name": "مخطط البرنامج",
+      "visits": 36,
+      "interactions": 29,
+      "users": 35,
+      "sessions": 35
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "الاسمدة",
+      "visits": 76,
+      "interactions": 57,
+      "users": 65,
+      "sessions": 67
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "التربة والري",
+      "visits": 63,
+      "interactions": 51,
+      "users": 54,
+      "sessions": 56
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "التقويم الزراعي",
+      "visits": 61,
+      "interactions": 46,
+      "users": 55,
+      "sessions": 56
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "الحشرات",
+      "visits": 83,
+      "interactions": 58,
+      "users": 70,
+      "sessions": 72
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "الرئيسية",
+      "visits": 169,
+      "interactions": 127,
+      "users": 130,
+      "sessions": 135
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "العناصر الغذائية",
+      "visits": 77,
+      "interactions": 49,
+      "users": 66,
+      "sessions": 67
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "المبيدات",
+      "visits": 90,
+      "interactions": 73,
+      "users": 77,
+      "sessions": 80
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 118,
+      "interactions": 81,
+      "users": 93,
+      "sessions": 98
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "تشخيص الصور",
+      "visits": 81,
+      "interactions": 209,
+      "users": 69,
+      "sessions": 71
+    },
+    {
+      "date": "2026-05-19",
+      "page_name": "مخطط البرنامج",
+      "visits": 53,
+      "interactions": 29,
+      "users": 46,
+      "sessions": 48
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "الاسمدة",
+      "visits": 54,
+      "interactions": 33,
+      "users": 49,
+      "sessions": 50
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "التربة والري",
+      "visits": 57,
+      "interactions": 35,
+      "users": 54,
+      "sessions": 55
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "التقويم الزراعي",
+      "visits": 49,
+      "interactions": 40,
+      "users": 45,
+      "sessions": 46
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "الحشرات",
+      "visits": 86,
+      "interactions": 63,
+      "users": 69,
+      "sessions": 72
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "الرئيسية",
+      "visits": 182,
+      "interactions": 134,
+      "users": 138,
+      "sessions": 146
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "العناصر الغذائية",
+      "visits": 47,
+      "interactions": 29,
+      "users": 43,
+      "sessions": 43
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "المبيدات",
+      "visits": 82,
+      "interactions": 60,
+      "users": 70,
+      "sessions": 74
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 133,
+      "interactions": 100,
+      "users": 116,
+      "sessions": 120
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "تشخيص الصور",
+      "visits": 78,
+      "interactions": 200,
+      "users": 69,
+      "sessions": 72
+    },
+    {
+      "date": "2026-05-20",
+      "page_name": "مخطط البرنامج",
+      "visits": 40,
+      "interactions": 29,
+      "users": 38,
+      "sessions": 39
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "الاسمدة",
+      "visits": 60,
+      "interactions": 44,
+      "users": 56,
+      "sessions": 56
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "التربة والري",
+      "visits": 56,
+      "interactions": 40,
+      "users": 47,
+      "sessions": 50
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "التقويم الزراعي",
+      "visits": 51,
+      "interactions": 46,
+      "users": 47,
+      "sessions": 47
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "الحشرات",
+      "visits": 77,
+      "interactions": 57,
+      "users": 67,
+      "sessions": 68
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "الرئيسية",
+      "visits": 174,
+      "interactions": 127,
+      "users": 137,
+      "sessions": 138
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "العناصر الغذائية",
+      "visits": 56,
+      "interactions": 49,
+      "users": 51,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "المبيدات",
+      "visits": 79,
+      "interactions": 50,
+      "users": 69,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 115,
+      "interactions": 79,
+      "users": 100,
+      "sessions": 104
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "تشخيص الصور",
+      "visits": 69,
+      "interactions": 157,
+      "users": 62,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-21",
+      "page_name": "مخطط البرنامج",
+      "visits": 46,
+      "interactions": 31,
+      "users": 42,
+      "sessions": 43
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "الاسمدة",
+      "visits": 51,
+      "interactions": 35,
+      "users": 46,
+      "sessions": 47
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "التربة والري",
+      "visits": 46,
+      "interactions": 36,
+      "users": 41,
+      "sessions": 43
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "التقويم الزراعي",
+      "visits": 28,
+      "interactions": 25,
+      "users": 26,
+      "sessions": 28
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "الحشرات",
+      "visits": 57,
+      "interactions": 43,
+      "users": 52,
+      "sessions": 52
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "الرئيسية",
+      "visits": 121,
+      "interactions": 66,
+      "users": 95,
+      "sessions": 98
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "العناصر الغذائية",
+      "visits": 31,
+      "interactions": 21,
+      "users": 30,
+      "sessions": 30
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "المبيدات",
+      "visits": 49,
+      "interactions": 38,
+      "users": 44,
+      "sessions": 45
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 70,
+      "interactions": 33,
+      "users": 58,
+      "sessions": 60
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "تشخيص الصور",
+      "visits": 46,
+      "interactions": 115,
+      "users": 40,
+      "sessions": 41
+    },
+    {
+      "date": "2026-05-22",
+      "page_name": "مخطط البرنامج",
+      "visits": 23,
+      "interactions": 20,
+      "users": 22,
+      "sessions": 22
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "الاسمدة",
+      "visits": 52,
+      "interactions": 31,
+      "users": 44,
+      "sessions": 45
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "التربة والري",
+      "visits": 52,
+      "interactions": 46,
+      "users": 49,
+      "sessions": 49
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "التقويم الزراعي",
+      "visits": 39,
+      "interactions": 31,
+      "users": 36,
+      "sessions": 36
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "الحشرات",
+      "visits": 59,
+      "interactions": 48,
+      "users": 50,
+      "sessions": 52
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "الرئيسية",
+      "visits": 118,
+      "interactions": 77,
+      "users": 90,
+      "sessions": 96
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "العناصر الغذائية",
+      "visits": 46,
+      "interactions": 33,
+      "users": 41,
+      "sessions": 41
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "المبيدات",
+      "visits": 65,
+      "interactions": 48,
+      "users": 54,
+      "sessions": 58
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 71,
+      "interactions": 52,
+      "users": 65,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "تشخيص الصور",
+      "visits": 59,
+      "interactions": 139,
+      "users": 54,
+      "sessions": 55
+    },
+    {
+      "date": "2026-05-23",
+      "page_name": "مخطط البرنامج",
+      "visits": 29,
+      "interactions": 20,
+      "users": 27,
+      "sessions": 28
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "الاسمدة",
+      "visits": 55,
+      "interactions": 42,
+      "users": 51,
+      "sessions": 51
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "التربة والري",
+      "visits": 57,
+      "interactions": 38,
+      "users": 49,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "التقويم الزراعي",
+      "visits": 45,
+      "interactions": 34,
+      "users": 43,
+      "sessions": 44
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "الحشرات",
+      "visits": 65,
+      "interactions": 44,
+      "users": 57,
+      "sessions": 57
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "الرئيسية",
+      "visits": 149,
+      "interactions": 103,
+      "users": 118,
+      "sessions": 121
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "العناصر الغذائية",
+      "visits": 42,
+      "interactions": 33,
+      "users": 39,
+      "sessions": 39
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "المبيدات",
+      "visits": 72,
+      "interactions": 51,
+      "users": 64,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 110,
+      "interactions": 75,
+      "users": 92,
+      "sessions": 96
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "تشخيص الصور",
+      "visits": 64,
+      "interactions": 149,
+      "users": 58,
+      "sessions": 58
+    },
+    {
+      "date": "2026-05-24",
+      "page_name": "مخطط البرنامج",
+      "visits": 35,
+      "interactions": 36,
+      "users": 34,
+      "sessions": 34
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "الاسمدة",
+      "visits": 68,
+      "interactions": 45,
+      "users": 64,
+      "sessions": 64
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "التربة والري",
+      "visits": 57,
+      "interactions": 48,
+      "users": 51,
+      "sessions": 52
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "التقويم الزراعي",
+      "visits": 51,
+      "interactions": 43,
+      "users": 46,
+      "sessions": 46
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "الحشرات",
+      "visits": 67,
+      "interactions": 53,
+      "users": 62,
+      "sessions": 63
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "الرئيسية",
+      "visits": 144,
+      "interactions": 96,
+      "users": 122,
+      "sessions": 124
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "العناصر الغذائية",
+      "visits": 50,
+      "interactions": 41,
+      "users": 47,
+      "sessions": 47
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "المبيدات",
+      "visits": 74,
+      "interactions": 48,
+      "users": 66,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 133,
+      "interactions": 100,
+      "users": 112,
+      "sessions": 115
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "تشخيص الصور",
+      "visits": 79,
+      "interactions": 193,
+      "users": 72,
+      "sessions": 73
+    },
+    {
+      "date": "2026-05-25",
+      "page_name": "مخطط البرنامج",
+      "visits": 35,
+      "interactions": 36,
+      "users": 32,
+      "sessions": 33
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "الاسمدة",
+      "visits": 69,
+      "interactions": 48,
+      "users": 62,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "التربة والري",
+      "visits": 68,
+      "interactions": 61,
+      "users": 62,
+      "sessions": 63
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "التقويم الزراعي",
+      "visits": 41,
+      "interactions": 34,
+      "users": 40,
+      "sessions": 41
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "الحشرات",
+      "visits": 90,
+      "interactions": 79,
+      "users": 81,
+      "sessions": 86
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "الرئيسية",
+      "visits": 169,
+      "interactions": 110,
+      "users": 131,
+      "sessions": 135
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "العناصر الغذائية",
+      "visits": 52,
+      "interactions": 31,
+      "users": 51,
+      "sessions": 51
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "المبيدات",
+      "visits": 73,
+      "interactions": 51,
+      "users": 62,
+      "sessions": 66
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 110,
+      "interactions": 77,
+      "users": 93,
+      "sessions": 98
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "تشخيص الصور",
+      "visits": 70,
+      "interactions": 161,
+      "users": 60,
+      "sessions": 63
+    },
+    {
+      "date": "2026-05-26",
+      "page_name": "مخطط البرنامج",
+      "visits": 43,
+      "interactions": 27,
+      "users": 42,
+      "sessions": 42
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "الاسمدة",
+      "visits": 56,
+      "interactions": 37,
+      "users": 51,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "التربة والري",
+      "visits": 52,
+      "interactions": 42,
+      "users": 47,
+      "sessions": 48
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "التقويم الزراعي",
+      "visits": 40,
+      "interactions": 35,
+      "users": 36,
+      "sessions": 36
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "الحشرات",
+      "visits": 55,
+      "interactions": 34,
+      "users": 51,
+      "sessions": 51
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "الرئيسية",
+      "visits": 131,
+      "interactions": 89,
+      "users": 107,
+      "sessions": 109
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "العناصر الغذائية",
+      "visits": 57,
+      "interactions": 40,
+      "users": 48,
+      "sessions": 49
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "المبيدات",
+      "visits": 71,
+      "interactions": 58,
+      "users": 62,
+      "sessions": 64
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 97,
+      "interactions": 71,
+      "users": 84,
+      "sessions": 87
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "تشخيص الصور",
+      "visits": 80,
+      "interactions": 189,
+      "users": 69,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-27",
+      "page_name": "مخطط البرنامج",
+      "visits": 40,
+      "interactions": 34,
+      "users": 35,
+      "sessions": 36
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "الاسمدة",
+      "visits": 63,
+      "interactions": 48,
+      "users": 56,
+      "sessions": 58
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "التربة والري",
+      "visits": 55,
+      "interactions": 42,
+      "users": 50,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "التقويم الزراعي",
+      "visits": 62,
+      "interactions": 45,
+      "users": 57,
+      "sessions": 57
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "الحشرات",
+      "visits": 82,
+      "interactions": 63,
+      "users": 71,
+      "sessions": 74
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "الرئيسية",
+      "visits": 182,
+      "interactions": 125,
+      "users": 138,
+      "sessions": 147
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "العناصر الغذائية",
+      "visits": 59,
+      "interactions": 45,
+      "users": 53,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "المبيدات",
+      "visits": 59,
+      "interactions": 44,
+      "users": 52,
+      "sessions": 53
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 114,
+      "interactions": 93,
+      "users": 102,
+      "sessions": 104
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "تشخيص الصور",
+      "visits": 89,
+      "interactions": 234,
+      "users": 74,
+      "sessions": 78
+    },
+    {
+      "date": "2026-05-28",
+      "page_name": "مخطط البرنامج",
+      "visits": 43,
+      "interactions": 32,
+      "users": 40,
+      "sessions": 41
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "الاسمدة",
+      "visits": 88,
+      "interactions": 53,
+      "users": 73,
+      "sessions": 77
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "التربة والري",
+      "visits": 42,
+      "interactions": 28,
+      "users": 38,
+      "sessions": 40
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "التقويم الزراعي",
+      "visits": 44,
+      "interactions": 32,
+      "users": 42,
+      "sessions": 42
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "الحشرات",
+      "visits": 87,
+      "interactions": 65,
+      "users": 75,
+      "sessions": 77
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "الرئيسية",
+      "visits": 130,
+      "interactions": 97,
+      "users": 101,
+      "sessions": 105
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "العناصر الغذائية",
+      "visits": 63,
+      "interactions": 52,
+      "users": 57,
+      "sessions": 57
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "المبيدات",
+      "visits": 75,
+      "interactions": 54,
+      "users": 68,
+      "sessions": 69
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 111,
+      "interactions": 85,
+      "users": 89,
+      "sessions": 91
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "تشخيص الصور",
+      "visits": 64,
+      "interactions": 156,
+      "users": 55,
+      "sessions": 57
+    },
+    {
+      "date": "2026-05-29",
+      "page_name": "مخطط البرنامج",
+      "visits": 39,
+      "interactions": 34,
+      "users": 38,
+      "sessions": 38
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "الاسمدة",
+      "visits": 70,
+      "interactions": 57,
+      "users": 64,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "التربة والري",
+      "visits": 54,
+      "interactions": 41,
+      "users": 52,
+      "sessions": 52
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "التقويم الزراعي",
+      "visits": 37,
+      "interactions": 28,
+      "users": 35,
+      "sessions": 35
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "الحشرات",
+      "visits": 91,
+      "interactions": 66,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "الرئيسية",
+      "visits": 144,
+      "interactions": 113,
+      "users": 110,
+      "sessions": 114
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "العناصر الغذائية",
+      "visits": 40,
+      "interactions": 30,
+      "users": 36,
+      "sessions": 37
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "المبيدات",
+      "visits": 49,
+      "interactions": 31,
+      "users": 45,
+      "sessions": 45
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 106,
+      "interactions": 65,
+      "users": 91,
+      "sessions": 92
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "تشخيص الصور",
+      "visits": 71,
+      "interactions": 163,
+      "users": 62,
+      "sessions": 65
+    },
+    {
+      "date": "2026-05-30",
+      "page_name": "مخطط البرنامج",
+      "visits": 39,
+      "interactions": 31,
+      "users": 37,
+      "sessions": 37
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "الاسمدة",
+      "visits": 80,
+      "interactions": 68,
+      "users": 68,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "التربة والري",
+      "visits": 69,
+      "interactions": 52,
+      "users": 59,
+      "sessions": 63
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "التقويم الزراعي",
+      "visits": 37,
+      "interactions": 33,
+      "users": 34,
+      "sessions": 34
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "الحشرات",
+      "visits": 66,
+      "interactions": 48,
+      "users": 61,
+      "sessions": 61
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "الرئيسية",
+      "visits": 149,
+      "interactions": 109,
+      "users": 116,
+      "sessions": 122
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "العناصر الغذائية",
+      "visits": 52,
+      "interactions": 38,
+      "users": 48,
+      "sessions": 51
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "المبيدات",
+      "visits": 85,
+      "interactions": 70,
+      "users": 78,
+      "sessions": 80
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 137,
+      "interactions": 101,
+      "users": 108,
+      "sessions": 116
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "تشخيص الصور",
+      "visits": 81,
+      "interactions": 197,
+      "users": 68,
+      "sessions": 70
+    },
+    {
+      "date": "2026-05-31",
+      "page_name": "مخطط البرنامج",
+      "visits": 42,
+      "interactions": 33,
+      "users": 42,
+      "sessions": 42
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "الاسمدة",
+      "visits": 105,
+      "interactions": 95,
+      "users": 91,
+      "sessions": 95
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "التربة والري",
+      "visits": 74,
+      "interactions": 52,
+      "users": 66,
+      "sessions": 67
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "التقويم الزراعي",
+      "visits": 60,
+      "interactions": 44,
+      "users": 56,
+      "sessions": 56
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "الحشرات",
+      "visits": 103,
+      "interactions": 69,
+      "users": 87,
+      "sessions": 92
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "الرئيسية",
+      "visits": 206,
+      "interactions": 151,
+      "users": 156,
+      "sessions": 170
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "العناصر الغذائية",
+      "visits": 66,
+      "interactions": 49,
+      "users": 59,
+      "sessions": 63
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "المبيدات",
+      "visits": 102,
+      "interactions": 72,
+      "users": 84,
+      "sessions": 89
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 160,
+      "interactions": 116,
+      "users": 127,
+      "sessions": 138
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "تشخيص الصور",
+      "visits": 119,
+      "interactions": 283,
+      "users": 99,
+      "sessions": 105
+    },
+    {
+      "date": "2026-06-01",
+      "page_name": "مخطط البرنامج",
+      "visits": 63,
+      "interactions": 50,
+      "users": 57,
+      "sessions": 59
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "الاسمدة",
+      "visits": 86,
+      "interactions": 59,
+      "users": 78,
+      "sessions": 81
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "التربة والري",
+      "visits": 73,
+      "interactions": 53,
+      "users": 67,
+      "sessions": 70
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "التقويم الزراعي",
+      "visits": 70,
+      "interactions": 43,
+      "users": 63,
+      "sessions": 65
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "الحشرات",
+      "visits": 93,
+      "interactions": 66,
+      "users": 80,
+      "sessions": 81
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "الرئيسية",
+      "visits": 174,
+      "interactions": 142,
+      "users": 134,
+      "sessions": 141
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "العناصر الغذائية",
+      "visits": 71,
+      "interactions": 50,
+      "users": 67,
+      "sessions": 68
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "المبيدات",
+      "visits": 109,
+      "interactions": 81,
+      "users": 85,
+      "sessions": 90
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 120,
+      "interactions": 89,
+      "users": 96,
+      "sessions": 102
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "تشخيص الصور",
+      "visits": 77,
+      "interactions": 206,
+      "users": 70,
+      "sessions": 72
+    },
+    {
+      "date": "2026-06-02",
+      "page_name": "مخطط البرنامج",
+      "visits": 44,
+      "interactions": 29,
+      "users": 42,
+      "sessions": 43
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "الاسمدة",
+      "visits": 89,
+      "interactions": 50,
+      "users": 76,
+      "sessions": 79
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "التربة والري",
+      "visits": 73,
+      "interactions": 52,
+      "users": 64,
+      "sessions": 67
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "التقويم الزراعي",
+      "visits": 51,
+      "interactions": 37,
+      "users": 48,
+      "sessions": 48
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "الحشرات",
+      "visits": 107,
+      "interactions": 82,
+      "users": 92,
+      "sessions": 94
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "الرئيسية",
+      "visits": 208,
+      "interactions": 155,
+      "users": 164,
+      "sessions": 171
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "العناصر الغذائية",
+      "visits": 81,
+      "interactions": 58,
+      "users": 76,
+      "sessions": 78
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "المبيدات",
+      "visits": 108,
+      "interactions": 63,
+      "users": 93,
+      "sessions": 97
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 143,
+      "interactions": 100,
+      "users": 122,
+      "sessions": 123
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "تشخيص الصور",
+      "visits": 102,
+      "interactions": 240,
+      "users": 92,
+      "sessions": 93
+    },
+    {
+      "date": "2026-06-03",
+      "page_name": "مخطط البرنامج",
+      "visits": 53,
+      "interactions": 42,
+      "users": 48,
+      "sessions": 49
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "الاسمدة",
+      "visits": 89,
+      "interactions": 73,
+      "users": 81,
+      "sessions": 83
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "التربة والري",
+      "visits": 104,
+      "interactions": 88,
+      "users": 87,
+      "sessions": 91
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "التقويم الزراعي",
+      "visits": 65,
+      "interactions": 37,
+      "users": 60,
+      "sessions": 62
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "الحشرات",
+      "visits": 105,
+      "interactions": 78,
+      "users": 90,
+      "sessions": 94
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "الرئيسية",
+      "visits": 249,
+      "interactions": 181,
+      "users": 185,
+      "sessions": 205
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "العناصر الغذائية",
+      "visits": 73,
+      "interactions": 53,
+      "users": 70,
+      "sessions": 70
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "المبيدات",
+      "visits": 117,
+      "interactions": 97,
+      "users": 99,
+      "sessions": 106
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 167,
+      "interactions": 134,
+      "users": 135,
+      "sessions": 143
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "تشخيص الصور",
+      "visits": 110,
+      "interactions": 242,
+      "users": 93,
+      "sessions": 96
+    },
+    {
+      "date": "2026-06-04",
+      "page_name": "مخطط البرنامج",
+      "visits": 67,
+      "interactions": 55,
+      "users": 59,
+      "sessions": 60
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "الاسمدة",
+      "visits": 110,
+      "interactions": 93,
+      "users": 96,
+      "sessions": 101
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "التربة والري",
+      "visits": 77,
+      "interactions": 59,
+      "users": 67,
+      "sessions": 71
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "التقويم الزراعي",
+      "visits": 62,
+      "interactions": 44,
+      "users": 58,
+      "sessions": 60
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "الحشرات",
+      "visits": 88,
+      "interactions": 64,
+      "users": 80,
+      "sessions": 84
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "الرئيسية",
+      "visits": 226,
+      "interactions": 189,
+      "users": 169,
+      "sessions": 180
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "العناصر الغذائية",
+      "visits": 64,
+      "interactions": 50,
+      "users": 57,
+      "sessions": 58
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "المبيدات",
+      "visits": 106,
+      "interactions": 71,
+      "users": 93,
+      "sessions": 96
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 165,
+      "interactions": 107,
+      "users": 133,
+      "sessions": 143
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "تشخيص الصور",
+      "visits": 101,
+      "interactions": 243,
+      "users": 84,
+      "sessions": 87
+    },
+    {
+      "date": "2026-06-05",
+      "page_name": "مخطط البرنامج",
+      "visits": 43,
+      "interactions": 26,
+      "users": 40,
+      "sessions": 41
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "الاسمدة",
+      "visits": 93,
+      "interactions": 60,
+      "users": 88,
+      "sessions": 89
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "التربة والري",
+      "visits": 72,
+      "interactions": 49,
+      "users": 68,
+      "sessions": 69
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "التقويم الزراعي",
+      "visits": 62,
+      "interactions": 47,
+      "users": 59,
+      "sessions": 61
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "الحشرات",
+      "visits": 124,
+      "interactions": 86,
+      "users": 108,
+      "sessions": 111
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "الرئيسية",
+      "visits": 205,
+      "interactions": 157,
+      "users": 153,
+      "sessions": 170
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "العناصر الغذائية",
+      "visits": 80,
+      "interactions": 61,
+      "users": 74,
+      "sessions": 76
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "المبيدات",
+      "visits": 90,
+      "interactions": 55,
+      "users": 72,
+      "sessions": 77
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 144,
+      "interactions": 118,
+      "users": 118,
+      "sessions": 125
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "تشخيص الصور",
+      "visits": 106,
+      "interactions": 263,
+      "users": 86,
+      "sessions": 90
+    },
+    {
+      "date": "2026-06-06",
+      "page_name": "مخطط البرنامج",
+      "visits": 48,
+      "interactions": 34,
+      "users": 43,
+      "sessions": 45
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "الاسمدة",
+      "visits": 89,
+      "interactions": 60,
+      "users": 83,
+      "sessions": 83
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "التربة والري",
+      "visits": 89,
+      "interactions": 60,
+      "users": 82,
+      "sessions": 82
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "التقويم الزراعي",
+      "visits": 87,
+      "interactions": 65,
+      "users": 74,
+      "sessions": 75
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "الحشرات",
+      "visits": 140,
+      "interactions": 109,
+      "users": 116,
+      "sessions": 119
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "الرئيسية",
+      "visits": 226,
+      "interactions": 159,
+      "users": 172,
+      "sessions": 182
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "العناصر الغذائية",
+      "visits": 88,
+      "interactions": 59,
+      "users": 77,
+      "sessions": 79
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "المبيدات",
+      "visits": 116,
+      "interactions": 88,
+      "users": 101,
+      "sessions": 105
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 164,
+      "interactions": 126,
+      "users": 136,
+      "sessions": 146
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "تشخيص الصور",
+      "visits": 114,
+      "interactions": 274,
+      "users": 102,
+      "sessions": 104
+    },
+    {
+      "date": "2026-06-07",
+      "page_name": "مخطط البرنامج",
+      "visits": 66,
+      "interactions": 41,
+      "users": 60,
+      "sessions": 62
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "الاسمدة",
+      "visits": 105,
+      "interactions": 75,
+      "users": 94,
+      "sessions": 99
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "التربة والري",
+      "visits": 88,
+      "interactions": 58,
+      "users": 81,
+      "sessions": 82
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "التقويم الزراعي",
+      "visits": 71,
+      "interactions": 67,
+      "users": 63,
+      "sessions": 66
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "الحشرات",
+      "visits": 129,
+      "interactions": 86,
+      "users": 111,
+      "sessions": 119
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "الرئيسية",
+      "visits": 251,
+      "interactions": 173,
+      "users": 188,
+      "sessions": 204
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "العناصر الغذائية",
+      "visits": 68,
+      "interactions": 47,
+      "users": 61,
+      "sessions": 61
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "المبيدات",
+      "visits": 117,
+      "interactions": 97,
+      "users": 101,
+      "sessions": 106
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 179,
+      "interactions": 123,
+      "users": 147,
+      "sessions": 154
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "تشخيص الصور",
+      "visits": 108,
+      "interactions": 276,
+      "users": 94,
+      "sessions": 98
+    },
+    {
+      "date": "2026-06-08",
+      "page_name": "مخطط البرنامج",
+      "visits": 70,
+      "interactions": 58,
+      "users": 61,
+      "sessions": 64
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "الاسمدة",
+      "visits": 118,
+      "interactions": 86,
+      "users": 103,
+      "sessions": 107
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "التربة والري",
+      "visits": 113,
+      "interactions": 90,
+      "users": 102,
+      "sessions": 106
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "التقويم الزراعي",
+      "visits": 74,
+      "interactions": 48,
+      "users": 67,
+      "sessions": 69
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "الحشرات",
+      "visits": 149,
+      "interactions": 112,
+      "users": 130,
+      "sessions": 134
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "الرئيسية",
+      "visits": 262,
+      "interactions": 195,
+      "users": 199,
+      "sessions": 213
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "العناصر الغذائية",
+      "visits": 85,
+      "interactions": 59,
+      "users": 81,
+      "sessions": 81
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "المبيدات",
+      "visits": 137,
+      "interactions": 120,
+      "users": 119,
+      "sessions": 126
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 203,
+      "interactions": 164,
+      "users": 162,
+      "sessions": 170
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "تشخيص الصور",
+      "visits": 118,
+      "interactions": 278,
+      "users": 105,
+      "sessions": 108
+    },
+    {
+      "date": "2026-06-09",
+      "page_name": "مخطط البرنامج",
+      "visits": 76,
+      "interactions": 64,
+      "users": 72,
+      "sessions": 73
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "الاسمدة",
+      "visits": 122,
+      "interactions": 82,
+      "users": 105,
+      "sessions": 107
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "التربة والري",
+      "visits": 131,
+      "interactions": 84,
+      "users": 114,
+      "sessions": 118
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "التقويم الزراعي",
+      "visits": 91,
+      "interactions": 67,
+      "users": 84,
+      "sessions": 86
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "الحشرات",
+      "visits": 139,
+      "interactions": 96,
+      "users": 111,
+      "sessions": 116
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "الرئيسية",
+      "visits": 250,
+      "interactions": 203,
+      "users": 195,
+      "sessions": 211
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "العناصر الغذائية",
+      "visits": 87,
+      "interactions": 77,
+      "users": 78,
+      "sessions": 84
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "المبيدات",
+      "visits": 143,
+      "interactions": 97,
+      "users": 125,
+      "sessions": 131
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 204,
+      "interactions": 156,
+      "users": 168,
+      "sessions": 180
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "تشخيص الصور",
+      "visits": 142,
+      "interactions": 365,
+      "users": 111,
+      "sessions": 122
+    },
+    {
+      "date": "2026-06-10",
+      "page_name": "مخطط البرنامج",
+      "visits": 67,
+      "interactions": 49,
+      "users": 62,
+      "sessions": 64
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "الاسمدة",
+      "visits": 119,
+      "interactions": 90,
+      "users": 101,
+      "sessions": 107
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "التربة والري",
+      "visits": 94,
+      "interactions": 66,
+      "users": 87,
+      "sessions": 89
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "التقويم الزراعي",
+      "visits": 102,
+      "interactions": 75,
+      "users": 95,
+      "sessions": 98
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "الحشرات",
+      "visits": 145,
+      "interactions": 95,
+      "users": 123,
+      "sessions": 127
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "الرئيسية",
+      "visits": 234,
+      "interactions": 171,
+      "users": 190,
+      "sessions": 200
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "العناصر الغذائية",
+      "visits": 73,
+      "interactions": 53,
+      "users": 71,
+      "sessions": 71
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "المبيدات",
+      "visits": 119,
+      "interactions": 80,
+      "users": 101,
+      "sessions": 103
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 217,
+      "interactions": 176,
+      "users": 171,
+      "sessions": 183
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "تشخيص الصور",
+      "visits": 137,
+      "interactions": 332,
+      "users": 111,
+      "sessions": 121
+    },
+    {
+      "date": "2026-06-11",
+      "page_name": "مخطط البرنامج",
+      "visits": 71,
+      "interactions": 57,
+      "users": 65,
+      "sessions": 66
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "الاسمدة",
+      "visits": 91,
+      "interactions": 63,
+      "users": 84,
+      "sessions": 86
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "التربة والري",
+      "visits": 94,
+      "interactions": 63,
+      "users": 86,
+      "sessions": 88
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "التقويم الزراعي",
+      "visits": 67,
+      "interactions": 49,
+      "users": 62,
+      "sessions": 63
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "الحشرات",
+      "visits": 121,
+      "interactions": 80,
+      "users": 101,
+      "sessions": 106
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "الرئيسية",
+      "visits": 251,
+      "interactions": 184,
+      "users": 193,
+      "sessions": 202
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "العناصر الغذائية",
+      "visits": 72,
+      "interactions": 56,
+      "users": 67,
+      "sessions": 68
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "المبيدات",
+      "visits": 126,
+      "interactions": 91,
+      "users": 112,
+      "sessions": 116
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 195,
+      "interactions": 153,
+      "users": 163,
+      "sessions": 171
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "تشخيص الصور",
+      "visits": 107,
+      "interactions": 269,
+      "users": 96,
+      "sessions": 98
+    },
+    {
+      "date": "2026-06-12",
+      "page_name": "مخطط البرنامج",
+      "visits": 74,
+      "interactions": 57,
+      "users": 69,
+      "sessions": 72
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "الاسمدة",
+      "visits": 92,
+      "interactions": 55,
+      "users": 82,
+      "sessions": 83
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "التربة والري",
+      "visits": 93,
+      "interactions": 64,
+      "users": 81,
+      "sessions": 84
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "التقويم الزراعي",
+      "visits": 71,
+      "interactions": 48,
+      "users": 67,
+      "sessions": 67
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "الحشرات",
+      "visits": 124,
+      "interactions": 91,
+      "users": 112,
+      "sessions": 115
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "الرئيسية",
+      "visits": 229,
+      "interactions": 157,
+      "users": 175,
+      "sessions": 187
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "العناصر الغذائية",
+      "visits": 70,
+      "interactions": 54,
+      "users": 61,
+      "sessions": 63
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "المبيدات",
+      "visits": 119,
+      "interactions": 83,
+      "users": 105,
+      "sessions": 106
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 133,
+      "interactions": 95,
+      "users": 112,
+      "sessions": 116
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "تشخيص الصور",
+      "visits": 97,
+      "interactions": 234,
+      "users": 89,
+      "sessions": 90
+    },
+    {
+      "date": "2026-06-13",
+      "page_name": "مخطط البرنامج",
+      "visits": 60,
+      "interactions": 55,
+      "users": 55,
+      "sessions": 58
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "الاسمدة",
+      "visits": 119,
+      "interactions": 66,
+      "users": 103,
+      "sessions": 105
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "التربة والري",
+      "visits": 113,
+      "interactions": 107,
+      "users": 95,
+      "sessions": 102
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "التقويم الزراعي",
+      "visits": 77,
+      "interactions": 61,
+      "users": 72,
+      "sessions": 74
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "الحشرات",
+      "visits": 139,
+      "interactions": 107,
+      "users": 116,
+      "sessions": 122
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "الرئيسية",
+      "visits": 268,
+      "interactions": 186,
+      "users": 199,
+      "sessions": 214
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "العناصر الغذائية",
+      "visits": 93,
+      "interactions": 70,
+      "users": 83,
+      "sessions": 85
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "المبيدات",
+      "visits": 131,
+      "interactions": 81,
+      "users": 107,
+      "sessions": 111
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 173,
+      "interactions": 121,
+      "users": 144,
+      "sessions": 150
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "تشخيص الصور",
+      "visits": 116,
+      "interactions": 290,
+      "users": 103,
+      "sessions": 108
+    },
+    {
+      "date": "2026-06-14",
+      "page_name": "مخطط البرنامج",
+      "visits": 75,
+      "interactions": 53,
+      "users": 72,
+      "sessions": 73
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "الاسمدة",
+      "visits": 108,
+      "interactions": 76,
+      "users": 97,
+      "sessions": 101
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "التربة والري",
+      "visits": 95,
+      "interactions": 76,
+      "users": 79,
+      "sessions": 84
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "التقويم الزراعي",
+      "visits": 79,
+      "interactions": 56,
+      "users": 73,
+      "sessions": 76
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "الحشرات",
+      "visits": 119,
+      "interactions": 86,
+      "users": 110,
+      "sessions": 113
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "الرئيسية",
+      "visits": 248,
+      "interactions": 168,
+      "users": 194,
+      "sessions": 211
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "العناصر الغذائية",
+      "visits": 95,
+      "interactions": 77,
+      "users": 90,
+      "sessions": 92
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "المبيدات",
+      "visits": 138,
+      "interactions": 103,
+      "users": 118,
+      "sessions": 121
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "المحاصيل والنباتات",
+      "visits": 217,
+      "interactions": 179,
+      "users": 175,
+      "sessions": 186
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "تشخيص الصور",
+      "visits": 119,
+      "interactions": 299,
+      "users": 102,
+      "sessions": 109
+    },
+    {
+      "date": "2026-06-15",
+      "page_name": "مخطط البرنامج",
+      "visits": 70,
+      "interactions": 58,
+      "users": 65,
+      "sessions": 68
+    }
+  ],
+  "trend": [
+    {
+      "date": "2026-05-02",
+      "visits": 648,
+      "interactions": 563,
+      "users": 237,
+      "diagnoses": 26,
+      "success_rate": 0.8076923076923077
+    },
+    {
+      "date": "2026-05-03",
+      "visits": 1081,
+      "interactions": 965,
+      "users": 357,
+      "diagnoses": 60,
+      "success_rate": 0.75
+    },
+    {
+      "date": "2026-05-04",
+      "visits": 883,
+      "interactions": 824,
+      "users": 307,
+      "diagnoses": 48,
+      "success_rate": 0.7708333333333334
+    },
+    {
+      "date": "2026-05-05",
+      "visits": 1103,
+      "interactions": 944,
+      "users": 371,
+      "diagnoses": 56,
+      "success_rate": 0.7321428571428571
+    },
+    {
+      "date": "2026-05-06",
+      "visits": 938,
+      "interactions": 857,
+      "users": 329,
+      "diagnoses": 61,
+      "success_rate": 0.7213114754098361
+    },
+    {
+      "date": "2026-05-07",
+      "visits": 923,
+      "interactions": 837,
+      "users": 316,
+      "diagnoses": 52,
+      "success_rate": 0.7884615384615384
+    },
+    {
+      "date": "2026-05-08",
+      "visits": 929,
+      "interactions": 816,
+      "users": 319,
+      "diagnoses": 45,
+      "success_rate": 0.6666666666666666
+    },
+    {
+      "date": "2026-05-09",
+      "visits": 725,
+      "interactions": 625,
+      "users": 260,
+      "diagnoses": 38,
+      "success_rate": 0.7631578947368421
+    },
+    {
+      "date": "2026-05-10",
+      "visits": 1021,
+      "interactions": 911,
+      "users": 334,
+      "diagnoses": 63,
+      "success_rate": 0.6984126984126984
+    },
+    {
+      "date": "2026-05-11",
+      "visits": 921,
+      "interactions": 819,
+      "users": 303,
+      "diagnoses": 48,
+      "success_rate": 0.7291666666666666
+    },
+    {
+      "date": "2026-05-12",
+      "visits": 1020,
+      "interactions": 911,
+      "users": 363,
+      "diagnoses": 56,
+      "success_rate": 0.7142857142857143
+    },
+    {
+      "date": "2026-05-13",
+      "visits": 1204,
+      "interactions": 1024,
+      "users": 386,
+      "diagnoses": 43,
+      "success_rate": 0.6976744186046512
+    },
+    {
+      "date": "2026-05-14",
+      "visits": 1070,
+      "interactions": 962,
+      "users": 377,
+      "diagnoses": 59,
+      "success_rate": 0.6101694915254238
+    },
+    {
+      "date": "2026-05-15",
+      "visits": 747,
+      "interactions": 640,
+      "users": 269,
+      "diagnoses": 30,
+      "success_rate": 0.6666666666666666
+    },
+    {
+      "date": "2026-05-16",
+      "visits": 809,
+      "interactions": 791,
+      "users": 291,
+      "diagnoses": 51,
+      "success_rate": 0.803921568627451
+    },
+    {
+      "date": "2026-05-17",
+      "visits": 903,
+      "interactions": 829,
+      "users": 316,
+      "diagnoses": 56,
+      "success_rate": 0.6964285714285714
+    },
+    {
+      "date": "2026-05-18",
+      "visits": 798,
+      "interactions": 693,
+      "users": 275,
+      "diagnoses": 39,
+      "success_rate": 0.6410256410256411
+    },
+    {
+      "date": "2026-05-19",
+      "visits": 871,
+      "interactions": 780,
+      "users": 305,
+      "diagnoses": 56,
+      "success_rate": 0.7142857142857143
+    },
+    {
+      "date": "2026-05-20",
+      "visits": 808,
+      "interactions": 723,
+      "users": 288,
+      "diagnoses": 50,
+      "success_rate": 0.78
+    },
+    {
+      "date": "2026-05-21",
+      "visits": 783,
+      "interactions": 680,
+      "users": 293,
+      "diagnoses": 46,
+      "success_rate": 0.7391304347826086
+    },
+    {
+      "date": "2026-05-22",
+      "visits": 522,
+      "interactions": 432,
+      "users": 199,
+      "diagnoses": 27,
+      "success_rate": 0.6296296296296297
+    },
+    {
+      "date": "2026-05-23",
+      "visits": 590,
+      "interactions": 525,
+      "users": 222,
+      "diagnoses": 35,
+      "success_rate": 0.7142857142857143
+    },
+    {
+      "date": "2026-05-24",
+      "visits": 694,
+      "interactions": 605,
+      "users": 259,
+      "diagnoses": 38,
+      "success_rate": 0.7105263157894737
+    },
+    {
+      "date": "2026-05-25",
+      "visits": 758,
+      "interactions": 703,
+      "users": 284,
+      "diagnoses": 51,
+      "success_rate": 0.6862745098039216
+    },
+    {
+      "date": "2026-05-26",
+      "visits": 785,
+      "interactions": 679,
+      "users": 285,
+      "diagnoses": 41,
+      "success_rate": 0.7560975609756098
+    },
+    {
+      "date": "2026-05-27",
+      "visits": 679,
+      "interactions": 629,
+      "users": 248,
+      "diagnoses": 48,
+      "success_rate": 0.6666666666666666
+    },
+    {
+      "date": "2026-05-28",
+      "visits": 808,
+      "interactions": 771,
+      "users": 284,
+      "diagnoses": 66,
+      "success_rate": 0.6818181818181818
+    },
+    {
+      "date": "2026-05-29",
+      "visits": 743,
+      "interactions": 656,
+      "users": 261,
+      "diagnoses": 42,
+      "success_rate": 0.6904761904761905
+    },
+    {
+      "date": "2026-05-30",
+      "visits": 701,
+      "interactions": 625,
+      "users": 251,
+      "diagnoses": 45,
+      "success_rate": 0.6444444444444445
+    },
+    {
+      "date": "2026-05-31",
+      "visits": 798,
+      "interactions": 749,
+      "users": 289,
+      "diagnoses": 52,
+      "success_rate": 0.8076923076923077
+    },
+    {
+      "date": "2026-06-01",
+      "visits": 1058,
+      "interactions": 981,
+      "users": 339,
+      "diagnoses": 68,
+      "success_rate": 0.6911764705882353
+    },
+    {
+      "date": "2026-06-02",
+      "visits": 917,
+      "interactions": 818,
+      "users": 305,
+      "diagnoses": 54,
+      "success_rate": 0.6481481481481481
+    },
+    {
+      "date": "2026-06-03",
+      "visits": 1015,
+      "interactions": 879,
+      "users": 348,
+      "diagnoses": 59,
+      "success_rate": 0.8135593220338984
+    },
+    {
+      "date": "2026-06-04",
+      "visits": 1146,
+      "interactions": 1038,
+      "users": 366,
+      "diagnoses": 70,
+      "success_rate": 0.7571428571428571
+    },
+    {
+      "date": "2026-06-05",
+      "visits": 1042,
+      "interactions": 946,
+      "users": 349,
+      "diagnoses": 64,
+      "success_rate": 0.6875
+    },
+    {
+      "date": "2026-06-06",
+      "visits": 1024,
+      "interactions": 930,
+      "users": 357,
+      "diagnoses": 65,
+      "success_rate": 0.6923076923076923
+    },
+    {
+      "date": "2026-06-07",
+      "visits": 1179,
+      "interactions": 1041,
+      "users": 416,
+      "diagnoses": 73,
+      "success_rate": 0.7534246575342466
+    },
+    {
+      "date": "2026-06-08",
+      "visits": 1186,
+      "interactions": 1060,
+      "users": 382,
+      "diagnoses": 77,
+      "success_rate": 0.7272727272727273
+    },
+    {
+      "date": "2026-06-09",
+      "visits": 1335,
+      "interactions": 1216,
+      "users": 441,
+      "diagnoses": 73,
+      "success_rate": 0.7534246575342466
+    },
+    {
+      "date": "2026-06-10",
+      "visits": 1376,
+      "interactions": 1276,
+      "users": 446,
+      "diagnoses": 93,
+      "success_rate": 0.7311827956989247
+    },
+    {
+      "date": "2026-06-11",
+      "visits": 1311,
+      "interactions": 1195,
+      "users": 436,
+      "diagnoses": 91,
+      "success_rate": 0.6813186813186813
+    },
+    {
+      "date": "2026-06-12",
+      "visits": 1198,
+      "interactions": 1065,
+      "users": 409,
+      "diagnoses": 75,
+      "success_rate": 0.72
+    },
+    {
+      "date": "2026-06-13",
+      "visits": 1088,
+      "interactions": 936,
+      "users": 371,
+      "diagnoses": 60,
+      "success_rate": 0.6833333333333333
+    },
+    {
+      "date": "2026-06-14",
+      "visits": 1304,
+      "interactions": 1142,
+      "users": 418,
+      "diagnoses": 72,
+      "success_rate": 0.7777777777777778
+    },
+    {
+      "date": "2026-06-15",
+      "visits": 1288,
+      "interactions": 1178,
+      "users": 438,
+      "diagnoses": 82,
+      "success_rate": 0.6707317073170732
+    }
+  ],
+  "event_mix": [
+    {
+      "event_name": "cta_click",
+      "count": 10845
+    },
+    {
+      "event_name": "content_expand",
+      "count": 8901
+    },
+    {
+      "event_name": "search",
+      "count": 8101
+    },
+    {
+      "event_name": "bookmark",
+      "count": 3560
+    },
+    {
+      "event_name": "image_upload",
+      "count": 2504
+    },
+    {
+      "event_name": "diagnosis_result",
+      "count": 2504
+    },
+    {
+      "event_name": "form_submit",
+      "count": 1854
+    }
+  ],
+  "event_daily": [
+    {
+      "date": "2026-05-02",
+      "event_name": "bookmark",
+      "count": 59
+    },
+    {
+      "date": "2026-05-02",
+      "event_name": "content_expand",
+      "count": 139
+    },
+    {
+      "date": "2026-05-02",
+      "event_name": "cta_click",
+      "count": 161
+    },
+    {
+      "date": "2026-05-02",
+      "event_name": "diagnosis_result",
+      "count": 26
+    },
+    {
+      "date": "2026-05-02",
+      "event_name": "form_submit",
+      "count": 27
+    },
+    {
+      "date": "2026-05-02",
+      "event_name": "image_upload",
+      "count": 26
+    },
+    {
+      "date": "2026-05-02",
+      "event_name": "search",
+      "count": 125
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "bookmark",
+      "count": 91
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "content_expand",
+      "count": 222
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "cta_click",
+      "count": 250
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "diagnosis_result",
+      "count": 60
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "form_submit",
+      "count": 47
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "image_upload",
+      "count": 60
+    },
+    {
+      "date": "2026-05-03",
+      "event_name": "search",
+      "count": 235
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "bookmark",
+      "count": 76
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "content_expand",
+      "count": 191
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "cta_click",
+      "count": 242
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "diagnosis_result",
+      "count": 48
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "form_submit",
+      "count": 37
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "image_upload",
+      "count": 48
+    },
+    {
+      "date": "2026-05-04",
+      "event_name": "search",
+      "count": 182
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "bookmark",
+      "count": 93
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "content_expand",
+      "count": 219
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "cta_click",
+      "count": 284
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "diagnosis_result",
+      "count": 56
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "form_submit",
+      "count": 42
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "image_upload",
+      "count": 56
+    },
+    {
+      "date": "2026-05-05",
+      "event_name": "search",
+      "count": 194
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "bookmark",
+      "count": 75
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "content_expand",
+      "count": 190
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "cta_click",
+      "count": 256
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "diagnosis_result",
+      "count": 61
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "form_submit",
+      "count": 38
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "image_upload",
+      "count": 61
+    },
+    {
+      "date": "2026-05-06",
+      "event_name": "search",
+      "count": 176
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "bookmark",
+      "count": 80
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "content_expand",
+      "count": 223
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "cta_click",
+      "count": 230
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "diagnosis_result",
+      "count": 52
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "form_submit",
+      "count": 27
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "image_upload",
+      "count": 52
+    },
+    {
+      "date": "2026-05-07",
+      "event_name": "search",
+      "count": 173
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "bookmark",
+      "count": 90
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "content_expand",
+      "count": 186
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "cta_click",
+      "count": 228
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "diagnosis_result",
+      "count": 45
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "form_submit",
+      "count": 39
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "image_upload",
+      "count": 45
+    },
+    {
+      "date": "2026-05-08",
+      "event_name": "search",
+      "count": 183
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "bookmark",
+      "count": 61
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "content_expand",
+      "count": 138
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "cta_click",
+      "count": 174
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "diagnosis_result",
+      "count": 38
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "form_submit",
+      "count": 31
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "image_upload",
+      "count": 38
+    },
+    {
+      "date": "2026-05-09",
+      "event_name": "search",
+      "count": 145
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "bookmark",
+      "count": 78
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "content_expand",
+      "count": 206
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "cta_click",
+      "count": 274
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "diagnosis_result",
+      "count": 63
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "form_submit",
+      "count": 40
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "image_upload",
+      "count": 63
+    },
+    {
+      "date": "2026-05-10",
+      "event_name": "search",
+      "count": 187
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "bookmark",
+      "count": 74
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "content_expand",
+      "count": 201
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "cta_click",
+      "count": 240
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "diagnosis_result",
+      "count": 48
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "form_submit",
+      "count": 38
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "image_upload",
+      "count": 48
+    },
+    {
+      "date": "2026-05-11",
+      "event_name": "search",
+      "count": 170
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "bookmark",
+      "count": 81
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "content_expand",
+      "count": 211
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "cta_click",
+      "count": 278
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "diagnosis_result",
+      "count": 56
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "form_submit",
+      "count": 36
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "image_upload",
+      "count": 56
+    },
+    {
+      "date": "2026-05-12",
+      "event_name": "search",
+      "count": 193
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "bookmark",
+      "count": 87
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "content_expand",
+      "count": 269
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "cta_click",
+      "count": 299
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "diagnosis_result",
+      "count": 43
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "form_submit",
+      "count": 54
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "image_upload",
+      "count": 43
+    },
+    {
+      "date": "2026-05-13",
+      "event_name": "search",
+      "count": 229
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "bookmark",
+      "count": 81
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "content_expand",
+      "count": 228
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "cta_click",
+      "count": 277
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "diagnosis_result",
+      "count": 59
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "form_submit",
+      "count": 51
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "image_upload",
+      "count": 59
+    },
+    {
+      "date": "2026-05-14",
+      "event_name": "search",
+      "count": 207
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "bookmark",
+      "count": 57
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "content_expand",
+      "count": 158
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "cta_click",
+      "count": 186
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "diagnosis_result",
+      "count": 30
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "form_submit",
+      "count": 32
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "image_upload",
+      "count": 30
+    },
+    {
+      "date": "2026-05-15",
+      "event_name": "search",
+      "count": 147
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "bookmark",
+      "count": 91
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "content_expand",
+      "count": 183
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "cta_click",
+      "count": 217
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "diagnosis_result",
+      "count": 51
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "form_submit",
+      "count": 36
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "image_upload",
+      "count": 51
+    },
+    {
+      "date": "2026-05-16",
+      "event_name": "search",
+      "count": 162
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "bookmark",
+      "count": 75
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "content_expand",
+      "count": 183
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "cta_click",
+      "count": 254
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "diagnosis_result",
+      "count": 56
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "form_submit",
+      "count": 34
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "image_upload",
+      "count": 56
+    },
+    {
+      "date": "2026-05-17",
+      "event_name": "search",
+      "count": 171
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "bookmark",
+      "count": 66
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "content_expand",
+      "count": 176
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "cta_click",
+      "count": 189
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "diagnosis_result",
+      "count": 39
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "form_submit",
+      "count": 36
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "image_upload",
+      "count": 39
+    },
+    {
+      "date": "2026-05-18",
+      "event_name": "search",
+      "count": 148
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "bookmark",
+      "count": 78
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "content_expand",
+      "count": 180
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "cta_click",
+      "count": 209
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "diagnosis_result",
+      "count": 56
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "form_submit",
+      "count": 43
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "image_upload",
+      "count": 56
+    },
+    {
+      "date": "2026-05-19",
+      "event_name": "search",
+      "count": 158
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "bookmark",
+      "count": 73
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "content_expand",
+      "count": 178
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "cta_click",
+      "count": 193
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "diagnosis_result",
+      "count": 50
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "form_submit",
+      "count": 40
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "image_upload",
+      "count": 50
+    },
+    {
+      "date": "2026-05-20",
+      "event_name": "search",
+      "count": 139
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "bookmark",
+      "count": 72
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "content_expand",
+      "count": 161
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "cta_click",
+      "count": 181
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "diagnosis_result",
+      "count": 46
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "form_submit",
+      "count": 29
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "image_upload",
+      "count": 46
+    },
+    {
+      "date": "2026-05-21",
+      "event_name": "search",
+      "count": 145
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "bookmark",
+      "count": 42
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "content_expand",
+      "count": 92
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "cta_click",
+      "count": 132
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "diagnosis_result",
+      "count": 27
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "form_submit",
+      "count": 15
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "image_upload",
+      "count": 27
+    },
+    {
+      "date": "2026-05-22",
+      "event_name": "search",
+      "count": 97
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "bookmark",
+      "count": 56
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "content_expand",
+      "count": 125
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "cta_click",
+      "count": 160
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "diagnosis_result",
+      "count": 35
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "form_submit",
+      "count": 18
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "image_upload",
+      "count": 35
+    },
+    {
+      "date": "2026-05-23",
+      "event_name": "search",
+      "count": 96
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "bookmark",
+      "count": 51
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "content_expand",
+      "count": 150
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "cta_click",
+      "count": 168
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "diagnosis_result",
+      "count": 38
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "form_submit",
+      "count": 35
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "image_upload",
+      "count": 38
+    },
+    {
+      "date": "2026-05-24",
+      "event_name": "search",
+      "count": 125
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "bookmark",
+      "count": 71
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "content_expand",
+      "count": 158
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "cta_click",
+      "count": 200
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "diagnosis_result",
+      "count": 51
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "form_submit",
+      "count": 36
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "image_upload",
+      "count": 51
+    },
+    {
+      "date": "2026-05-25",
+      "event_name": "search",
+      "count": 136
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "bookmark",
+      "count": 75
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "content_expand",
+      "count": 151
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "cta_click",
+      "count": 185
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "diagnosis_result",
+      "count": 41
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "form_submit",
+      "count": 36
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "image_upload",
+      "count": 41
+    },
+    {
+      "date": "2026-05-26",
+      "event_name": "search",
+      "count": 150
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "bookmark",
+      "count": 45
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "content_expand",
+      "count": 153
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "cta_click",
+      "count": 172
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "diagnosis_result",
+      "count": 48
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "form_submit",
+      "count": 37
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "image_upload",
+      "count": 48
+    },
+    {
+      "date": "2026-05-27",
+      "event_name": "search",
+      "count": 126
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "bookmark",
+      "count": 54
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "content_expand",
+      "count": 189
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "cta_click",
+      "count": 203
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "diagnosis_result",
+      "count": 66
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "form_submit",
+      "count": 37
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "image_upload",
+      "count": 66
+    },
+    {
+      "date": "2026-05-28",
+      "event_name": "search",
+      "count": 156
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "bookmark",
+      "count": 50
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "content_expand",
+      "count": 167
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "cta_click",
+      "count": 193
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "diagnosis_result",
+      "count": 42
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "form_submit",
+      "count": 29
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "image_upload",
+      "count": 42
+    },
+    {
+      "date": "2026-05-29",
+      "event_name": "search",
+      "count": 133
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "bookmark",
+      "count": 45
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "content_expand",
+      "count": 149
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "cta_click",
+      "count": 195
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "diagnosis_result",
+      "count": 45
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "form_submit",
+      "count": 29
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "image_upload",
+      "count": 45
+    },
+    {
+      "date": "2026-05-30",
+      "event_name": "search",
+      "count": 117
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "bookmark",
+      "count": 86
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "content_expand",
+      "count": 160
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "cta_click",
+      "count": 229
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "diagnosis_result",
+      "count": 52
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "form_submit",
+      "count": 33
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "image_upload",
+      "count": 52
+    },
+    {
+      "date": "2026-05-31",
+      "event_name": "search",
+      "count": 137
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "bookmark",
+      "count": 86
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "content_expand",
+      "count": 228
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "cta_click",
+      "count": 276
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "diagnosis_result",
+      "count": 68
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "form_submit",
+      "count": 42
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "image_upload",
+      "count": 68
+    },
+    {
+      "date": "2026-06-01",
+      "event_name": "search",
+      "count": 213
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "bookmark",
+      "count": 72
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "content_expand",
+      "count": 176
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "cta_click",
+      "count": 226
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "diagnosis_result",
+      "count": 54
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "form_submit",
+      "count": 44
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "image_upload",
+      "count": 54
+    },
+    {
+      "date": "2026-06-02",
+      "event_name": "search",
+      "count": 192
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "bookmark",
+      "count": 68
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "content_expand",
+      "count": 195
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "cta_click",
+      "count": 263
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "diagnosis_result",
+      "count": 59
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "form_submit",
+      "count": 48
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "image_upload",
+      "count": 59
+    },
+    {
+      "date": "2026-06-03",
+      "event_name": "search",
+      "count": 187
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "bookmark",
+      "count": 105
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "content_expand",
+      "count": 236
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "cta_click",
+      "count": 278
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "diagnosis_result",
+      "count": 70
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "form_submit",
+      "count": 54
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "image_upload",
+      "count": 70
+    },
+    {
+      "date": "2026-06-04",
+      "event_name": "search",
+      "count": 225
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "bookmark",
+      "count": 103
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "content_expand",
+      "count": 225
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "cta_click",
+      "count": 253
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "diagnosis_result",
+      "count": 64
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "form_submit",
+      "count": 41
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "image_upload",
+      "count": 64
+    },
+    {
+      "date": "2026-06-05",
+      "event_name": "search",
+      "count": 196
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "bookmark",
+      "count": 112
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "content_expand",
+      "count": 200
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "cta_click",
+      "count": 246
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "diagnosis_result",
+      "count": 65
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "form_submit",
+      "count": 48
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "image_upload",
+      "count": 65
+    },
+    {
+      "date": "2026-06-06",
+      "event_name": "search",
+      "count": 194
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "bookmark",
+      "count": 87
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "content_expand",
+      "count": 247
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "cta_click",
+      "count": 289
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "diagnosis_result",
+      "count": 73
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "form_submit",
+      "count": 59
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "image_upload",
+      "count": 73
+    },
+    {
+      "date": "2026-06-07",
+      "event_name": "search",
+      "count": 213
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "bookmark",
+      "count": 102
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "content_expand",
+      "count": 227
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "cta_click",
+      "count": 306
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "diagnosis_result",
+      "count": 77
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "form_submit",
+      "count": 49
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "image_upload",
+      "count": 77
+    },
+    {
+      "date": "2026-06-08",
+      "event_name": "search",
+      "count": 222
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "bookmark",
+      "count": 111
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "content_expand",
+      "count": 277
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "cta_click",
+      "count": 347
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "diagnosis_result",
+      "count": 73
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "form_submit",
+      "count": 68
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "image_upload",
+      "count": 73
+    },
+    {
+      "date": "2026-06-09",
+      "event_name": "search",
+      "count": 267
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "bookmark",
+      "count": 118
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "content_expand",
+      "count": 283
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "cta_click",
+      "count": 326
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "diagnosis_result",
+      "count": 93
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "form_submit",
+      "count": 72
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "image_upload",
+      "count": 93
+    },
+    {
+      "date": "2026-06-10",
+      "event_name": "search",
+      "count": 291
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "bookmark",
+      "count": 95
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "content_expand",
+      "count": 261
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "cta_click",
+      "count": 346
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "diagnosis_result",
+      "count": 91
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "form_submit",
+      "count": 68
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "image_upload",
+      "count": 91
+    },
+    {
+      "date": "2026-06-11",
+      "event_name": "search",
+      "count": 243
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "bookmark",
+      "count": 79
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "content_expand",
+      "count": 261
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "cta_click",
+      "count": 310
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "diagnosis_result",
+      "count": 75
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "form_submit",
+      "count": 53
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "image_upload",
+      "count": 75
+    },
+    {
+      "date": "2026-06-12",
+      "event_name": "search",
+      "count": 212
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "bookmark",
+      "count": 90
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "content_expand",
+      "count": 227
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "cta_click",
+      "count": 261
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "diagnosis_result",
+      "count": 60
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "form_submit",
+      "count": 45
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "image_upload",
+      "count": 60
+    },
+    {
+      "date": "2026-06-13",
+      "event_name": "search",
+      "count": 193
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "bookmark",
+      "count": 96
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "content_expand",
+      "count": 255
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "cta_click",
+      "count": 346
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "diagnosis_result",
+      "count": 72
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "form_submit",
+      "count": 58
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "image_upload",
+      "count": 72
+    },
+    {
+      "date": "2026-06-14",
+      "event_name": "search",
+      "count": 243
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "bookmark",
+      "count": 123
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "content_expand",
+      "count": 267
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "cta_click",
+      "count": 313
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "diagnosis_result",
+      "count": 82
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "form_submit",
+      "count": 43
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "image_upload",
+      "count": 82
+    },
+    {
+      "date": "2026-06-15",
+      "event_name": "search",
+      "count": 268
+    }
+  ],
+  "diagnosis_by_crop": [
+    {
+      "crop_type": "Grape",
+      "diagnoses": 445,
+      "successful": 311
+    },
+    {
+      "crop_type": "Corn",
+      "diagnoses": 431,
+      "successful": 297
+    },
+    {
+      "crop_type": "Tomato",
+      "diagnoses": 414,
+      "successful": 304
+    },
+    {
+      "crop_type": "Cotton",
+      "diagnoses": 414,
+      "successful": 312
+    },
+    {
+      "crop_type": "Pepper",
+      "diagnoses": 406,
+      "successful": 279
+    },
+    {
+      "crop_type": "Potato",
+      "diagnoses": 394,
+      "successful": 294
+    }
+  ],
+  "diagnosis_crop_daily": [
+    {
+      "date": "2026-05-02",
+      "crop_type": "Corn",
+      "diagnoses": 4,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-02",
+      "crop_type": "Cotton",
+      "diagnoses": 2,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-02",
+      "crop_type": "Grape",
+      "diagnoses": 3,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-02",
+      "crop_type": "Pepper",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-02",
+      "crop_type": "Potato",
+      "diagnoses": 4,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-02",
+      "crop_type": "Tomato",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-03",
+      "crop_type": "Corn",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-03",
+      "crop_type": "Cotton",
+      "diagnoses": 12,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-03",
+      "crop_type": "Grape",
+      "diagnoses": 13,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-03",
+      "crop_type": "Pepper",
+      "diagnoses": 12,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-03",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-03",
+      "crop_type": "Tomato",
+      "diagnoses": 10,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-04",
+      "crop_type": "Corn",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-04",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-04",
+      "crop_type": "Grape",
+      "diagnoses": 3,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-04",
+      "crop_type": "Pepper",
+      "diagnoses": 5,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-04",
+      "crop_type": "Potato",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-04",
+      "crop_type": "Tomato",
+      "diagnoses": 15,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-05",
+      "crop_type": "Corn",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-05",
+      "crop_type": "Cotton",
+      "diagnoses": 11,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-05",
+      "crop_type": "Grape",
+      "diagnoses": 11,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-05",
+      "crop_type": "Pepper",
+      "diagnoses": 6,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-05",
+      "crop_type": "Potato",
+      "diagnoses": 10,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-05",
+      "crop_type": "Tomato",
+      "diagnoses": 11,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-06",
+      "crop_type": "Corn",
+      "diagnoses": 11,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-06",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-06",
+      "crop_type": "Grape",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-06",
+      "crop_type": "Pepper",
+      "diagnoses": 6,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-06",
+      "crop_type": "Potato",
+      "diagnoses": 14,
+      "successful": 11
+    },
+    {
+      "date": "2026-05-06",
+      "crop_type": "Tomato",
+      "diagnoses": 11,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-07",
+      "crop_type": "Corn",
+      "diagnoses": 11,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-07",
+      "crop_type": "Cotton",
+      "diagnoses": 3,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-07",
+      "crop_type": "Grape",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-07",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-07",
+      "crop_type": "Potato",
+      "diagnoses": 7,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-07",
+      "crop_type": "Tomato",
+      "diagnoses": 16,
+      "successful": 12
+    },
+    {
+      "date": "2026-05-08",
+      "crop_type": "Corn",
+      "diagnoses": 12,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-08",
+      "crop_type": "Cotton",
+      "diagnoses": 4,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-08",
+      "crop_type": "Grape",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-08",
+      "crop_type": "Pepper",
+      "diagnoses": 6,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-08",
+      "crop_type": "Potato",
+      "diagnoses": 6,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-08",
+      "crop_type": "Tomato",
+      "diagnoses": 6,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-09",
+      "crop_type": "Corn",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-09",
+      "crop_type": "Cotton",
+      "diagnoses": 9,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-09",
+      "crop_type": "Grape",
+      "diagnoses": 6,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-09",
+      "crop_type": "Pepper",
+      "diagnoses": 6,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-09",
+      "crop_type": "Potato",
+      "diagnoses": 9,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-09",
+      "crop_type": "Tomato",
+      "diagnoses": 3,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-10",
+      "crop_type": "Corn",
+      "diagnoses": 12,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-10",
+      "crop_type": "Cotton",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-10",
+      "crop_type": "Grape",
+      "diagnoses": 10,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-10",
+      "crop_type": "Pepper",
+      "diagnoses": 10,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-10",
+      "crop_type": "Potato",
+      "diagnoses": 10,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-10",
+      "crop_type": "Tomato",
+      "diagnoses": 12,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-11",
+      "crop_type": "Corn",
+      "diagnoses": 13,
+      "successful": 11
+    },
+    {
+      "date": "2026-05-11",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-11",
+      "crop_type": "Grape",
+      "diagnoses": 5,
+      "successful": 1
+    },
+    {
+      "date": "2026-05-11",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-11",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-11",
+      "crop_type": "Tomato",
+      "diagnoses": 9,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-12",
+      "crop_type": "Corn",
+      "diagnoses": 7,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-12",
+      "crop_type": "Cotton",
+      "diagnoses": 10,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-12",
+      "crop_type": "Grape",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-12",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-12",
+      "crop_type": "Potato",
+      "diagnoses": 16,
+      "successful": 11
+    },
+    {
+      "date": "2026-05-12",
+      "crop_type": "Tomato",
+      "diagnoses": 9,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-13",
+      "crop_type": "Corn",
+      "diagnoses": 6,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-13",
+      "crop_type": "Cotton",
+      "diagnoses": 10,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-13",
+      "crop_type": "Grape",
+      "diagnoses": 9,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-13",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-13",
+      "crop_type": "Potato",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-13",
+      "crop_type": "Tomato",
+      "diagnoses": 3,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-14",
+      "crop_type": "Corn",
+      "diagnoses": 11,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-14",
+      "crop_type": "Cotton",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-14",
+      "crop_type": "Grape",
+      "diagnoses": 15,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-14",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-14",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-14",
+      "crop_type": "Tomato",
+      "diagnoses": 9,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-15",
+      "crop_type": "Corn",
+      "diagnoses": 7,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-15",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-15",
+      "crop_type": "Grape",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-15",
+      "crop_type": "Pepper",
+      "diagnoses": 4,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-15",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-15",
+      "crop_type": "Tomato",
+      "diagnoses": 1,
+      "successful": 1
+    },
+    {
+      "date": "2026-05-16",
+      "crop_type": "Corn",
+      "diagnoses": 11,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-16",
+      "crop_type": "Cotton",
+      "diagnoses": 6,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-16",
+      "crop_type": "Grape",
+      "diagnoses": 8,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-16",
+      "crop_type": "Pepper",
+      "diagnoses": 11,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-16",
+      "crop_type": "Potato",
+      "diagnoses": 12,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-16",
+      "crop_type": "Tomato",
+      "diagnoses": 3,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-17",
+      "crop_type": "Corn",
+      "diagnoses": 11,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-17",
+      "crop_type": "Cotton",
+      "diagnoses": 10,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-17",
+      "crop_type": "Grape",
+      "diagnoses": 10,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-17",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-17",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-17",
+      "crop_type": "Tomato",
+      "diagnoses": 12,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-18",
+      "crop_type": "Corn",
+      "diagnoses": 6,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-18",
+      "crop_type": "Cotton",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-18",
+      "crop_type": "Grape",
+      "diagnoses": 9,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-18",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-18",
+      "crop_type": "Potato",
+      "diagnoses": 6,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-18",
+      "crop_type": "Tomato",
+      "diagnoses": 6,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-19",
+      "crop_type": "Corn",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-19",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-19",
+      "crop_type": "Grape",
+      "diagnoses": 14,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-19",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-19",
+      "crop_type": "Potato",
+      "diagnoses": 10,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-19",
+      "crop_type": "Tomato",
+      "diagnoses": 9,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-20",
+      "crop_type": "Corn",
+      "diagnoses": 6,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-20",
+      "crop_type": "Cotton",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-20",
+      "crop_type": "Grape",
+      "diagnoses": 12,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-20",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-20",
+      "crop_type": "Potato",
+      "diagnoses": 8,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-20",
+      "crop_type": "Tomato",
+      "diagnoses": 7,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-21",
+      "crop_type": "Corn",
+      "diagnoses": 4,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-21",
+      "crop_type": "Cotton",
+      "diagnoses": 10,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-21",
+      "crop_type": "Grape",
+      "diagnoses": 6,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-21",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-21",
+      "crop_type": "Potato",
+      "diagnoses": 13,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-21",
+      "crop_type": "Tomato",
+      "diagnoses": 6,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-22",
+      "crop_type": "Corn",
+      "diagnoses": 4,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-22",
+      "crop_type": "Cotton",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-22",
+      "crop_type": "Grape",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-22",
+      "crop_type": "Pepper",
+      "diagnoses": 10,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-22",
+      "crop_type": "Potato",
+      "diagnoses": 2,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-22",
+      "crop_type": "Tomato",
+      "diagnoses": 1,
+      "successful": 1
+    },
+    {
+      "date": "2026-05-23",
+      "crop_type": "Corn",
+      "diagnoses": 3,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-23",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-23",
+      "crop_type": "Grape",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-23",
+      "crop_type": "Pepper",
+      "diagnoses": 9,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-23",
+      "crop_type": "Potato",
+      "diagnoses": 3,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-23",
+      "crop_type": "Tomato",
+      "diagnoses": 5,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-24",
+      "crop_type": "Corn",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-24",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-24",
+      "crop_type": "Grape",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-24",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-24",
+      "crop_type": "Potato",
+      "diagnoses": 2,
+      "successful": 1
+    },
+    {
+      "date": "2026-05-24",
+      "crop_type": "Tomato",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-25",
+      "crop_type": "Corn",
+      "diagnoses": 12,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-25",
+      "crop_type": "Cotton",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-25",
+      "crop_type": "Grape",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-25",
+      "crop_type": "Pepper",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-25",
+      "crop_type": "Potato",
+      "diagnoses": 7,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-25",
+      "crop_type": "Tomato",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-26",
+      "crop_type": "Corn",
+      "diagnoses": 6,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-26",
+      "crop_type": "Cotton",
+      "diagnoses": 5,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-26",
+      "crop_type": "Grape",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-26",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-26",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-26",
+      "crop_type": "Tomato",
+      "diagnoses": 7,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-27",
+      "crop_type": "Corn",
+      "diagnoses": 14,
+      "successful": 12
+    },
+    {
+      "date": "2026-05-27",
+      "crop_type": "Cotton",
+      "diagnoses": 4,
+      "successful": 2
+    },
+    {
+      "date": "2026-05-27",
+      "crop_type": "Grape",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-27",
+      "crop_type": "Pepper",
+      "diagnoses": 12,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-27",
+      "crop_type": "Potato",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-27",
+      "crop_type": "Tomato",
+      "diagnoses": 3,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-28",
+      "crop_type": "Corn",
+      "diagnoses": 17,
+      "successful": 11
+    },
+    {
+      "date": "2026-05-28",
+      "crop_type": "Cotton",
+      "diagnoses": 8,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-28",
+      "crop_type": "Grape",
+      "diagnoses": 7,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-28",
+      "crop_type": "Pepper",
+      "diagnoses": 15,
+      "successful": 12
+    },
+    {
+      "date": "2026-05-28",
+      "crop_type": "Potato",
+      "diagnoses": 6,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-28",
+      "crop_type": "Tomato",
+      "diagnoses": 13,
+      "successful": 10
+    },
+    {
+      "date": "2026-05-29",
+      "crop_type": "Corn",
+      "diagnoses": 6,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-29",
+      "crop_type": "Cotton",
+      "diagnoses": 6,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-29",
+      "crop_type": "Grape",
+      "diagnoses": 6,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-29",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-29",
+      "crop_type": "Potato",
+      "diagnoses": 9,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-29",
+      "crop_type": "Tomato",
+      "diagnoses": 7,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-30",
+      "crop_type": "Corn",
+      "diagnoses": 7,
+      "successful": 6
+    },
+    {
+      "date": "2026-05-30",
+      "crop_type": "Cotton",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-30",
+      "crop_type": "Grape",
+      "diagnoses": 10,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-30",
+      "crop_type": "Pepper",
+      "diagnoses": 5,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-30",
+      "crop_type": "Potato",
+      "diagnoses": 7,
+      "successful": 4
+    },
+    {
+      "date": "2026-05-30",
+      "crop_type": "Tomato",
+      "diagnoses": 7,
+      "successful": 3
+    },
+    {
+      "date": "2026-05-31",
+      "crop_type": "Corn",
+      "diagnoses": 8,
+      "successful": 7
+    },
+    {
+      "date": "2026-05-31",
+      "crop_type": "Cotton",
+      "diagnoses": 5,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-31",
+      "crop_type": "Grape",
+      "diagnoses": 10,
+      "successful": 9
+    },
+    {
+      "date": "2026-05-31",
+      "crop_type": "Pepper",
+      "diagnoses": 8,
+      "successful": 5
+    },
+    {
+      "date": "2026-05-31",
+      "crop_type": "Potato",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-05-31",
+      "crop_type": "Tomato",
+      "diagnoses": 10,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-01",
+      "crop_type": "Corn",
+      "diagnoses": 12,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-01",
+      "crop_type": "Cotton",
+      "diagnoses": 9,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-01",
+      "crop_type": "Grape",
+      "diagnoses": 13,
+      "successful": 11
+    },
+    {
+      "date": "2026-06-01",
+      "crop_type": "Pepper",
+      "diagnoses": 13,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-01",
+      "crop_type": "Potato",
+      "diagnoses": 6,
+      "successful": 3
+    },
+    {
+      "date": "2026-06-01",
+      "crop_type": "Tomato",
+      "diagnoses": 15,
+      "successful": 12
+    },
+    {
+      "date": "2026-06-02",
+      "crop_type": "Corn",
+      "diagnoses": 9,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-02",
+      "crop_type": "Cotton",
+      "diagnoses": 5,
+      "successful": 2
+    },
+    {
+      "date": "2026-06-02",
+      "crop_type": "Grape",
+      "diagnoses": 4,
+      "successful": 2
+    },
+    {
+      "date": "2026-06-02",
+      "crop_type": "Pepper",
+      "diagnoses": 12,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-02",
+      "crop_type": "Potato",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-02",
+      "crop_type": "Tomato",
+      "diagnoses": 15,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-03",
+      "crop_type": "Corn",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-03",
+      "crop_type": "Cotton",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-03",
+      "crop_type": "Grape",
+      "diagnoses": 12,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-03",
+      "crop_type": "Pepper",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-03",
+      "crop_type": "Potato",
+      "diagnoses": 11,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-03",
+      "crop_type": "Tomato",
+      "diagnoses": 11,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-04",
+      "crop_type": "Corn",
+      "diagnoses": 10,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-04",
+      "crop_type": "Cotton",
+      "diagnoses": 7,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-04",
+      "crop_type": "Grape",
+      "diagnoses": 9,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-04",
+      "crop_type": "Pepper",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-04",
+      "crop_type": "Potato",
+      "diagnoses": 19,
+      "successful": 14
+    },
+    {
+      "date": "2026-06-04",
+      "crop_type": "Tomato",
+      "diagnoses": 14,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-05",
+      "crop_type": "Corn",
+      "diagnoses": 16,
+      "successful": 12
+    },
+    {
+      "date": "2026-06-05",
+      "crop_type": "Cotton",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-05",
+      "crop_type": "Grape",
+      "diagnoses": 14,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-05",
+      "crop_type": "Pepper",
+      "diagnoses": 10,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-05",
+      "crop_type": "Potato",
+      "diagnoses": 5,
+      "successful": 2
+    },
+    {
+      "date": "2026-06-05",
+      "crop_type": "Tomato",
+      "diagnoses": 12,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-06",
+      "crop_type": "Corn",
+      "diagnoses": 11,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-06",
+      "crop_type": "Cotton",
+      "diagnoses": 12,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-06",
+      "crop_type": "Grape",
+      "diagnoses": 13,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-06",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-06",
+      "crop_type": "Potato",
+      "diagnoses": 8,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-06",
+      "crop_type": "Tomato",
+      "diagnoses": 14,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-07",
+      "crop_type": "Corn",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-07",
+      "crop_type": "Cotton",
+      "diagnoses": 20,
+      "successful": 17
+    },
+    {
+      "date": "2026-06-07",
+      "crop_type": "Grape",
+      "diagnoses": 15,
+      "successful": 11
+    },
+    {
+      "date": "2026-06-07",
+      "crop_type": "Pepper",
+      "diagnoses": 13,
+      "successful": 11
+    },
+    {
+      "date": "2026-06-07",
+      "crop_type": "Potato",
+      "diagnoses": 7,
+      "successful": 3
+    },
+    {
+      "date": "2026-06-07",
+      "crop_type": "Tomato",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-08",
+      "crop_type": "Corn",
+      "diagnoses": 12,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-08",
+      "crop_type": "Cotton",
+      "diagnoses": 16,
+      "successful": 13
+    },
+    {
+      "date": "2026-06-08",
+      "crop_type": "Grape",
+      "diagnoses": 13,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-08",
+      "crop_type": "Pepper",
+      "diagnoses": 15,
+      "successful": 14
+    },
+    {
+      "date": "2026-06-08",
+      "crop_type": "Potato",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-08",
+      "crop_type": "Tomato",
+      "diagnoses": 12,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-09",
+      "crop_type": "Corn",
+      "diagnoses": 14,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-09",
+      "crop_type": "Cotton",
+      "diagnoses": 10,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-09",
+      "crop_type": "Grape",
+      "diagnoses": 20,
+      "successful": 15
+    },
+    {
+      "date": "2026-06-09",
+      "crop_type": "Pepper",
+      "diagnoses": 7,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-09",
+      "crop_type": "Potato",
+      "diagnoses": 10,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-09",
+      "crop_type": "Tomato",
+      "diagnoses": 12,
+      "successful": 11
+    },
+    {
+      "date": "2026-06-10",
+      "crop_type": "Corn",
+      "diagnoses": 16,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-10",
+      "crop_type": "Cotton",
+      "diagnoses": 14,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-10",
+      "crop_type": "Grape",
+      "diagnoses": 16,
+      "successful": 14
+    },
+    {
+      "date": "2026-06-10",
+      "crop_type": "Pepper",
+      "diagnoses": 14,
+      "successful": 12
+    },
+    {
+      "date": "2026-06-10",
+      "crop_type": "Potato",
+      "diagnoses": 17,
+      "successful": 10
+    },
+    {
+      "date": "2026-06-10",
+      "crop_type": "Tomato",
+      "diagnoses": 16,
+      "successful": 12
+    },
+    {
+      "date": "2026-06-11",
+      "crop_type": "Corn",
+      "diagnoses": 14,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-11",
+      "crop_type": "Cotton",
+      "diagnoses": 21,
+      "successful": 16
+    },
+    {
+      "date": "2026-06-11",
+      "crop_type": "Grape",
+      "diagnoses": 13,
+      "successful": 11
+    },
+    {
+      "date": "2026-06-11",
+      "crop_type": "Pepper",
+      "diagnoses": 14,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-11",
+      "crop_type": "Potato",
+      "diagnoses": 23,
+      "successful": 16
+    },
+    {
+      "date": "2026-06-11",
+      "crop_type": "Tomato",
+      "diagnoses": 6,
+      "successful": 3
+    },
+    {
+      "date": "2026-06-12",
+      "crop_type": "Corn",
+      "diagnoses": 16,
+      "successful": 12
+    },
+    {
+      "date": "2026-06-12",
+      "crop_type": "Cotton",
+      "diagnoses": 10,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-12",
+      "crop_type": "Grape",
+      "diagnoses": 9,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-12",
+      "crop_type": "Pepper",
+      "diagnoses": 13,
+      "successful": 6
+    },
+    {
+      "date": "2026-06-12",
+      "crop_type": "Potato",
+      "diagnoses": 18,
+      "successful": 15
+    },
+    {
+      "date": "2026-06-12",
+      "crop_type": "Tomato",
+      "diagnoses": 9,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-13",
+      "crop_type": "Corn",
+      "diagnoses": 9,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-13",
+      "crop_type": "Cotton",
+      "diagnoses": 16,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-13",
+      "crop_type": "Grape",
+      "diagnoses": 8,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-13",
+      "crop_type": "Pepper",
+      "diagnoses": 10,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-13",
+      "crop_type": "Potato",
+      "diagnoses": 8,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-13",
+      "crop_type": "Tomato",
+      "diagnoses": 9,
+      "successful": 5
+    },
+    {
+      "date": "2026-06-14",
+      "crop_type": "Corn",
+      "diagnoses": 10,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-14",
+      "crop_type": "Cotton",
+      "diagnoses": 12,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-14",
+      "crop_type": "Grape",
+      "diagnoses": 14,
+      "successful": 12
+    },
+    {
+      "date": "2026-06-14",
+      "crop_type": "Pepper",
+      "diagnoses": 11,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-14",
+      "crop_type": "Potato",
+      "diagnoses": 10,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-14",
+      "crop_type": "Tomato",
+      "diagnoses": 15,
+      "successful": 11
+    },
+    {
+      "date": "2026-06-15",
+      "crop_type": "Corn",
+      "diagnoses": 13,
+      "successful": 9
+    },
+    {
+      "date": "2026-06-15",
+      "crop_type": "Cotton",
+      "diagnoses": 22,
+      "successful": 17
+    },
+    {
+      "date": "2026-06-15",
+      "crop_type": "Grape",
+      "diagnoses": 15,
+      "successful": 7
+    },
+    {
+      "date": "2026-06-15",
+      "crop_type": "Pepper",
+      "diagnoses": 11,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-15",
+      "crop_type": "Potato",
+      "diagnoses": 10,
+      "successful": 8
+    },
+    {
+      "date": "2026-06-15",
+      "crop_type": "Tomato",
+      "diagnoses": 11,
+      "successful": 6
+    }
+  ]
+}

@@ -1,0 +1,2505 @@
+﻿date,image_id,anonymous_user_id,crop_type,predicted_diagnosis,confidence,diagnosis_status
+2026-05-02,img_000001,anon_0391,Tomato,Leaf blight,0.803,successful
+2026-05-02,img_000002,anon_0283,Pepper,Pest damage,0.742,successful
+2026-05-02,img_000003,anon_0678,Potato,Leaf blight,0.75,successful
+2026-05-02,img_000004,anon_0211,Pepper,Powdery mildew,0.728,successful
+2026-05-02,img_000005,anon_0215,Tomato,Healthy,0.942,successful
+2026-05-02,img_000006,anon_0215,Tomato,Powdery mildew,0.758,successful
+2026-05-02,img_000007,anon_1154,Pepper,Pest damage,0.72,successful
+2026-05-02,img_000008,anon_0099,Corn,Healthy,0.703,successful
+2026-05-02,img_000009,anon_0686,Cotton,Rust,0.836,successful
+2026-05-02,img_000010,anon_1031,Corn,Rust,0.743,successful
+2026-05-02,img_000011,anon_0843,Grape,Pest damage,0.807,successful
+2026-05-02,img_000012,anon_0927,Tomato,Nutrient deficiency,0.741,successful
+2026-05-02,img_000013,anon_1057,Cotton,Leaf blight,0.726,successful
+2026-05-02,img_000014,anon_0467,Potato,Rust,0.788,successful
+2026-05-02,img_000015,anon_0868,Tomato,Nutrient deficiency,0.677,needs_review
+2026-05-02,img_000016,anon_0354,Tomato,Rust,0.643,needs_review
+2026-05-02,img_000017,anon_0242,Grape,Leaf blight,0.791,successful
+2026-05-02,img_000018,anon_0875,Corn,Leaf blight,0.783,successful
+2026-05-02,img_000019,anon_1105,Pepper,Pest damage,0.636,needs_review
+2026-05-02,img_000020,anon_1108,Potato,Pest damage,0.727,successful
+2026-05-02,img_000021,anon_0266,Pepper,Healthy,0.793,needs_review
+2026-05-02,img_000022,anon_0630,Tomato,Rust,0.817,successful
+2026-05-02,img_000023,anon_0025,Grape,Rust,0.712,needs_review
+2026-05-02,img_000024,anon_0024,Corn,Healthy,0.883,successful
+2026-05-02,img_000025,anon_0198,Potato,Powdery mildew,0.8,successful
+2026-05-02,img_000026,anon_0388,Tomato,Healthy,0.944,successful
+2026-05-03,img_000027,anon_0836,Corn,Healthy,0.956,successful
+2026-05-03,img_000028,anon_1054,Tomato,Powdery mildew,0.864,successful
+2026-05-03,img_000029,anon_0565,Pepper,Pest damage,0.829,successful
+2026-05-03,img_000030,anon_0422,Tomato,Powdery mildew,0.849,successful
+2026-05-03,img_000031,anon_0393,Potato,Powdery mildew,0.916,successful
+2026-05-03,img_000032,anon_1164,Corn,Nutrient deficiency,0.653,needs_review
+2026-05-03,img_000033,anon_0881,Grape,Leaf blight,0.781,successful
+2026-05-03,img_000034,anon_0992,Tomato,Nutrient deficiency,0.787,successful
+2026-05-03,img_000035,anon_1108,Corn,Powdery mildew,0.939,needs_review
+2026-05-03,img_000036,anon_0963,Pepper,Nutrient deficiency,0.699,needs_review
+2026-05-03,img_000037,anon_0137,Corn,Rust,0.904,successful
+2026-05-03,img_000038,anon_0002,Grape,Leaf blight,0.791,successful
+2026-05-03,img_000039,anon_1024,Tomato,Healthy,0.972,successful
+2026-05-03,img_000040,anon_0556,Grape,Healthy,0.693,needs_review
+2026-05-03,img_000041,anon_0669,Grape,Rust,0.728,successful
+2026-05-03,img_000042,anon_0633,Pepper,Leaf blight,0.862,successful
+2026-05-03,img_000043,anon_0383,Cotton,Healthy,0.909,successful
+2026-05-03,img_000044,anon_0046,Grape,Healthy,0.873,successful
+2026-05-03,img_000045,anon_0942,Corn,Leaf blight,0.79,successful
+2026-05-03,img_000046,anon_0793,Pepper,Nutrient deficiency,0.749,successful
+2026-05-03,img_000047,anon_0938,Grape,Pest damage,0.721,successful
+2026-05-03,img_000048,anon_0524,Corn,Healthy,0.859,needs_review
+2026-05-03,img_000049,anon_1145,Pepper,Nutrient deficiency,0.834,successful
+2026-05-03,img_000050,anon_0059,Corn,Rust,0.655,needs_review
+2026-05-03,img_000051,anon_0597,Grape,Nutrient deficiency,0.829,successful
+2026-05-03,img_000052,anon_0920,Pepper,Rust,0.785,successful
+2026-05-03,img_000053,anon_0744,Potato,Rust,0.864,successful
+2026-05-03,img_000054,anon_1064,Cotton,Pest damage,0.746,successful
+2026-05-03,img_000055,anon_1202,Tomato,Pest damage,0.666,needs_review
+2026-05-03,img_000056,anon_0557,Pepper,Nutrient deficiency,0.755,needs_review
+2026-05-03,img_000057,anon_0480,Cotton,Healthy,0.91,successful
+2026-05-03,img_000058,anon_0222,Cotton,Pest damage,0.663,needs_review
+2026-05-03,img_000059,anon_0568,Potato,Leaf blight,0.748,successful
+2026-05-03,img_000060,anon_0075,Potato,Leaf blight,0.847,successful
+2026-05-03,img_000061,anon_0449,Grape,Pest damage,0.502,needs_review
+2026-05-03,img_000062,anon_0303,Pepper,Pest damage,0.762,successful
+2026-05-03,img_000063,anon_0467,Potato,Nutrient deficiency,0.621,needs_review
+2026-05-03,img_000064,anon_0434,Pepper,Powdery mildew,0.801,successful
+2026-05-03,img_000065,anon_1153,Grape,Healthy,0.921,successful
+2026-05-03,img_000066,anon_0463,Pepper,Rust,0.803,successful
+2026-05-03,img_000067,anon_0466,Grape,Leaf blight,0.777,needs_review
+2026-05-03,img_000068,anon_0351,Cotton,Nutrient deficiency,0.863,successful
+2026-05-03,img_000069,anon_0204,Pepper,Healthy,0.869,successful
+2026-05-03,img_000070,anon_0131,Cotton,Healthy,0.893,successful
+2026-05-03,img_000071,anon_0013,Cotton,Nutrient deficiency,0.756,successful
+2026-05-03,img_000072,anon_0294,Cotton,Rust,0.739,successful
+2026-05-03,img_000073,anon_0069,Tomato,Healthy,0.817,needs_review
+2026-05-03,img_000074,anon_0031,Grape,Rust,0.897,successful
+2026-05-03,img_000075,anon_0419,Grape,Healthy,0.98,successful
+2026-05-03,img_000076,anon_0092,Cotton,Healthy,0.817,successful
+2026-05-03,img_000077,anon_0626,Pepper,Nutrient deficiency,0.677,needs_review
+2026-05-03,img_000078,anon_0620,Cotton,Pest damage,0.791,successful
+2026-05-03,img_000079,anon_0601,Grape,Healthy,0.98,successful
+2026-05-03,img_000080,anon_0822,Cotton,Rust,0.634,needs_review
+2026-05-03,img_000081,anon_1228,Tomato,Healthy,0.939,successful
+2026-05-03,img_000082,anon_0265,Cotton,Healthy,0.842,successful
+2026-05-03,img_000083,anon_0751,Corn,Leaf blight,0.73,successful
+2026-05-03,img_000084,anon_0598,Tomato,Powdery mildew,0.84,successful
+2026-05-03,img_000085,anon_0679,Tomato,Powdery mildew,0.813,successful
+2026-05-03,img_000086,anon_0673,Tomato,Powdery mildew,0.76,successful
+2026-05-04,img_000087,anon_0080,Tomato,Leaf blight,0.62,needs_review
+2026-05-04,img_000088,anon_0746,Grape,Rust,0.733,successful
+2026-05-04,img_000089,anon_0339,Tomato,Nutrient deficiency,0.732,successful
+2026-05-04,img_000090,anon_0339,Potato,Healthy,0.888,successful
+2026-05-04,img_000091,anon_0765,Potato,Healthy,0.843,successful
+2026-05-04,img_000092,anon_0246,Cotton,Powdery mildew,0.86,successful
+2026-05-04,img_000093,anon_0319,Pepper,Leaf blight,0.819,successful
+2026-05-04,img_000094,anon_0097,Tomato,Rust,0.854,successful
+2026-05-04,img_000095,anon_1139,Potato,Nutrient deficiency,0.73,successful
+2026-05-04,img_000096,anon_0817,Corn,Rust,0.811,successful
+2026-05-04,img_000097,anon_0583,Potato,Pest damage,0.666,needs_review
+2026-05-04,img_000098,anon_1223,Corn,Nutrient deficiency,0.571,needs_review
+2026-05-04,img_000099,anon_0448,Tomato,Healthy,0.88,successful
+2026-05-04,img_000100,anon_0278,Corn,Pest damage,0.718,successful
+2026-05-04,img_000101,anon_1080,Tomato,Powdery mildew,0.662,needs_review
+2026-05-04,img_000102,anon_0829,Tomato,Healthy,0.81,successful
+2026-05-04,img_000103,anon_0030,Tomato,Leaf blight,0.731,successful
+2026-05-04,img_000104,anon_0024,Cotton,Leaf blight,0.771,successful
+2026-05-04,img_000105,anon_0024,Corn,Pest damage,0.705,successful
+2026-05-04,img_000106,anon_1139,Potato,Leaf blight,0.76,successful
+2026-05-04,img_000107,anon_1230,Tomato,Pest damage,0.871,successful
+2026-05-04,img_000108,anon_1151,Cotton,Pest damage,0.699,needs_review
+2026-05-04,img_000109,anon_1151,Tomato,Nutrient deficiency,0.669,needs_review
+2026-05-04,img_000110,anon_0644,Tomato,Pest damage,0.565,needs_review
+2026-05-04,img_000111,anon_0650,Pepper,Leaf blight,0.98,successful
+2026-05-04,img_000112,anon_1174,Corn,Rust,0.785,successful
+2026-05-04,img_000113,anon_0467,Potato,Powdery mildew,0.689,needs_review
+2026-05-04,img_000114,anon_0910,Cotton,Rust,0.651,needs_review
+2026-05-04,img_000115,anon_0873,Corn,Pest damage,0.686,needs_review
+2026-05-04,img_000116,anon_1024,Tomato,Nutrient deficiency,0.869,successful
+2026-05-04,img_000117,anon_0020,Potato,Powdery mildew,0.72,successful
+2026-05-04,img_000118,anon_1060,Cotton,Powdery mildew,0.887,successful
+2026-05-04,img_000119,anon_0574,Tomato,Powdery mildew,0.788,successful
+2026-05-04,img_000120,anon_0574,Grape,Leaf blight,0.788,successful
+2026-05-04,img_000121,anon_0085,Tomato,Powdery mildew,0.824,successful
+2026-05-04,img_000122,anon_1189,Cotton,Healthy,0.822,successful
+2026-05-04,img_000123,anon_0610,Tomato,Healthy,0.766,successful
+2026-05-04,img_000124,anon_1054,Pepper,Rust,0.735,successful
+2026-05-04,img_000125,anon_1062,Cotton,Pest damage,0.854,successful
+2026-05-04,img_000126,anon_0448,Grape,Healthy,0.98,successful
+2026-05-04,img_000127,anon_0788,Pepper,Nutrient deficiency,0.772,successful
+2026-05-04,img_000128,anon_0191,Corn,Leaf blight,0.908,successful
+2026-05-04,img_000129,anon_0355,Tomato,Pest damage,0.633,needs_review
+2026-05-04,img_000130,anon_0266,Corn,Leaf blight,0.859,successful
+2026-05-04,img_000131,anon_1017,Pepper,Powdery mildew,0.98,successful
+2026-05-04,img_000132,anon_0174,Corn,Nutrient deficiency,0.733,successful
+2026-05-04,img_000133,anon_0478,Potato,Pest damage,0.744,successful
+2026-05-04,img_000134,anon_0478,Cotton,Leaf blight,0.77,successful
+2026-05-05,img_000135,anon_0559,Grape,Leaf blight,0.824,successful
+2026-05-05,img_000136,anon_0937,Pepper,Healthy,0.826,successful
+2026-05-05,img_000137,anon_0559,Corn,Nutrient deficiency,0.617,needs_review
+2026-05-05,img_000138,anon_1066,Corn,Rust,0.759,successful
+2026-05-05,img_000139,anon_0657,Tomato,Powdery mildew,0.947,successful
+2026-05-05,img_000140,anon_0892,Potato,Pest damage,0.813,successful
+2026-05-05,img_000141,anon_0587,Tomato,Powdery mildew,0.847,successful
+2026-05-05,img_000142,anon_0587,Cotton,Leaf blight,0.769,successful
+2026-05-05,img_000143,anon_1040,Pepper,Healthy,0.836,needs_review
+2026-05-05,img_000144,anon_0768,Grape,Pest damage,0.535,needs_review
+2026-05-05,img_000145,anon_0768,Potato,Powdery mildew,0.786,successful
+2026-05-05,img_000146,anon_0600,Tomato,Pest damage,0.579,needs_review
+2026-05-05,img_000147,anon_0900,Potato,Healthy,0.817,successful
+2026-05-05,img_000148,anon_0685,Cotton,Pest damage,0.613,needs_review
+2026-05-05,img_000149,anon_1078,Tomato,Healthy,0.866,successful
+2026-05-05,img_000150,anon_0874,Cotton,Leaf blight,0.837,successful
+2026-05-05,img_000151,anon_0605,Grape,Healthy,0.892,needs_review
+2026-05-05,img_000152,anon_0355,Cotton,Leaf blight,0.621,needs_review
+2026-05-05,img_000153,anon_0552,Cotton,Nutrient deficiency,0.768,successful
+2026-05-05,img_000154,anon_0668,Potato,Leaf blight,0.612,needs_review
+2026-05-05,img_000155,anon_1172,Tomato,Powdery mildew,0.98,successful
+2026-05-05,img_000156,anon_0412,Potato,Healthy,0.945,successful
+2026-05-05,img_000157,anon_0610,Cotton,Healthy,0.936,successful
+2026-05-05,img_000158,anon_1040,Potato,Pest damage,0.742,successful
+2026-05-05,img_000159,anon_0843,Pepper,Nutrient deficiency,0.747,successful
+2026-05-05,img_000160,anon_0305,Cotton,Rust,0.703,successful
+2026-05-05,img_000161,anon_1078,Tomato,Rust,0.719,successful
+2026-05-05,img_000162,anon_0652,Pepper,Leaf blight,0.824,successful
+2026-05-05,img_000163,anon_0406,Cotton,Pest damage,0.794,successful
+2026-05-05,img_000164,anon_0556,Cotton,Powdery mildew,0.79,successful
+2026-05-05,img_000165,anon_0383,Pepper,Leaf blight,0.766,successful
+2026-05-05,img_000166,anon_0985,Grape,Powdery mildew,0.856,successful
+2026-05-05,img_000167,anon_0528,Tomato,Pest damage,0.675,needs_review
+2026-05-05,img_000168,anon_1220,Grape,Healthy,0.872,successful
+2026-05-05,img_000169,anon_0995,Corn,Nutrient deficiency,0.78,successful
+2026-05-05,img_000170,anon_0560,Tomato,Rust,0.792,successful
+2026-05-05,img_000171,anon_0233,Potato,Leaf blight,0.754,successful
+2026-05-05,img_000172,anon_0260,Potato,Healthy,0.948,successful
+2026-05-05,img_000173,anon_0611,Potato,Healthy,0.772,successful
+2026-05-05,img_000174,anon_0438,Corn,Leaf blight,0.934,successful
+2026-05-05,img_000175,anon_0714,Grape,Healthy,0.82,successful
+2026-05-05,img_000176,anon_0554,Grape,Nutrient deficiency,0.585,needs_review
+2026-05-05,img_000177,anon_0554,Cotton,Leaf blight,0.744,successful
+2026-05-05,img_000178,anon_1218,Corn,Pest damage,0.781,successful
+2026-05-05,img_000179,anon_0316,Corn,Pest damage,0.772,successful
+2026-05-05,img_000180,anon_0818,Tomato,Nutrient deficiency,0.784,successful
+2026-05-05,img_000181,anon_0366,Cotton,Rust,0.819,successful
+2026-05-05,img_000182,anon_0330,Tomato,Pest damage,0.788,needs_review
+2026-05-05,img_000183,anon_1247,Pepper,Leaf blight,0.743,successful
+2026-05-05,img_000184,anon_1034,Grape,Leaf blight,0.769,successful
+2026-05-05,img_000185,anon_0849,Tomato,Rust,0.679,needs_review
+2026-05-05,img_000186,anon_0565,Potato,Leaf blight,0.765,successful
+2026-05-05,img_000187,anon_0565,Grape,Nutrient deficiency,0.634,needs_review
+2026-05-05,img_000188,anon_0505,Grape,Pest damage,0.605,needs_review
+2026-05-05,img_000189,anon_1112,Grape,Rust,0.948,successful
+2026-05-05,img_000190,anon_0215,Corn,Nutrient deficiency,0.744,needs_review
+2026-05-06,img_000191,anon_0047,Tomato,Rust,0.617,needs_review
+2026-05-06,img_000192,anon_0948,Grape,Rust,0.709,successful
+2026-05-06,img_000193,anon_1202,Grape,Powdery mildew,0.689,needs_review
+2026-05-06,img_000194,anon_0101,Potato,Healthy,0.913,needs_review
+2026-05-06,img_000195,anon_0400,Tomato,Rust,0.813,successful
+2026-05-06,img_000196,anon_1216,Grape,Leaf blight,0.661,needs_review
+2026-05-06,img_000197,anon_0384,Pepper,Pest damage,0.854,successful
+2026-05-06,img_000198,anon_0818,Potato,Pest damage,0.814,successful
+2026-05-06,img_000199,anon_1226,Potato,Leaf blight,0.703,successful
+2026-05-06,img_000200,anon_0120,Grape,Powdery mildew,0.908,successful
+2026-05-06,img_000201,anon_0976,Grape,Nutrient deficiency,0.834,successful
+2026-05-06,img_000202,anon_0755,Corn,Powdery mildew,0.769,successful
+2026-05-06,img_000203,anon_0808,Pepper,Healthy,0.92,successful
+2026-05-06,img_000204,anon_0088,Cotton,Pest damage,0.673,needs_review
+2026-05-06,img_000205,anon_0084,Grape,Rust,0.782,successful
+2026-05-06,img_000206,anon_0934,Corn,Rust,0.751,successful
+2026-05-06,img_000207,anon_1188,Tomato,Powdery mildew,0.733,successful
+2026-05-06,img_000208,anon_0195,Cotton,Powdery mildew,0.705,successful
+2026-05-06,img_000209,anon_1127,Grape,Healthy,0.802,successful
+2026-05-06,img_000210,anon_0959,Corn,Pest damage,0.738,successful
+2026-05-06,img_000211,anon_0882,Tomato,Rust,0.638,needs_review
+2026-05-06,img_000212,anon_0064,Tomato,Leaf blight,0.958,successful
+2026-05-06,img_000213,anon_0131,Potato,Pest damage,0.917,successful
+2026-05-06,img_000214,anon_0264,Potato,Powdery mildew,0.791,successful
+2026-05-06,img_000215,anon_1019,Potato,Leaf blight,0.84,successful
+2026-05-06,img_000216,anon_1033,Corn,Nutrient deficiency,0.677,needs_review
+2026-05-06,img_000217,anon_0141,Cotton,Pest damage,0.597,needs_review
+2026-05-06,img_000218,anon_1124,Potato,Pest damage,0.706,successful
+2026-05-06,img_000219,anon_1048,Cotton,Rust,0.773,successful
+2026-05-06,img_000220,anon_0582,Corn,Leaf blight,0.781,successful
+2026-05-06,img_000221,anon_0353,Corn,Powdery mildew,0.833,successful
+2026-05-06,img_000222,anon_1191,Potato,Healthy,0.773,successful
+2026-05-06,img_000223,anon_0154,Grape,Nutrient deficiency,0.635,needs_review
+2026-05-06,img_000224,anon_1029,Corn,Leaf blight,0.709,needs_review
+2026-05-06,img_000225,anon_0220,Cotton,Pest damage,0.935,successful
+2026-05-06,img_000226,anon_0612,Corn,Rust,0.849,successful
+2026-05-06,img_000227,anon_1053,Corn,Leaf blight,0.692,needs_review
+2026-05-06,img_000228,anon_1205,Potato,Pest damage,0.638,needs_review
+2026-05-06,img_000229,anon_0443,Pepper,Powdery mildew,0.842,successful
+2026-05-06,img_000230,anon_1025,Corn,Powdery mildew,0.836,needs_review
+2026-05-06,img_000231,anon_0602,Potato,Powdery mildew,0.791,successful
+2026-05-06,img_000232,anon_1073,Cotton,Powdery mildew,0.83,successful
+2026-05-06,img_000233,anon_1081,Pepper,Nutrient deficiency,0.879,successful
+2026-05-06,img_000234,anon_0101,Pepper,Powdery mildew,0.787,successful
+2026-05-06,img_000235,anon_0112,Tomato,Powdery mildew,0.911,successful
+2026-05-06,img_000236,anon_1161,Grape,Healthy,0.869,successful
+2026-05-06,img_000237,anon_0731,Corn,Powdery mildew,0.843,successful
+2026-05-06,img_000238,anon_0005,Cotton,Nutrient deficiency,0.513,needs_review
+2026-05-06,img_000239,anon_0789,Cotton,Rust,0.918,successful
+2026-05-06,img_000240,anon_0830,Pepper,Leaf blight,0.786,successful
+2026-05-06,img_000241,anon_0437,Tomato,Leaf blight,0.771,successful
+2026-05-06,img_000242,anon_0671,Potato,Healthy,0.98,successful
+2026-05-06,img_000243,anon_0938,Tomato,Powdery mildew,0.786,needs_review
+2026-05-06,img_000244,anon_1216,Grape,Healthy,0.876,successful
+2026-05-06,img_000245,anon_0595,Potato,Rust,0.722,successful
+2026-05-06,img_000246,anon_0699,Grape,Leaf blight,0.771,successful
+2026-05-06,img_000247,anon_0666,Tomato,Rust,0.788,successful
+2026-05-06,img_000248,anon_0142,Potato,Rust,0.695,needs_review
+2026-05-06,img_000249,anon_0064,Potato,Nutrient deficiency,0.91,successful
+2026-05-06,img_000250,anon_0762,Tomato,Nutrient deficiency,0.648,needs_review
+2026-05-06,img_000251,anon_0323,Tomato,Leaf blight,0.775,successful
+2026-05-07,img_000252,anon_0310,Tomato,Nutrient deficiency,0.754,successful
+2026-05-07,img_000253,anon_0117,Potato,Powdery mildew,0.885,successful
+2026-05-07,img_000254,anon_0290,Cotton,Powdery mildew,0.949,successful
+2026-05-07,img_000255,anon_0262,Corn,Powdery mildew,0.708,successful
+2026-05-07,img_000256,anon_0394,Tomato,Leaf blight,0.816,successful
+2026-05-07,img_000257,anon_0239,Tomato,Nutrient deficiency,0.72,successful
+2026-05-07,img_000258,anon_0737,Grape,Nutrient deficiency,0.796,successful
+2026-05-07,img_000259,anon_0824,Potato,Healthy,0.963,successful
+2026-05-07,img_000260,anon_0329,Pepper,Rust,0.725,successful
+2026-05-07,img_000261,anon_1227,Corn,Rust,0.715,successful
+2026-05-07,img_000262,anon_1227,Tomato,Powdery mildew,0.737,successful
+2026-05-07,img_000263,anon_0525,Potato,Leaf blight,0.828,successful
+2026-05-07,img_000264,anon_0945,Grape,Healthy,0.668,needs_review
+2026-05-07,img_000265,anon_0216,Corn,Powdery mildew,0.761,successful
+2026-05-07,img_000266,anon_1181,Corn,Powdery mildew,0.849,successful
+2026-05-07,img_000267,anon_1106,Tomato,Nutrient deficiency,0.637,needs_review
+2026-05-07,img_000268,anon_0644,Corn,Rust,0.728,successful
+2026-05-07,img_000269,anon_0136,Tomato,Nutrient deficiency,0.681,needs_review
+2026-05-07,img_000270,anon_0893,Tomato,Powdery mildew,0.76,successful
+2026-05-07,img_000271,anon_0906,Corn,Leaf blight,0.897,successful
+2026-05-07,img_000272,anon_1179,Pepper,Pest damage,0.664,needs_review
+2026-05-07,img_000273,anon_1179,Potato,Leaf blight,0.702,successful
+2026-05-07,img_000274,anon_0608,Cotton,Healthy,0.96,successful
+2026-05-07,img_000275,anon_0453,Pepper,Leaf blight,0.771,successful
+2026-05-07,img_000276,anon_0394,Tomato,Pest damage,0.824,successful
+2026-05-07,img_000277,anon_0041,Cotton,Powdery mildew,0.896,successful
+2026-05-07,img_000278,anon_1157,Potato,Healthy,0.856,successful
+2026-05-07,img_000279,anon_0632,Pepper,Healthy,0.789,successful
+2026-05-07,img_000280,anon_0632,Tomato,Powdery mildew,0.807,successful
+2026-05-07,img_000281,anon_0605,Pepper,Powdery mildew,0.858,needs_review
+2026-05-07,img_000282,anon_0011,Grape,Pest damage,0.804,successful
+2026-05-07,img_000283,anon_0821,Corn,Nutrient deficiency,0.754,successful
+2026-05-07,img_000284,anon_0215,Tomato,Powdery mildew,0.786,successful
+2026-05-07,img_000285,anon_0637,Tomato,Rust,0.758,successful
+2026-05-07,img_000286,anon_0100,Tomato,Pest damage,0.719,successful
+2026-05-07,img_000287,anon_0761,Corn,Leaf blight,0.686,needs_review
+2026-05-07,img_000288,anon_1062,Corn,Powdery mildew,0.952,successful
+2026-05-07,img_000289,anon_0289,Pepper,Powdery mildew,0.96,successful
+2026-05-07,img_000290,anon_0934,Grape,Healthy,0.913,successful
+2026-05-07,img_000291,anon_0490,Corn,Rust,0.769,successful
+2026-05-07,img_000292,anon_0674,Potato,Leaf blight,0.789,needs_review
+2026-05-07,img_000293,anon_0166,Tomato,Nutrient deficiency,0.667,needs_review
+2026-05-07,img_000294,anon_0557,Grape,Powdery mildew,0.643,needs_review
+2026-05-07,img_000295,anon_0623,Pepper,Leaf blight,0.94,successful
+2026-05-07,img_000296,anon_0896,Corn,Leaf blight,0.9,successful
+2026-05-07,img_000297,anon_0524,Tomato,Leaf blight,0.861,successful
+2026-05-07,img_000298,anon_0080,Potato,Leaf blight,0.824,successful
+2026-05-07,img_000299,anon_0067,Tomato,Healthy,0.747,successful
+2026-05-07,img_000300,anon_0229,Tomato,Nutrient deficiency,0.543,needs_review
+2026-05-07,img_000301,anon_0833,Grape,Leaf blight,0.938,successful
+2026-05-07,img_000302,anon_0833,Grape,Rust,0.812,successful
+2026-05-07,img_000303,anon_0472,Grape,Nutrient deficiency,0.648,needs_review
+2026-05-08,img_000304,anon_0898,Cotton,Nutrient deficiency,0.784,successful
+2026-05-08,img_000305,anon_0703,Potato,Nutrient deficiency,0.755,successful
+2026-05-08,img_000306,anon_0334,Potato,Nutrient deficiency,0.658,needs_review
+2026-05-08,img_000307,anon_0974,Pepper,Rust,0.679,needs_review
+2026-05-08,img_000308,anon_0283,Pepper,Nutrient deficiency,0.799,successful
+2026-05-08,img_000309,anon_0900,Pepper,Healthy,0.786,successful
+2026-05-08,img_000310,anon_1233,Potato,Pest damage,0.86,successful
+2026-05-08,img_000311,anon_0818,Grape,Healthy,0.814,successful
+2026-05-08,img_000312,anon_0727,Grape,Healthy,0.843,successful
+2026-05-08,img_000313,anon_1146,Grape,Rust,0.815,needs_review
+2026-05-08,img_000314,anon_0169,Cotton,Powdery mildew,0.739,successful
+2026-05-08,img_000315,anon_0755,Corn,Nutrient deficiency,0.863,successful
+2026-05-08,img_000316,anon_0086,Grape,Pest damage,0.648,needs_review
+2026-05-08,img_000317,anon_1237,Tomato,Rust,0.801,successful
+2026-05-08,img_000318,anon_0226,Corn,Pest damage,0.79,successful
+2026-05-08,img_000319,anon_0837,Pepper,Rust,0.701,successful
+2026-05-08,img_000320,anon_0302,Grape,Leaf blight,0.827,successful
+2026-05-08,img_000321,anon_0302,Corn,Nutrient deficiency,0.61,needs_review
+2026-05-08,img_000322,anon_0615,Tomato,Rust,0.625,needs_review
+2026-05-08,img_000323,anon_1206,Tomato,Powdery mildew,0.771,successful
+2026-05-08,img_000324,anon_0182,Grape,Pest damage,0.796,successful
+2026-05-08,img_000325,anon_0368,Corn,Healthy,0.98,needs_review
+2026-05-08,img_000326,anon_0898,Potato,Leaf blight,0.826,successful
+2026-05-08,img_000327,anon_1114,Corn,Leaf blight,0.748,successful
+2026-05-08,img_000328,anon_0923,Cotton,Nutrient deficiency,0.751,successful
+2026-05-08,img_000329,anon_0933,Grape,Healthy,0.91,successful
+2026-05-08,img_000330,anon_0634,Cotton,Pest damage,0.721,successful
+2026-05-08,img_000331,anon_0478,Corn,Pest damage,0.753,successful
+2026-05-08,img_000332,anon_0478,Grape,Pest damage,0.834,successful
+2026-05-08,img_000333,anon_1028,Potato,Leaf blight,0.679,needs_review
+2026-05-08,img_000334,anon_1165,Tomato,Powdery mildew,0.773,successful
+2026-05-08,img_000335,anon_1103,Pepper,Healthy,0.803,successful
+2026-05-08,img_000336,anon_0177,Corn,Leaf blight,0.591,needs_review
+2026-05-08,img_000337,anon_0992,Tomato,Powdery mildew,0.672,needs_review
+2026-05-08,img_000338,anon_1122,Tomato,Healthy,0.672,needs_review
+2026-05-08,img_000339,anon_0501,Potato,Leaf blight,0.796,successful
+2026-05-08,img_000340,anon_0118,Corn,Powdery mildew,0.777,successful
+2026-05-08,img_000341,anon_0676,Grape,Healthy,0.678,needs_review
+2026-05-08,img_000342,anon_0071,Grape,Healthy,0.845,successful
+2026-05-08,img_000343,anon_0559,Corn,Healthy,0.91,needs_review
+2026-05-08,img_000344,anon_0467,Corn,Healthy,0.873,successful
+2026-05-08,img_000345,anon_0566,Grape,Powdery mildew,0.972,successful
+2026-05-08,img_000346,anon_1223,Corn,Powdery mildew,0.761,successful
+2026-05-08,img_000347,anon_0414,Corn,Leaf blight,0.698,needs_review
+2026-05-08,img_000348,anon_0219,Pepper,Nutrient deficiency,0.683,needs_review
+2026-05-09,img_000349,anon_0539,Cotton,Pest damage,0.794,successful
+2026-05-09,img_000350,anon_0731,Corn,Rust,0.757,successful
+2026-05-09,img_000351,anon_1221,Tomato,Nutrient deficiency,0.68,needs_review
+2026-05-09,img_000352,anon_0943,Potato,Rust,0.903,successful
+2026-05-09,img_000353,anon_0560,Pepper,Rust,0.597,needs_review
+2026-05-09,img_000354,anon_0446,Grape,Pest damage,0.743,successful
+2026-05-09,img_000355,anon_0106,Corn,Nutrient deficiency,0.884,successful
+2026-05-09,img_000356,anon_0159,Pepper,Leaf blight,0.846,successful
+2026-05-09,img_000357,anon_0654,Cotton,Leaf blight,0.609,needs_review
+2026-05-09,img_000358,anon_0926,Potato,Healthy,0.98,successful
+2026-05-09,img_000359,anon_1204,Cotton,Pest damage,0.781,successful
+2026-05-09,img_000360,anon_1185,Cotton,Rust,0.822,successful
+2026-05-09,img_000361,anon_0088,Potato,Rust,0.601,needs_review
+2026-05-09,img_000362,anon_0456,Pepper,Pest damage,0.906,successful
+2026-05-09,img_000363,anon_0350,Grape,Powdery mildew,0.98,successful
+2026-05-09,img_000364,anon_0462,Pepper,Nutrient deficiency,0.535,needs_review
+2026-05-09,img_000365,anon_0062,Cotton,Leaf blight,0.52,needs_review
+2026-05-09,img_000366,anon_0224,Cotton,Pest damage,0.717,successful
+2026-05-09,img_000367,anon_0650,Potato,Leaf blight,0.851,successful
+2026-05-09,img_000368,anon_0712,Cotton,Rust,0.803,successful
+2026-05-09,img_000369,anon_0718,Corn,Rust,0.749,successful
+2026-05-09,img_000370,anon_1062,Cotton,Nutrient deficiency,0.819,needs_review
+2026-05-09,img_000371,anon_0628,Corn,Healthy,0.914,successful
+2026-05-09,img_000372,anon_0628,Corn,Nutrient deficiency,0.683,needs_review
+2026-05-09,img_000373,anon_1053,Pepper,Pest damage,0.624,needs_review
+2026-05-09,img_000374,anon_0337,Grape,Leaf blight,0.836,successful
+2026-05-09,img_000375,anon_0799,Grape,Rust,0.903,successful
+2026-05-09,img_000376,anon_0916,Grape,Healthy,0.809,successful
+2026-05-09,img_000377,anon_0843,Cotton,Healthy,0.94,successful
+2026-05-09,img_000378,anon_1074,Tomato,Healthy,0.902,successful
+2026-05-09,img_000379,anon_0557,Potato,Healthy,0.839,successful
+2026-05-09,img_000380,anon_0113,Grape,Nutrient deficiency,0.744,successful
+2026-05-09,img_000381,anon_0282,Tomato,Rust,0.791,successful
+2026-05-09,img_000382,anon_0056,Potato,Pest damage,0.752,successful
+2026-05-09,img_000383,anon_1146,Potato,Leaf blight,0.708,successful
+2026-05-09,img_000384,anon_0532,Potato,Powdery mildew,0.844,successful
+2026-05-09,img_000385,anon_1039,Pepper,Rust,0.767,successful
+2026-05-09,img_000386,anon_0864,Potato,Rust,0.743,successful
+2026-05-10,img_000387,anon_0765,Grape,Powdery mildew,0.966,needs_review
+2026-05-10,img_000388,anon_0838,Pepper,Nutrient deficiency,0.741,needs_review
+2026-05-10,img_000389,anon_0633,Tomato,Powdery mildew,0.687,needs_review
+2026-05-10,img_000390,anon_0081,Pepper,Powdery mildew,0.757,successful
+2026-05-10,img_000391,anon_1092,Corn,Nutrient deficiency,0.812,successful
+2026-05-10,img_000392,anon_0171,Grape,Healthy,0.902,successful
+2026-05-10,img_000393,anon_0096,Tomato,Nutrient deficiency,0.731,successful
+2026-05-10,img_000394,anon_0511,Corn,Pest damage,0.827,successful
+2026-05-10,img_000395,anon_1179,Corn,Pest damage,0.867,successful
+2026-05-10,img_000396,anon_0896,Pepper,Nutrient deficiency,0.584,needs_review
+2026-05-10,img_000397,anon_0857,Tomato,Rust,0.89,successful
+2026-05-10,img_000398,anon_0008,Potato,Pest damage,0.829,needs_review
+2026-05-10,img_000399,anon_0967,Tomato,Powdery mildew,0.718,successful
+2026-05-10,img_000400,anon_0408,Grape,Powdery mildew,0.782,successful
+2026-05-10,img_000401,anon_0464,Cotton,Pest damage,0.778,successful
+2026-05-10,img_000402,anon_0431,Potato,Powdery mildew,0.78,successful
+2026-05-10,img_000403,anon_0308,Cotton,Healthy,0.809,successful
+2026-05-10,img_000404,anon_0549,Tomato,Leaf blight,0.728,successful
+2026-05-10,img_000405,anon_0549,Tomato,Powdery mildew,0.824,successful
+2026-05-10,img_000406,anon_0955,Cotton,Powdery mildew,0.824,successful
+2026-05-10,img_000407,anon_0968,Cotton,Leaf blight,0.841,successful
+2026-05-10,img_000408,anon_0767,Corn,Rust,0.706,successful
+2026-05-10,img_000409,anon_0683,Corn,Healthy,0.737,successful
+2026-05-10,img_000410,anon_0825,Potato,Pest damage,0.892,successful
+2026-05-10,img_000411,anon_0665,Tomato,Rust,0.663,needs_review
+2026-05-10,img_000412,anon_1224,Potato,Nutrient deficiency,0.823,successful
+2026-05-10,img_000413,anon_0196,Corn,Healthy,0.945,successful
+2026-05-10,img_000414,anon_0615,Pepper,Healthy,0.98,successful
+2026-05-10,img_000415,anon_0554,Corn,Rust,0.817,successful
+2026-05-10,img_000416,anon_0867,Potato,Pest damage,0.727,successful
+2026-05-10,img_000417,anon_0867,Pepper,Healthy,0.795,successful
+2026-05-10,img_000418,anon_0903,Cotton,Powdery mildew,0.98,successful
+2026-05-10,img_000419,anon_0868,Potato,Leaf blight,0.733,successful
+2026-05-10,img_000420,anon_0503,Pepper,Leaf blight,0.842,needs_review
+2026-05-10,img_000421,anon_0511,Potato,Rust,0.685,needs_review
+2026-05-10,img_000422,anon_1222,Corn,Rust,0.714,successful
+2026-05-10,img_000423,anon_0179,Pepper,Nutrient deficiency,0.676,needs_review
+2026-05-10,img_000424,anon_0126,Grape,Rust,0.718,successful
+2026-05-10,img_000425,anon_0640,Corn,Powdery mildew,0.818,successful
+2026-05-10,img_000426,anon_0768,Tomato,Leaf blight,0.792,successful
+2026-05-10,img_000427,anon_0877,Pepper,Nutrient deficiency,0.655,needs_review
+2026-05-10,img_000428,anon_0877,Potato,Healthy,0.818,successful
+2026-05-10,img_000429,anon_1125,Cotton,Healthy,0.853,needs_review
+2026-05-10,img_000430,anon_0258,Tomato,Healthy,0.974,successful
+2026-05-10,img_000431,anon_0969,Potato,Healthy,0.845,successful
+2026-05-10,img_000432,anon_1248,Grape,Pest damage,0.648,needs_review
+2026-05-10,img_000433,anon_0168,Grape,Healthy,0.788,successful
+2026-05-10,img_000434,anon_0168,Grape,Rust,0.917,successful
+2026-05-10,img_000435,anon_0581,Grape,Leaf blight,0.737,successful
+2026-05-10,img_000436,anon_0944,Potato,Rust,0.647,needs_review
+2026-05-10,img_000437,anon_0028,Cotton,Nutrient deficiency,0.589,needs_review
+2026-05-10,img_000438,anon_0481,Tomato,Nutrient deficiency,0.566,needs_review
+2026-05-10,img_000439,anon_0669,Tomato,Healthy,0.83,successful
+2026-05-10,img_000440,anon_0976,Pepper,Leaf blight,0.852,successful
+2026-05-10,img_000441,anon_0176,Corn,Pest damage,0.53,needs_review
+2026-05-10,img_000442,anon_1048,Tomato,Pest damage,0.95,successful
+2026-05-10,img_000443,anon_0304,Corn,Leaf blight,0.811,successful
+2026-05-10,img_000444,anon_0304,Grape,Leaf blight,0.807,successful
+2026-05-10,img_000445,anon_0168,Cotton,Powdery mildew,0.902,successful
+2026-05-10,img_000446,anon_0479,Pepper,Pest damage,0.676,needs_review
+2026-05-10,img_000447,anon_1036,Grape,Nutrient deficiency,0.674,needs_review
+2026-05-10,img_000448,anon_0148,Cotton,Healthy,0.831,successful
+2026-05-10,img_000449,anon_0847,Corn,Pest damage,0.578,needs_review
+2026-05-11,img_000450,anon_0330,Grape,Leaf blight,0.755,needs_review
+2026-05-11,img_000451,anon_0564,Tomato,Healthy,0.824,successful
+2026-05-11,img_000452,anon_0633,Tomato,Leaf blight,0.854,successful
+2026-05-11,img_000453,anon_0216,Cotton,Leaf blight,0.864,successful
+2026-05-11,img_000454,anon_0216,Corn,Nutrient deficiency,0.861,successful
+2026-05-11,img_000455,anon_1106,Corn,Leaf blight,0.857,successful
+2026-05-11,img_000456,anon_0470,Corn,Healthy,0.939,successful
+2026-05-11,img_000457,anon_0470,Corn,Healthy,0.755,successful
+2026-05-11,img_000458,anon_0212,Potato,Powdery mildew,0.967,needs_review
+2026-05-11,img_000459,anon_0399,Tomato,Leaf blight,0.73,successful
+2026-05-11,img_000460,anon_0280,Corn,Healthy,0.873,successful
+2026-05-11,img_000461,anon_0814,Grape,Pest damage,0.614,needs_review
+2026-05-11,img_000462,anon_0215,Tomato,Nutrient deficiency,0.764,successful
+2026-05-11,img_000463,anon_0621,Cotton,Powdery mildew,0.716,successful
+2026-05-11,img_000464,anon_1103,Cotton,Pest damage,0.856,successful
+2026-05-11,img_000465,anon_0125,Potato,Powdery mildew,0.957,successful
+2026-05-11,img_000466,anon_1199,Grape,Nutrient deficiency,0.714,successful
+2026-05-11,img_000467,anon_0584,Tomato,Leaf blight,0.787,successful
+2026-05-11,img_000468,anon_0631,Pepper,Rust,0.609,needs_review
+2026-05-11,img_000469,anon_0132,Tomato,Healthy,0.828,successful
+2026-05-11,img_000470,anon_0079,Grape,Pest damage,0.619,needs_review
+2026-05-11,img_000471,anon_0079,Pepper,Leaf blight,0.699,needs_review
+2026-05-11,img_000472,anon_1080,Corn,Pest damage,0.638,needs_review
+2026-05-11,img_000473,anon_1156,Potato,Healthy,0.832,successful
+2026-05-11,img_000474,anon_1177,Pepper,Powdery mildew,0.768,successful
+2026-05-11,img_000475,anon_1125,Tomato,Leaf blight,0.786,successful
+2026-05-11,img_000476,anon_0981,Cotton,Powdery mildew,0.825,successful
+2026-05-11,img_000477,anon_1127,Cotton,Nutrient deficiency,0.731,successful
+2026-05-11,img_000478,anon_0530,Cotton,Healthy,0.909,successful
+2026-05-11,img_000479,anon_0343,Corn,Nutrient deficiency,0.834,needs_review
+2026-05-11,img_000480,anon_1147,Pepper,Rust,0.778,successful
+2026-05-11,img_000481,anon_1201,Grape,Rust,0.698,needs_review
+2026-05-11,img_000482,anon_1085,Tomato,Pest damage,0.712,successful
+2026-05-11,img_000483,anon_0017,Pepper,Rust,0.675,needs_review
+2026-05-11,img_000484,anon_0751,Pepper,Nutrient deficiency,0.631,needs_review
+2026-05-11,img_000485,anon_0298,Cotton,Nutrient deficiency,0.865,successful
+2026-05-11,img_000486,anon_0255,Corn,Nutrient deficiency,0.753,successful
+2026-05-11,img_000487,anon_0018,Pepper,Healthy,0.889,successful
+2026-05-11,img_000488,anon_0382,Corn,Powdery mildew,0.98,successful
+2026-05-11,img_000489,anon_1144,Corn,Leaf blight,0.744,successful
+2026-05-11,img_000490,anon_0218,Corn,Healthy,0.888,successful
+2026-05-11,img_000491,anon_1077,Tomato,Healthy,0.858,needs_review
+2026-05-11,img_000492,anon_0595,Cotton,Pest damage,0.672,needs_review
+2026-05-11,img_000493,anon_0967,Corn,Rust,0.886,successful
+2026-05-11,img_000494,anon_0788,Potato,Leaf blight,0.882,successful
+2026-05-11,img_000495,anon_0031,Corn,Leaf blight,0.749,successful
+2026-05-11,img_000496,anon_0847,Pepper,Powdery mildew,0.773,successful
+2026-05-11,img_000497,anon_1243,Potato,Healthy,0.736,successful
+2026-05-12,img_000498,anon_0535,Cotton,Pest damage,0.711,successful
+2026-05-12,img_000499,anon_1194,Cotton,Healthy,0.978,successful
+2026-05-12,img_000500,anon_1116,Cotton,Powdery mildew,0.838,successful
+2026-05-12,img_000501,anon_0601,Cotton,Rust,0.775,successful
+2026-05-12,img_000502,anon_0810,Corn,Powdery mildew,0.791,needs_review
+2026-05-12,img_000503,anon_0360,Cotton,Leaf blight,0.813,successful
+2026-05-12,img_000504,anon_0124,Pepper,Powdery mildew,0.808,successful
+2026-05-12,img_000505,anon_0565,Pepper,Leaf blight,0.936,successful
+2026-05-12,img_000506,anon_0414,Potato,Pest damage,0.814,successful
+2026-05-12,img_000507,anon_0207,Potato,Healthy,0.722,successful
+2026-05-12,img_000508,anon_0818,Potato,Powdery mildew,0.859,successful
+2026-05-12,img_000509,anon_0386,Potato,Healthy,0.98,successful
+2026-05-12,img_000510,anon_0536,Tomato,Healthy,0.783,successful
+2026-05-12,img_000511,anon_0782,Grape,Pest damage,0.696,needs_review
+2026-05-12,img_000512,anon_0807,Pepper,Nutrient deficiency,0.838,needs_review
+2026-05-12,img_000513,anon_0636,Cotton,Nutrient deficiency,0.809,successful
+2026-05-12,img_000514,anon_0636,Potato,Pest damage,0.836,successful
+2026-05-12,img_000515,anon_0756,Tomato,Leaf blight,0.764,successful
+2026-05-12,img_000516,anon_0439,Tomato,Rust,0.78,successful
+2026-05-12,img_000517,anon_0212,Grape,Nutrient deficiency,0.724,needs_review
+2026-05-12,img_000518,anon_1114,Potato,Rust,0.825,successful
+2026-05-12,img_000519,anon_1055,Grape,Leaf blight,0.819,successful
+2026-05-12,img_000520,anon_1055,Pepper,Pest damage,0.789,successful
+2026-05-12,img_000521,anon_0800,Potato,Pest damage,0.698,needs_review
+2026-05-12,img_000522,anon_0206,Tomato,Powdery mildew,0.882,successful
+2026-05-12,img_000523,anon_0329,Corn,Rust,0.824,successful
+2026-05-12,img_000524,anon_0015,Potato,Rust,0.618,needs_review
+2026-05-12,img_000525,anon_0770,Grape,Pest damage,0.793,successful
+2026-05-12,img_000526,anon_0669,Corn,Pest damage,0.752,successful
+2026-05-12,img_000527,anon_0245,Grape,Powdery mildew,0.756,successful
+2026-05-12,img_000528,anon_0413,Potato,Nutrient deficiency,0.79,successful
+2026-05-12,img_000529,anon_1203,Pepper,Healthy,0.959,successful
+2026-05-12,img_000530,anon_0182,Tomato,Nutrient deficiency,0.686,needs_review
+2026-05-12,img_000531,anon_0911,Tomato,Pest damage,0.771,successful
+2026-05-12,img_000532,anon_1092,Tomato,Nutrient deficiency,0.602,needs_review
+2026-05-12,img_000533,anon_0258,Potato,Powdery mildew,0.787,successful
+2026-05-12,img_000534,anon_0417,Potato,Healthy,0.725,successful
+2026-05-12,img_000535,anon_1131,Corn,Powdery mildew,0.667,needs_review
+2026-05-12,img_000536,anon_0783,Grape,Pest damage,0.715,successful
+2026-05-12,img_000537,anon_0078,Pepper,Leaf blight,0.89,successful
+2026-05-12,img_000538,anon_1070,Potato,Rust,0.768,needs_review
+2026-05-12,img_000539,anon_0652,Tomato,Nutrient deficiency,0.695,needs_review
+2026-05-12,img_000540,anon_0798,Pepper,Leaf blight,0.854,successful
+2026-05-12,img_000541,anon_0775,Potato,Rust,0.863,successful
+2026-05-12,img_000542,anon_0775,Corn,Nutrient deficiency,0.639,needs_review
+2026-05-12,img_000543,anon_0280,Corn,Nutrient deficiency,0.833,successful
+2026-05-12,img_000544,anon_0999,Potato,Rust,0.605,needs_review
+2026-05-12,img_000545,anon_0832,Grape,Rust,0.72,successful
+2026-05-12,img_000546,anon_0376,Tomato,Powdery mildew,0.823,successful
+2026-05-12,img_000547,anon_0694,Corn,Rust,0.586,needs_review
+2026-05-12,img_000548,anon_0112,Cotton,Powdery mildew,0.779,successful
+2026-05-12,img_000549,anon_0827,Cotton,Rust,0.784,successful
+2026-05-12,img_000550,anon_1200,Potato,Healthy,0.898,successful
+2026-05-12,img_000551,anon_0974,Potato,Nutrient deficiency,0.658,needs_review
+2026-05-12,img_000552,anon_0974,Cotton,Nutrient deficiency,0.791,successful
+2026-05-12,img_000553,anon_0508,Cotton,Powdery mildew,0.784,needs_review
+2026-05-13,img_000554,anon_0563,Potato,Pest damage,0.702,needs_review
+2026-05-13,img_000555,anon_0176,Cotton,Rust,0.74,successful
+2026-05-13,img_000556,anon_0465,Grape,Healthy,0.75,successful
+2026-05-13,img_000557,anon_0645,Pepper,Nutrient deficiency,0.693,needs_review
+2026-05-13,img_000558,anon_0684,Grape,Leaf blight,0.75,successful
+2026-05-13,img_000559,anon_0058,Pepper,Leaf blight,0.809,successful
+2026-05-13,img_000560,anon_0536,Tomato,Leaf blight,0.764,successful
+2026-05-13,img_000561,anon_0952,Corn,Healthy,0.85,successful
+2026-05-13,img_000562,anon_0952,Cotton,Nutrient deficiency,0.644,needs_review
+2026-05-13,img_000563,anon_0686,Corn,Pest damage,0.573,needs_review
+2026-05-13,img_000564,anon_0074,Cotton,Nutrient deficiency,0.726,successful
+2026-05-13,img_000565,anon_0748,Cotton,Pest damage,0.707,successful
+2026-05-13,img_000566,anon_0515,Cotton,Leaf blight,0.805,successful
+2026-05-13,img_000567,anon_0912,Corn,Powdery mildew,0.806,successful
+2026-05-13,img_000568,anon_0533,Pepper,Powdery mildew,0.852,successful
+2026-05-13,img_000569,anon_1090,Potato,Pest damage,0.723,successful
+2026-05-13,img_000570,anon_0316,Grape,Leaf blight,0.577,needs_review
+2026-05-13,img_000571,anon_0435,Potato,Leaf blight,0.817,successful
+2026-05-13,img_000572,anon_1013,Cotton,Nutrient deficiency,0.681,needs_review
+2026-05-13,img_000573,anon_0226,Corn,Nutrient deficiency,0.665,needs_review
+2026-05-13,img_000574,anon_0599,Grape,Rust,0.841,successful
+2026-05-13,img_000575,anon_0688,Grape,Nutrient deficiency,0.621,needs_review
+2026-05-13,img_000576,anon_1215,Tomato,Leaf blight,0.765,successful
+2026-05-13,img_000577,anon_1028,Corn,Rust,0.676,needs_review
+2026-05-13,img_000578,anon_0798,Pepper,Nutrient deficiency,0.719,successful
+2026-05-13,img_000579,anon_0523,Pepper,Healthy,0.856,successful
+2026-05-13,img_000580,anon_0214,Grape,Rust,0.609,needs_review
+2026-05-13,img_000581,anon_0925,Tomato,Leaf blight,0.847,successful
+2026-05-13,img_000582,anon_0603,Potato,Rust,0.851,successful
+2026-05-13,img_000583,anon_0993,Pepper,Rust,0.765,successful
+2026-05-13,img_000584,anon_0812,Potato,Rust,0.764,successful
+2026-05-13,img_000585,anon_0506,Cotton,Healthy,0.875,successful
+2026-05-13,img_000586,anon_1184,Pepper,Pest damage,0.706,successful
+2026-05-13,img_000587,anon_0558,Cotton,Powdery mildew,0.752,successful
+2026-05-13,img_000588,anon_0094,Grape,Rust,0.685,needs_review
+2026-05-13,img_000589,anon_0581,Pepper,Leaf blight,0.745,successful
+2026-05-13,img_000590,anon_0657,Cotton,Nutrient deficiency,0.698,needs_review
+2026-05-13,img_000591,anon_0914,Cotton,Powdery mildew,0.907,successful
+2026-05-13,img_000592,anon_0057,Grape,Healthy,0.827,successful
+2026-05-13,img_000593,anon_0635,Potato,Leaf blight,0.783,needs_review
+2026-05-13,img_000594,anon_0361,Corn,Healthy,0.98,successful
+2026-05-13,img_000595,anon_0489,Potato,Leaf blight,0.756,successful
+2026-05-13,img_000596,anon_1035,Grape,Leaf blight,0.905,successful
+2026-05-14,img_000597,anon_1100,Corn,Powdery mildew,0.711,successful
+2026-05-14,img_000598,anon_1105,Pepper,Healthy,0.783,successful
+2026-05-14,img_000599,anon_0117,Grape,Powdery mildew,0.731,successful
+2026-05-14,img_000600,anon_0550,Potato,Healthy,0.786,successful
+2026-05-14,img_000601,anon_0588,Pepper,Leaf blight,0.7,needs_review
+2026-05-14,img_000602,anon_1029,Pepper,Leaf blight,0.743,successful
+2026-05-14,img_000603,anon_0270,Grape,Nutrient deficiency,0.677,needs_review
+2026-05-14,img_000604,anon_0270,Grape,Pest damage,0.566,needs_review
+2026-05-14,img_000605,anon_0383,Corn,Pest damage,0.772,successful
+2026-05-14,img_000606,anon_0942,Cotton,Rust,0.759,successful
+2026-05-14,img_000607,anon_0769,Grape,Nutrient deficiency,0.65,needs_review
+2026-05-14,img_000608,anon_0329,Potato,Healthy,0.975,successful
+2026-05-14,img_000609,anon_0230,Grape,Rust,0.682,needs_review
+2026-05-14,img_000610,anon_0810,Grape,Powdery mildew,0.711,successful
+2026-05-14,img_000611,anon_0325,Cotton,Leaf blight,0.758,successful
+2026-05-14,img_000612,anon_1022,Tomato,Powdery mildew,0.896,successful
+2026-05-14,img_000613,anon_0831,Grape,Pest damage,0.665,needs_review
+2026-05-14,img_000614,anon_0831,Pepper,Rust,0.649,needs_review
+2026-05-14,img_000615,anon_0224,Corn,Rust,0.806,successful
+2026-05-14,img_000616,anon_0019,Cotton,Healthy,0.902,successful
+2026-05-14,img_000617,anon_0019,Cotton,Healthy,0.708,needs_review
+2026-05-14,img_000618,anon_0665,Grape,Rust,0.794,successful
+2026-05-14,img_000619,anon_0258,Cotton,Powdery mildew,0.9,successful
+2026-05-14,img_000620,anon_0348,Grape,Leaf blight,0.967,successful
+2026-05-14,img_000621,anon_1000,Potato,Rust,0.754,successful
+2026-05-14,img_000622,anon_0676,Potato,Leaf blight,0.71,successful
+2026-05-14,img_000623,anon_0654,Tomato,Pest damage,0.693,needs_review
+2026-05-14,img_000624,anon_0545,Corn,Leaf blight,0.697,needs_review
+2026-05-14,img_000625,anon_0648,Pepper,Nutrient deficiency,0.698,needs_review
+2026-05-14,img_000626,anon_0686,Corn,Leaf blight,0.67,needs_review
+2026-05-14,img_000627,anon_1174,Potato,Rust,0.771,successful
+2026-05-14,img_000628,anon_1173,Pepper,Pest damage,0.716,successful
+2026-05-14,img_000629,anon_0907,Cotton,Healthy,0.756,successful
+2026-05-14,img_000630,anon_0907,Tomato,Healthy,0.805,successful
+2026-05-14,img_000631,anon_1088,Tomato,Healthy,0.898,successful
+2026-05-14,img_000632,anon_1188,Corn,Healthy,0.98,successful
+2026-05-14,img_000633,anon_0327,Tomato,Leaf blight,0.885,successful
+2026-05-14,img_000634,anon_0673,Cotton,Powdery mildew,0.824,needs_review
+2026-05-14,img_000635,anon_1059,Cotton,Leaf blight,0.725,successful
+2026-05-14,img_000636,anon_0017,Tomato,Powdery mildew,0.801,successful
+2026-05-14,img_000637,anon_0301,Cotton,Pest damage,0.535,needs_review
+2026-05-14,img_000638,anon_0026,Grape,Nutrient deficiency,0.766,successful
+2026-05-14,img_000639,anon_0747,Grape,Powdery mildew,0.967,successful
+2026-05-14,img_000640,anon_0113,Pepper,Pest damage,0.699,needs_review
+2026-05-14,img_000641,anon_1227,Grape,Nutrient deficiency,0.667,needs_review
+2026-05-14,img_000642,anon_0631,Tomato,Rust,0.866,successful
+2026-05-14,img_000643,anon_0892,Tomato,Leaf blight,0.893,successful
+2026-05-14,img_000644,anon_0196,Cotton,Powdery mildew,0.737,successful
+2026-05-14,img_000645,anon_0196,Corn,Pest damage,0.684,needs_review
+2026-05-14,img_000646,anon_0006,Pepper,Rust,0.747,successful
+2026-05-14,img_000647,anon_0215,Corn,Healthy,0.676,needs_review
+2026-05-14,img_000648,anon_1064,Cotton,Rust,0.812,successful
+2026-05-14,img_000649,anon_0895,Corn,Rust,0.821,needs_review
+2026-05-14,img_000650,anon_0783,Corn,Rust,0.98,successful
+2026-05-14,img_000651,anon_1060,Grape,Pest damage,0.62,needs_review
+2026-05-14,img_000652,anon_1060,Grape,Leaf blight,0.635,needs_review
+2026-05-14,img_000653,anon_1098,Grape,Healthy,0.694,needs_review
+2026-05-14,img_000654,anon_0842,Tomato,Leaf blight,0.711,successful
+2026-05-14,img_000655,anon_0623,Corn,Rust,0.694,needs_review
+2026-05-15,img_000656,anon_0650,Corn,Leaf blight,0.69,needs_review
+2026-05-15,img_000657,anon_0159,Corn,Rust,0.679,needs_review
+2026-05-15,img_000658,anon_0511,Cotton,Healthy,0.98,successful
+2026-05-15,img_000659,anon_0949,Potato,Healthy,0.875,successful
+2026-05-15,img_000660,anon_1041,Cotton,Pest damage,0.775,successful
+2026-05-15,img_000661,anon_0291,Corn,Pest damage,0.502,needs_review
+2026-05-15,img_000662,anon_0770,Cotton,Nutrient deficiency,0.776,successful
+2026-05-15,img_000663,anon_0952,Pepper,Leaf blight,0.705,successful
+2026-05-15,img_000664,anon_0903,Cotton,Nutrient deficiency,0.864,successful
+2026-05-15,img_000665,anon_0165,Grape,Leaf blight,0.669,needs_review
+2026-05-15,img_000666,anon_0691,Cotton,Powdery mildew,0.797,successful
+2026-05-15,img_000667,anon_1052,Tomato,Nutrient deficiency,0.721,successful
+2026-05-15,img_000668,anon_0888,Corn,Pest damage,0.784,successful
+2026-05-15,img_000669,anon_0575,Pepper,Nutrient deficiency,0.672,needs_review
+2026-05-15,img_000670,anon_0689,Potato,Healthy,0.98,successful
+2026-05-15,img_000671,anon_0813,Cotton,Healthy,0.98,successful
+2026-05-15,img_000672,anon_0070,Grape,Healthy,0.98,successful
+2026-05-15,img_000673,anon_0813,Potato,Pest damage,0.853,successful
+2026-05-15,img_000674,anon_0882,Corn,Leaf blight,0.727,successful
+2026-05-15,img_000675,anon_0882,Grape,Healthy,0.761,successful
+2026-05-15,img_000676,anon_0530,Pepper,Rust,0.769,successful
+2026-05-15,img_000677,anon_1109,Potato,Healthy,0.959,successful
+2026-05-15,img_000678,anon_1109,Grape,Leaf blight,0.942,needs_review
+2026-05-15,img_000679,anon_0419,Pepper,Nutrient deficiency,0.692,needs_review
+2026-05-15,img_000680,anon_1003,Corn,Nutrient deficiency,0.678,needs_review
+2026-05-15,img_000681,anon_1115,Corn,Pest damage,0.745,needs_review
+2026-05-15,img_000682,anon_1159,Potato,Powdery mildew,0.688,needs_review
+2026-05-15,img_000683,anon_0154,Cotton,Powdery mildew,0.789,successful
+2026-05-15,img_000684,anon_0848,Grape,Healthy,0.78,successful
+2026-05-15,img_000685,anon_1150,Cotton,Healthy,0.802,successful
+2026-05-16,img_000686,anon_0683,Pepper,Nutrient deficiency,0.597,needs_review
+2026-05-16,img_000687,anon_0393,Cotton,Nutrient deficiency,0.662,needs_review
+2026-05-16,img_000688,anon_0436,Pepper,Rust,0.71,successful
+2026-05-16,img_000689,anon_1073,Cotton,Healthy,0.695,needs_review
+2026-05-16,img_000690,anon_0952,Corn,Healthy,0.954,successful
+2026-05-16,img_000691,anon_1195,Tomato,Nutrient deficiency,0.842,successful
+2026-05-16,img_000692,anon_0433,Cotton,Leaf blight,0.817,successful
+2026-05-16,img_000693,anon_0433,Grape,Powdery mildew,0.821,successful
+2026-05-16,img_000694,anon_0463,Pepper,Pest damage,0.644,needs_review
+2026-05-16,img_000695,anon_1068,Potato,Powdery mildew,0.804,successful
+2026-05-16,img_000696,anon_1056,Corn,Pest damage,0.711,successful
+2026-05-16,img_000697,anon_1056,Pepper,Pest damage,0.832,successful
+2026-05-16,img_000698,anon_0511,Corn,Pest damage,0.682,needs_review
+2026-05-16,img_000699,anon_0046,Potato,Healthy,0.819,successful
+2026-05-16,img_000700,anon_0024,Corn,Leaf blight,0.98,successful
+2026-05-16,img_000701,anon_0914,Potato,Nutrient deficiency,0.663,needs_review
+2026-05-16,img_000702,anon_0563,Grape,Rust,0.715,successful
+2026-05-16,img_000703,anon_1115,Potato,Healthy,0.863,successful
+2026-05-16,img_000704,anon_0778,Pepper,Rust,0.713,successful
+2026-05-16,img_000705,anon_0530,Grape,Pest damage,0.815,successful
+2026-05-16,img_000706,anon_0935,Grape,Rust,0.756,successful
+2026-05-16,img_000707,anon_0207,Corn,Nutrient deficiency,0.744,successful
+2026-05-16,img_000708,anon_1041,Corn,Healthy,0.868,successful
+2026-05-16,img_000709,anon_0421,Tomato,Powdery mildew,0.896,successful
+2026-05-16,img_000710,anon_1020,Potato,Leaf blight,0.564,needs_review
+2026-05-16,img_000711,anon_0216,Grape,Leaf blight,0.754,successful
+2026-05-16,img_000712,anon_0950,Potato,Pest damage,0.791,successful
+2026-05-16,img_000713,anon_0073,Pepper,Rust,0.717,successful
+2026-05-16,img_000714,anon_0681,Potato,Pest damage,0.491,needs_review
+2026-05-16,img_000715,anon_1011,Potato,Leaf blight,0.768,successful
+2026-05-16,img_000716,anon_0388,Cotton,Leaf blight,0.845,successful
+2026-05-16,img_000717,anon_0383,Corn,Healthy,0.915,successful
+2026-05-16,img_000718,anon_0503,Corn,Powdery mildew,0.905,successful
+2026-05-16,img_000719,anon_0417,Pepper,Rust,0.733,successful
+2026-05-16,img_000720,anon_0641,Grape,Leaf blight,0.888,successful
+2026-05-16,img_000721,anon_0553,Potato,Healthy,0.874,successful
+2026-05-16,img_000722,anon_0656,Cotton,Rust,0.748,successful
+2026-05-16,img_000723,anon_0271,Corn,Healthy,0.785,successful
+2026-05-16,img_000724,anon_0066,Tomato,Nutrient deficiency,0.864,successful
+2026-05-16,img_000725,anon_0744,Grape,Leaf blight,0.771,successful
+2026-05-16,img_000726,anon_1032,Corn,Nutrient deficiency,0.906,successful
+2026-05-16,img_000727,anon_1172,Corn,Healthy,0.722,successful
+2026-05-16,img_000728,anon_0951,Potato,Rust,0.759,successful
+2026-05-16,img_000729,anon_0573,Pepper,Pest damage,0.588,needs_review
+2026-05-16,img_000730,anon_0032,Pepper,Nutrient deficiency,0.647,needs_review
+2026-05-16,img_000731,anon_1181,Potato,Nutrient deficiency,0.772,successful
+2026-05-16,img_000732,anon_0358,Grape,Rust,0.811,successful
+2026-05-16,img_000733,anon_0042,Cotton,Leaf blight,0.81,successful
+2026-05-16,img_000734,anon_0901,Pepper,Healthy,0.975,successful
+2026-05-16,img_000735,anon_0231,Pepper,Leaf blight,0.726,successful
+2026-05-16,img_000736,anon_0165,Potato,Powdery mildew,0.947,successful
+2026-05-17,img_000737,anon_0283,Tomato,Nutrient deficiency,0.687,needs_review
+2026-05-17,img_000738,anon_0347,Grape,Powdery mildew,0.653,needs_review
+2026-05-17,img_000739,anon_0960,Cotton,Pest damage,0.705,successful
+2026-05-17,img_000740,anon_0244,Tomato,Healthy,0.961,successful
+2026-05-17,img_000741,anon_0875,Corn,Rust,0.725,successful
+2026-05-17,img_000742,anon_0593,Grape,Nutrient deficiency,0.647,needs_review
+2026-05-17,img_000743,anon_0393,Potato,Powdery mildew,0.769,successful
+2026-05-17,img_000744,anon_0599,Corn,Leaf blight,0.812,successful
+2026-05-17,img_000745,anon_1107,Potato,Powdery mildew,0.915,successful
+2026-05-17,img_000746,anon_1036,Grape,Rust,0.58,needs_review
+2026-05-17,img_000747,anon_0423,Pepper,Leaf blight,0.943,successful
+2026-05-17,img_000748,anon_0563,Cotton,Leaf blight,0.846,successful
+2026-05-17,img_000749,anon_0825,Corn,Powdery mildew,0.738,successful
+2026-05-17,img_000750,anon_0479,Cotton,Leaf blight,0.734,successful
+2026-05-17,img_000751,anon_1105,Grape,Pest damage,0.694,needs_review
+2026-05-17,img_000752,anon_0842,Cotton,Powdery mildew,0.781,needs_review
+2026-05-17,img_000753,anon_0405,Corn,Pest damage,0.799,successful
+2026-05-17,img_000754,anon_0157,Grape,Nutrient deficiency,0.763,successful
+2026-05-17,img_000755,anon_1247,Pepper,Rust,0.741,successful
+2026-05-17,img_000756,anon_0995,Tomato,Healthy,0.98,successful
+2026-05-17,img_000757,anon_0795,Potato,Healthy,0.852,successful
+2026-05-17,img_000758,anon_0734,Corn,Leaf blight,0.811,successful
+2026-05-17,img_000759,anon_0897,Tomato,Powdery mildew,0.908,successful
+2026-05-17,img_000760,anon_0514,Corn,Rust,0.595,needs_review
+2026-05-17,img_000761,anon_0082,Tomato,Nutrient deficiency,0.752,successful
+2026-05-17,img_000762,anon_1105,Pepper,Healthy,0.842,successful
+2026-05-17,img_000763,anon_0724,Tomato,Healthy,0.843,successful
+2026-05-17,img_000764,anon_1046,Corn,Powdery mildew,0.749,needs_review
+2026-05-17,img_000765,anon_0708,Grape,Leaf blight,0.768,successful
+2026-05-17,img_000766,anon_0072,Corn,Rust,0.819,successful
+2026-05-17,img_000767,anon_0412,Tomato,Healthy,0.794,successful
+2026-05-17,img_000768,anon_0270,Cotton,Healthy,0.826,successful
+2026-05-17,img_000769,anon_0924,Pepper,Powdery mildew,0.776,successful
+2026-05-17,img_000770,anon_0441,Cotton,Healthy,0.838,successful
+2026-05-17,img_000771,anon_0125,Potato,Leaf blight,0.698,needs_review
+2026-05-17,img_000772,anon_0181,Cotton,Leaf blight,0.72,successful
+2026-05-17,img_000773,anon_0786,Pepper,Rust,0.691,needs_review
+2026-05-17,img_000774,anon_1085,Grape,Pest damage,0.671,needs_review
+2026-05-17,img_000775,anon_0615,Tomato,Healthy,0.913,needs_review
+2026-05-17,img_000776,anon_0615,Tomato,Healthy,0.921,successful
+2026-05-17,img_000777,anon_0744,Corn,Powdery mildew,0.746,successful
+2026-05-17,img_000778,anon_1185,Tomato,Healthy,0.878,successful
+2026-05-17,img_000779,anon_0926,Corn,Powdery mildew,0.98,successful
+2026-05-17,img_000780,anon_0585,Tomato,Healthy,0.758,successful
+2026-05-17,img_000781,anon_0733,Cotton,Rust,0.649,needs_review
+2026-05-17,img_000782,anon_1149,Pepper,Rust,0.609,needs_review
+2026-05-17,img_000783,anon_0815,Grape,Rust,0.822,successful
+2026-05-17,img_000784,anon_0732,Grape,Rust,0.78,needs_review
+2026-05-17,img_000785,anon_0003,Potato,Nutrient deficiency,0.808,needs_review
+2026-05-17,img_000786,anon_0717,Cotton,Healthy,0.924,successful
+2026-05-17,img_000787,anon_0216,Cotton,Nutrient deficiency,0.654,needs_review
+2026-05-17,img_000788,anon_1048,Grape,Nutrient deficiency,0.776,successful
+2026-05-17,img_000789,anon_1149,Corn,Healthy,0.97,successful
+2026-05-17,img_000790,anon_0407,Pepper,Healthy,0.79,successful
+2026-05-17,img_000791,anon_0419,Pepper,Nutrient deficiency,0.834,successful
+2026-05-17,img_000792,anon_0487,Tomato,Nutrient deficiency,0.752,successful
+2026-05-18,img_000793,anon_0688,Corn,Rust,0.649,needs_review
+2026-05-18,img_000794,anon_0898,Cotton,Leaf blight,0.782,needs_review
+2026-05-18,img_000795,anon_0475,Tomato,Rust,0.819,successful
+2026-05-18,img_000796,anon_0910,Cotton,Pest damage,0.858,successful
+2026-05-18,img_000797,anon_0910,Corn,Rust,0.688,needs_review
+2026-05-18,img_000798,anon_1182,Potato,Rust,0.826,successful
+2026-05-18,img_000799,anon_0787,Cotton,Healthy,0.808,successful
+2026-05-18,img_000800,anon_0453,Pepper,Powdery mildew,0.724,successful
+2026-05-18,img_000801,anon_1080,Pepper,Healthy,0.762,needs_review
+2026-05-18,img_000802,anon_0057,Cotton,Nutrient deficiency,0.861,successful
+2026-05-18,img_000803,anon_0821,Pepper,Leaf blight,0.763,successful
+2026-05-18,img_000804,anon_0423,Grape,Nutrient deficiency,0.67,needs_review
+2026-05-18,img_000805,anon_0584,Potato,Powdery mildew,0.691,needs_review
+2026-05-18,img_000806,anon_0528,Pepper,Pest damage,0.696,needs_review
+2026-05-18,img_000807,anon_0443,Potato,Leaf blight,0.791,successful
+2026-05-18,img_000808,anon_1137,Grape,Rust,0.774,successful
+2026-05-18,img_000809,anon_1056,Potato,Powdery mildew,0.845,successful
+2026-05-18,img_000810,anon_0296,Tomato,Leaf blight,0.761,successful
+2026-05-18,img_000811,anon_0212,Grape,Nutrient deficiency,0.849,successful
+2026-05-18,img_000812,anon_0816,Pepper,Nutrient deficiency,0.681,needs_review
+2026-05-18,img_000813,anon_1006,Grape,Healthy,0.708,successful
+2026-05-18,img_000814,anon_0040,Corn,Powdery mildew,0.814,successful
+2026-05-18,img_000815,anon_0299,Corn,Pest damage,0.696,needs_review
+2026-05-18,img_000816,anon_0788,Cotton,Powdery mildew,0.864,successful
+2026-05-18,img_000817,anon_0607,Grape,Nutrient deficiency,0.694,needs_review
+2026-05-18,img_000818,anon_0597,Potato,Powdery mildew,0.808,successful
+2026-05-18,img_000819,anon_0137,Tomato,Leaf blight,0.862,successful
+2026-05-18,img_000820,anon_0897,Grape,Healthy,0.84,successful
+2026-05-18,img_000821,anon_0789,Pepper,Rust,0.755,successful
+2026-05-18,img_000822,anon_0387,Pepper,Powdery mildew,0.822,needs_review
+2026-05-18,img_000823,anon_0613,Grape,Pest damage,0.631,needs_review
+2026-05-18,img_000824,anon_0858,Corn,Leaf blight,0.918,successful
+2026-05-18,img_000825,anon_0572,Grape,Powdery mildew,0.86,successful
+2026-05-18,img_000826,anon_0124,Tomato,Rust,0.786,successful
+2026-05-18,img_000827,anon_0124,Corn,Rust,0.827,successful
+2026-05-18,img_000828,anon_0774,Grape,Healthy,0.955,successful
+2026-05-18,img_000829,anon_0970,Tomato,Pest damage,0.599,needs_review
+2026-05-18,img_000830,anon_0797,Potato,Rust,0.772,successful
+2026-05-18,img_000831,anon_1003,Tomato,Rust,0.7,needs_review
+2026-05-19,img_000832,anon_0083,Grape,Healthy,0.803,successful
+2026-05-19,img_000833,anon_0048,Grape,Leaf blight,0.691,needs_review
+2026-05-19,img_000834,anon_0048,Corn,Rust,0.629,needs_review
+2026-05-19,img_000835,anon_0357,Potato,Nutrient deficiency,0.903,successful
+2026-05-19,img_000836,anon_0963,Cotton,Healthy,0.919,successful
+2026-05-19,img_000837,anon_0269,Potato,Nutrient deficiency,0.74,successful
+2026-05-19,img_000838,anon_0587,Tomato,Leaf blight,0.835,successful
+2026-05-19,img_000839,anon_0023,Pepper,Healthy,0.8,successful
+2026-05-19,img_000840,anon_1175,Grape,Leaf blight,0.896,successful
+2026-05-19,img_000841,anon_0980,Potato,Pest damage,0.709,successful
+2026-05-19,img_000842,anon_0401,Potato,Pest damage,0.769,successful
+2026-05-19,img_000843,anon_0301,Pepper,Nutrient deficiency,0.929,successful
+2026-05-19,img_000844,anon_0894,Potato,Nutrient deficiency,0.637,needs_review
+2026-05-19,img_000845,anon_0956,Corn,Pest damage,0.749,successful
+2026-05-19,img_000846,anon_0956,Tomato,Pest damage,0.732,successful
+2026-05-19,img_000847,anon_0415,Tomato,Leaf blight,0.842,successful
+2026-05-19,img_000848,anon_1177,Cotton,Rust,0.72,successful
+2026-05-19,img_000849,anon_1100,Tomato,Leaf blight,0.797,successful
+2026-05-19,img_000850,anon_0154,Tomato,Pest damage,0.773,successful
+2026-05-19,img_000851,anon_0451,Cotton,Powdery mildew,0.791,successful
+2026-05-19,img_000852,anon_0977,Cotton,Healthy,0.66,needs_review
+2026-05-19,img_000853,anon_0372,Pepper,Pest damage,0.688,needs_review
+2026-05-19,img_000854,anon_0408,Grape,Leaf blight,0.875,successful
+2026-05-19,img_000855,anon_0684,Potato,Pest damage,0.751,successful
+2026-05-19,img_000856,anon_0363,Grape,Leaf blight,0.787,successful
+2026-05-19,img_000857,anon_0359,Corn,Rust,0.782,needs_review
+2026-05-19,img_000858,anon_0124,Grape,Nutrient deficiency,0.713,successful
+2026-05-19,img_000859,anon_0111,Cotton,Leaf blight,0.659,needs_review
+2026-05-19,img_000860,anon_0003,Tomato,Leaf blight,0.809,successful
+2026-05-19,img_000861,anon_1182,Grape,Powdery mildew,0.772,successful
+2026-05-19,img_000862,anon_0580,Corn,Rust,0.684,needs_review
+2026-05-19,img_000863,anon_0711,Grape,Pest damage,0.858,successful
+2026-05-19,img_000864,anon_0239,Grape,Leaf blight,0.833,successful
+2026-05-19,img_000865,anon_0914,Potato,Rust,0.67,needs_review
+2026-05-19,img_000866,anon_0318,Grape,Pest damage,0.675,needs_review
+2026-05-19,img_000867,anon_0575,Tomato,Pest damage,0.717,successful
+2026-05-19,img_000868,anon_0742,Cotton,Nutrient deficiency,0.835,successful
+2026-05-19,img_000869,anon_0510,Pepper,Powdery mildew,0.906,successful
+2026-05-19,img_000870,anon_0926,Tomato,Powdery mildew,0.85,successful
+2026-05-19,img_000871,anon_0070,Corn,Leaf blight,0.712,successful
+2026-05-19,img_000872,anon_1205,Grape,Rust,0.566,needs_review
+2026-05-19,img_000873,anon_1186,Cotton,Pest damage,0.663,needs_review
+2026-05-19,img_000874,anon_1112,Pepper,Pest damage,0.917,successful
+2026-05-19,img_000875,anon_0561,Potato,Healthy,0.767,needs_review
+2026-05-19,img_000876,anon_0989,Corn,Nutrient deficiency,0.721,successful
+2026-05-19,img_000877,anon_1060,Grape,Pest damage,0.76,successful
+2026-05-19,img_000878,anon_0758,Pepper,Pest damage,0.713,successful
+2026-05-19,img_000879,anon_0732,Grape,Rust,0.628,needs_review
+2026-05-19,img_000880,anon_0742,Pepper,Healthy,0.888,successful
+2026-05-19,img_000881,anon_0742,Tomato,Pest damage,0.818,successful
+2026-05-19,img_000882,anon_0618,Grape,Pest damage,0.707,successful
+2026-05-19,img_000883,anon_1156,Corn,Healthy,0.813,needs_review
+2026-05-19,img_000884,anon_0418,Corn,Leaf blight,0.835,successful
+2026-05-19,img_000885,anon_0531,Potato,Powdery mildew,0.663,needs_review
+2026-05-19,img_000886,anon_0982,Cotton,Healthy,0.844,successful
+2026-05-19,img_000887,anon_0923,Potato,Healthy,0.98,successful
+2026-05-20,img_000888,anon_0820,Pepper,Leaf blight,0.737,successful
+2026-05-20,img_000889,anon_0897,Cotton,Healthy,0.852,successful
+2026-05-20,img_000890,anon_0189,Potato,Pest damage,0.838,successful
+2026-05-20,img_000891,anon_0475,Corn,Pest damage,0.691,needs_review
+2026-05-20,img_000892,anon_0063,Grape,Nutrient deficiency,0.651,needs_review
+2026-05-20,img_000893,anon_0616,Pepper,Healthy,0.707,successful
+2026-05-20,img_000894,anon_0418,Potato,Powdery mildew,0.881,successful
+2026-05-20,img_000895,anon_0396,Cotton,Pest damage,0.678,needs_review
+2026-05-20,img_000896,anon_0171,Pepper,Leaf blight,0.886,successful
+2026-05-20,img_000897,anon_1111,Tomato,Rust,0.837,successful
+2026-05-20,img_000898,anon_0577,Tomato,Nutrient deficiency,0.819,successful
+2026-05-20,img_000899,anon_0577,Cotton,Leaf blight,0.844,successful
+2026-05-20,img_000900,anon_0625,Pepper,Nutrient deficiency,0.685,needs_review
+2026-05-20,img_000901,anon_0435,Pepper,Leaf blight,0.769,successful
+2026-05-20,img_000902,anon_0785,Pepper,Rust,0.658,needs_review
+2026-05-20,img_000903,anon_1220,Pepper,Nutrient deficiency,0.602,needs_review
+2026-05-20,img_000904,anon_0872,Corn,Powdery mildew,0.852,successful
+2026-05-20,img_000905,anon_1204,Potato,Leaf blight,0.822,successful
+2026-05-20,img_000906,anon_1240,Cotton,Leaf blight,0.722,successful
+2026-05-20,img_000907,anon_0250,Grape,Powdery mildew,0.884,successful
+2026-05-20,img_000908,anon_0148,Potato,Powdery mildew,0.855,successful
+2026-05-20,img_000909,anon_0184,Grape,Healthy,0.77,successful
+2026-05-20,img_000910,anon_0820,Corn,Rust,0.764,successful
+2026-05-20,img_000911,anon_0613,Corn,Rust,0.717,successful
+2026-05-20,img_000912,anon_0841,Grape,Rust,0.746,successful
+2026-05-20,img_000913,anon_0026,Grape,Healthy,0.825,successful
+2026-05-20,img_000914,anon_0835,Cotton,Powdery mildew,0.797,needs_review
+2026-05-20,img_000915,anon_1072,Potato,Leaf blight,0.757,successful
+2026-05-20,img_000916,anon_0917,Grape,Nutrient deficiency,0.5,needs_review
+2026-05-20,img_000917,anon_0219,Cotton,Leaf blight,0.724,successful
+2026-05-20,img_000918,anon_0075,Grape,Healthy,0.98,successful
+2026-05-20,img_000919,anon_0640,Cotton,Leaf blight,0.915,successful
+2026-05-20,img_000920,anon_1182,Tomato,Healthy,0.735,successful
+2026-05-20,img_000921,anon_0339,Grape,Leaf blight,0.807,successful
+2026-05-20,img_000922,anon_0978,Grape,Pest damage,0.793,successful
+2026-05-20,img_000923,anon_0972,Corn,Leaf blight,0.746,successful
+2026-05-20,img_000924,anon_0786,Grape,Leaf blight,0.666,needs_review
+2026-05-20,img_000925,anon_0045,Tomato,Nutrient deficiency,0.787,successful
+2026-05-20,img_000926,anon_0045,Cotton,Leaf blight,0.753,successful
+2026-05-20,img_000927,anon_1120,Potato,Leaf blight,0.741,successful
+2026-05-20,img_000928,anon_0533,Corn,Nutrient deficiency,0.906,successful
+2026-05-20,img_000929,anon_0329,Pepper,Pest damage,0.683,needs_review
+2026-05-20,img_000930,anon_1204,Tomato,Healthy,0.833,successful
+2026-05-20,img_000931,anon_1026,Potato,Pest damage,0.754,successful
+2026-05-20,img_000932,anon_0235,Tomato,Leaf blight,0.839,successful
+2026-05-20,img_000933,anon_1058,Cotton,Rust,0.91,successful
+2026-05-20,img_000934,anon_0367,Grape,Pest damage,0.865,successful
+2026-05-20,img_000935,anon_0231,Potato,Leaf blight,0.701,successful
+2026-05-20,img_000936,anon_0612,Tomato,Powdery mildew,0.773,successful
+2026-05-20,img_000937,anon_0083,Grape,Nutrient deficiency,0.673,needs_review
+2026-05-21,img_000938,anon_0065,Tomato,Healthy,0.927,successful
+2026-05-21,img_000939,anon_0980,Corn,Leaf blight,0.866,successful
+2026-05-21,img_000940,anon_0071,Potato,Powdery mildew,0.98,successful
+2026-05-21,img_000941,anon_0203,Cotton,Leaf blight,0.775,successful
+2026-05-21,img_000942,anon_0735,Tomato,Rust,0.812,needs_review
+2026-05-21,img_000943,anon_1128,Tomato,Rust,0.808,successful
+2026-05-21,img_000944,anon_0397,Potato,Pest damage,0.826,successful
+2026-05-21,img_000945,anon_0883,Pepper,Rust,0.807,successful
+2026-05-21,img_000946,anon_0648,Potato,Pest damage,0.792,successful
+2026-05-21,img_000947,anon_0737,Corn,Healthy,0.98,successful
+2026-05-21,img_000948,anon_0749,Grape,Nutrient deficiency,0.794,successful
+2026-05-21,img_000949,anon_0004,Pepper,Rust,0.775,needs_review
+2026-05-21,img_000950,anon_0010,Potato,Pest damage,0.781,needs_review
+2026-05-21,img_000951,anon_1120,Potato,Healthy,0.955,successful
+2026-05-21,img_000952,anon_1183,Potato,Rust,0.715,needs_review
+2026-05-21,img_000953,anon_1139,Grape,Nutrient deficiency,0.818,successful
+2026-05-21,img_000954,anon_0093,Pepper,Healthy,0.772,successful
+2026-05-21,img_000955,anon_0208,Tomato,Leaf blight,0.732,needs_review
+2026-05-21,img_000956,anon_0718,Potato,Powdery mildew,0.806,successful
+2026-05-21,img_000957,anon_0196,Cotton,Rust,0.843,successful
+2026-05-21,img_000958,anon_1129,Potato,Leaf blight,0.697,needs_review
+2026-05-21,img_000959,anon_0006,Cotton,Rust,0.699,needs_review
+2026-05-21,img_000960,anon_0457,Cotton,Leaf blight,0.903,successful
+2026-05-21,img_000961,anon_1217,Cotton,Nutrient deficiency,0.702,successful
+2026-05-21,img_000962,anon_0434,Pepper,Powdery mildew,0.77,successful
+2026-05-21,img_000963,anon_0718,Cotton,Nutrient deficiency,0.751,successful
+2026-05-21,img_000964,anon_0010,Tomato,Nutrient deficiency,0.64,needs_review
+2026-05-21,img_000965,anon_0271,Cotton,Leaf blight,0.787,successful
+2026-05-21,img_000966,anon_0193,Cotton,Healthy,0.902,successful
+2026-05-21,img_000967,anon_0548,Grape,Nutrient deficiency,0.853,successful
+2026-05-21,img_000968,anon_0170,Cotton,Powdery mildew,0.835,successful
+2026-05-21,img_000969,anon_0786,Potato,Pest damage,0.724,successful
+2026-05-21,img_000970,anon_1083,Potato,Powdery mildew,0.858,needs_review
+2026-05-21,img_000971,anon_0132,Potato,Nutrient deficiency,0.693,needs_review
+2026-05-21,img_000972,anon_0291,Grape,Rust,0.743,successful
+2026-05-21,img_000973,anon_1193,Pepper,Leaf blight,0.878,successful
+2026-05-21,img_000974,anon_0636,Corn,Leaf blight,0.829,successful
+2026-05-21,img_000975,anon_0385,Potato,Healthy,0.914,successful
+2026-05-21,img_000976,anon_0598,Pepper,Leaf blight,0.868,successful
+2026-05-21,img_000977,anon_0247,Grape,Healthy,0.98,successful
+2026-05-21,img_000978,anon_0172,Cotton,Rust,0.751,successful
+2026-05-21,img_000979,anon_0203,Tomato,Healthy,0.677,needs_review
+2026-05-21,img_000980,anon_0986,Corn,Powdery mildew,0.905,successful
+2026-05-21,img_000981,anon_0810,Grape,Leaf blight,0.78,successful
+2026-05-21,img_000982,anon_0850,Potato,Rust,0.747,successful
+2026-05-21,img_000983,anon_1180,Pepper,Leaf blight,0.684,needs_review
+2026-05-22,img_000984,anon_0410,Pepper,Leaf blight,0.613,needs_review
+2026-05-22,img_000985,anon_0622,Pepper,Rust,0.726,successful
+2026-05-22,img_000986,anon_1025,Grape,Pest damage,0.682,needs_review
+2026-05-22,img_000987,anon_0976,Grape,Leaf blight,0.756,successful
+2026-05-22,img_000988,anon_0976,Pepper,Rust,0.662,needs_review
+2026-05-22,img_000989,anon_0575,Cotton,Rust,0.685,needs_review
+2026-05-22,img_000990,anon_0342,Grape,Healthy,0.737,successful
+2026-05-22,img_000991,anon_0545,Pepper,Rust,0.816,needs_review
+2026-05-22,img_000992,anon_0941,Cotton,Powdery mildew,0.784,successful
+2026-05-22,img_000993,anon_0212,Pepper,Leaf blight,0.877,successful
+2026-05-22,img_000994,anon_0181,Corn,Healthy,0.839,successful
+2026-05-22,img_000995,anon_1206,Tomato,Leaf blight,0.762,successful
+2026-05-22,img_000996,anon_0274,Pepper,Leaf blight,0.864,needs_review
+2026-05-22,img_000997,anon_1214,Corn,Healthy,0.915,successful
+2026-05-22,img_000998,anon_0124,Cotton,Pest damage,0.715,successful
+2026-05-22,img_000999,anon_0092,Pepper,Rust,0.618,needs_review
+2026-05-22,img_001000,anon_0811,Potato,Leaf blight,0.782,successful
+2026-05-22,img_001001,anon_0674,Pepper,Nutrient deficiency,0.555,needs_review
+2026-05-22,img_001002,anon_0317,Corn,Powdery mildew,0.897,successful
+2026-05-22,img_001003,anon_0031,Cotton,Pest damage,0.65,needs_review
+2026-05-22,img_001004,anon_1137,Grape,Leaf blight,0.704,successful
+2026-05-22,img_001005,anon_0312,Pepper,Leaf blight,0.919,successful
+2026-05-22,img_001006,anon_1046,Pepper,Healthy,0.812,successful
+2026-05-22,img_001007,anon_0169,Potato,Powdery mildew,0.701,successful
+2026-05-22,img_001008,anon_0729,Cotton,Powdery mildew,0.862,successful
+2026-05-22,img_001009,anon_0831,Corn,Healthy,0.794,successful
+2026-05-22,img_001010,anon_1244,Grape,Pest damage,0.738,needs_review
+2026-05-23,img_001011,anon_0443,Grape,Nutrient deficiency,0.646,needs_review
+2026-05-23,img_001012,anon_1121,Pepper,Pest damage,0.665,needs_review
+2026-05-23,img_001013,anon_0468,Tomato,Nutrient deficiency,0.806,successful
+2026-05-23,img_001014,anon_0254,Cotton,Pest damage,0.669,needs_review
+2026-05-23,img_001015,anon_1159,Corn,Powdery mildew,0.827,needs_review
+2026-05-23,img_001016,anon_0880,Cotton,Nutrient deficiency,0.793,successful
+2026-05-23,img_001017,anon_0870,Pepper,Rust,0.712,successful
+2026-05-23,img_001018,anon_0782,Pepper,Powdery mildew,0.793,successful
+2026-05-23,img_001019,anon_0422,Pepper,Healthy,0.85,successful
+2026-05-23,img_001020,anon_0286,Corn,Rust,0.824,successful
+2026-05-23,img_001021,anon_0588,Potato,Pest damage,0.681,needs_review
+2026-05-23,img_001022,anon_0655,Grape,Leaf blight,0.701,successful
+2026-05-23,img_001023,anon_0092,Potato,Powdery mildew,0.724,successful
+2026-05-23,img_001024,anon_0762,Cotton,Leaf blight,0.854,successful
+2026-05-23,img_001025,anon_0844,Cotton,Leaf blight,0.665,needs_review
+2026-05-23,img_001026,anon_0544,Grape,Pest damage,0.693,needs_review
+2026-05-23,img_001027,anon_0424,Corn,Powdery mildew,0.756,successful
+2026-05-23,img_001028,anon_0906,Grape,Leaf blight,0.868,successful
+2026-05-23,img_001029,anon_0927,Tomato,Powdery mildew,0.863,successful
+2026-05-23,img_001030,anon_0175,Pepper,Pest damage,0.656,needs_review
+2026-05-23,img_001031,anon_0123,Grape,Pest damage,0.732,successful
+2026-05-23,img_001032,anon_0555,Pepper,Rust,0.674,needs_review
+2026-05-23,img_001033,anon_0226,Tomato,Healthy,0.791,successful
+2026-05-23,img_001034,anon_0226,Pepper,Leaf blight,0.847,successful
+2026-05-23,img_001035,anon_0013,Cotton,Healthy,0.948,successful
+2026-05-23,img_001036,anon_0614,Grape,Pest damage,0.785,successful
+2026-05-23,img_001037,anon_0295,Tomato,Leaf blight,0.755,successful
+2026-05-23,img_001038,anon_0998,Cotton,Healthy,0.861,successful
+2026-05-23,img_001039,anon_0993,Pepper,Healthy,0.752,successful
+2026-05-23,img_001040,anon_0434,Tomato,Healthy,0.749,successful
+2026-05-23,img_001041,anon_0006,Cotton,Healthy,0.939,successful
+2026-05-23,img_001042,anon_1039,Potato,Leaf blight,0.837,successful
+2026-05-23,img_001043,anon_0483,Pepper,Pest damage,0.763,successful
+2026-05-23,img_001044,anon_0315,Cotton,Rust,0.669,needs_review
+2026-05-23,img_001045,anon_0143,Grape,Leaf blight,0.879,successful
+2026-05-24,img_001046,anon_1013,Corn,Healthy,0.98,successful
+2026-05-24,img_001047,anon_0099,Grape,Healthy,0.948,successful
+2026-05-24,img_001048,anon_0797,Corn,Powdery mildew,0.774,successful
+2026-05-24,img_001049,anon_0797,Cotton,Healthy,0.858,successful
+2026-05-24,img_001050,anon_0570,Cotton,Rust,0.787,successful
+2026-05-24,img_001051,anon_0257,Grape,Pest damage,0.812,successful
+2026-05-24,img_001052,anon_0273,Potato,Nutrient deficiency,0.596,needs_review
+2026-05-24,img_001053,anon_0042,Cotton,Leaf blight,0.617,needs_review
+2026-05-24,img_001054,anon_0731,Grape,Nutrient deficiency,0.903,needs_review
+2026-05-24,img_001055,anon_0347,Grape,Rust,0.689,needs_review
+2026-05-24,img_001056,anon_1038,Cotton,Healthy,0.925,successful
+2026-05-24,img_001057,anon_0944,Tomato,Rust,0.759,successful
+2026-05-24,img_001058,anon_0644,Corn,Leaf blight,0.922,successful
+2026-05-24,img_001059,anon_0295,Pepper,Rust,0.749,successful
+2026-05-24,img_001060,anon_0295,Cotton,Nutrient deficiency,0.892,successful
+2026-05-24,img_001061,anon_0767,Tomato,Healthy,0.801,successful
+2026-05-24,img_001062,anon_0785,Grape,Pest damage,0.721,successful
+2026-05-24,img_001063,anon_1108,Pepper,Healthy,0.68,needs_review
+2026-05-24,img_001064,anon_0440,Grape,Leaf blight,0.75,successful
+2026-05-24,img_001065,anon_1052,Pepper,Powdery mildew,0.77,successful
+2026-05-24,img_001066,anon_0315,Grape,Pest damage,0.835,successful
+2026-05-24,img_001067,anon_0135,Cotton,Powdery mildew,0.843,successful
+2026-05-24,img_001068,anon_0446,Pepper,Nutrient deficiency,0.645,needs_review
+2026-05-24,img_001069,anon_0913,Tomato,Healthy,0.859,successful
+2026-05-24,img_001070,anon_0769,Tomato,Healthy,0.677,needs_review
+2026-05-24,img_001071,anon_1022,Pepper,Rust,0.819,successful
+2026-05-24,img_001072,anon_0200,Grape,Pest damage,0.767,successful
+2026-05-24,img_001073,anon_0912,Corn,Pest damage,0.901,successful
+2026-05-24,img_001074,anon_0675,Corn,Leaf blight,0.731,needs_review
+2026-05-24,img_001075,anon_0867,Tomato,Leaf blight,0.849,needs_review
+2026-05-24,img_001076,anon_1078,Cotton,Pest damage,0.603,needs_review
+2026-05-24,img_001077,anon_1099,Grape,Rust,0.739,successful
+2026-05-24,img_001078,anon_1099,Corn,Healthy,0.878,successful
+2026-05-24,img_001079,anon_0668,Pepper,Rust,0.702,successful
+2026-05-24,img_001080,anon_0653,Pepper,Healthy,0.786,successful
+2026-05-24,img_001081,anon_0796,Potato,Nutrient deficiency,0.751,successful
+2026-05-24,img_001082,anon_0312,Cotton,Leaf blight,0.893,successful
+2026-05-24,img_001083,anon_1230,Corn,Nutrient deficiency,0.646,needs_review
+2026-05-25,img_001084,anon_1118,Pepper,Healthy,0.793,successful
+2026-05-25,img_001085,anon_0329,Corn,Leaf blight,0.84,successful
+2026-05-25,img_001086,anon_0348,Potato,Healthy,0.792,successful
+2026-05-25,img_001087,anon_0113,Corn,Healthy,0.865,needs_review
+2026-05-25,img_001088,anon_0188,Corn,Healthy,0.977,successful
+2026-05-25,img_001089,anon_0281,Cotton,Nutrient deficiency,0.765,successful
+2026-05-25,img_001090,anon_0136,Potato,Rust,0.696,needs_review
+2026-05-25,img_001091,anon_0045,Pepper,Nutrient deficiency,0.812,successful
+2026-05-25,img_001092,anon_0957,Potato,Rust,0.772,successful
+2026-05-25,img_001093,anon_0001,Grape,Rust,0.846,successful
+2026-05-25,img_001094,anon_1185,Corn,Nutrient deficiency,0.78,successful
+2026-05-25,img_001095,anon_1185,Tomato,Powdery mildew,0.816,successful
+2026-05-25,img_001096,anon_1199,Corn,Healthy,0.937,successful
+2026-05-25,img_001097,anon_0646,Cotton,Healthy,0.862,successful
+2026-05-25,img_001098,anon_0152,Cotton,Leaf blight,0.626,needs_review
+2026-05-25,img_001099,anon_0160,Corn,Healthy,0.895,successful
+2026-05-25,img_001100,anon_1169,Pepper,Powdery mildew,0.787,successful
+2026-05-25,img_001101,anon_0994,Cotton,Powdery mildew,0.794,successful
+2026-05-25,img_001102,anon_0622,Corn,Powdery mildew,0.754,successful
+2026-05-25,img_001103,anon_0820,Tomato,Powdery mildew,0.763,needs_review
+2026-05-25,img_001104,anon_0267,Grape,Pest damage,0.784,needs_review
+2026-05-25,img_001105,anon_0415,Tomato,Pest damage,0.712,successful
+2026-05-25,img_001106,anon_0242,Pepper,Leaf blight,0.668,needs_review
+2026-05-25,img_001107,anon_0720,Potato,Powdery mildew,0.761,successful
+2026-05-25,img_001108,anon_0013,Pepper,Pest damage,0.812,needs_review
+2026-05-25,img_001109,anon_1109,Tomato,Pest damage,0.764,successful
+2026-05-25,img_001110,anon_0503,Grape,Powdery mildew,0.591,needs_review
+2026-05-25,img_001111,anon_0772,Potato,Leaf blight,0.816,successful
+2026-05-25,img_001112,anon_0107,Corn,Nutrient deficiency,0.869,successful
+2026-05-25,img_001113,anon_0340,Potato,Leaf blight,0.722,successful
+2026-05-25,img_001114,anon_1097,Corn,Powdery mildew,0.772,successful
+2026-05-25,img_001115,anon_0692,Pepper,Powdery mildew,0.752,successful
+2026-05-25,img_001116,anon_0440,Potato,Rust,0.831,successful
+2026-05-25,img_001117,anon_0440,Grape,Rust,0.674,needs_review
+2026-05-25,img_001118,anon_0695,Tomato,Healthy,0.796,successful
+2026-05-25,img_001119,anon_1226,Tomato,Nutrient deficiency,0.633,needs_review
+2026-05-25,img_001120,anon_0135,Cotton,Leaf blight,0.829,successful
+2026-05-25,img_001121,anon_0512,Tomato,Rust,0.743,successful
+2026-05-25,img_001122,anon_1247,Pepper,Powdery mildew,0.877,successful
+2026-05-25,img_001123,anon_0501,Grape,Nutrient deficiency,0.823,successful
+2026-05-25,img_001124,anon_0584,Cotton,Healthy,0.847,successful
+2026-05-25,img_001125,anon_0563,Cotton,Pest damage,0.589,needs_review
+2026-05-25,img_001126,anon_0844,Tomato,Powdery mildew,0.693,needs_review
+2026-05-25,img_001127,anon_0307,Pepper,Nutrient deficiency,0.813,successful
+2026-05-25,img_001128,anon_0431,Pepper,Healthy,0.957,successful
+2026-05-25,img_001129,anon_0182,Grape,Pest damage,0.798,successful
+2026-05-25,img_001130,anon_0109,Corn,Healthy,0.98,needs_review
+2026-05-25,img_001131,anon_0382,Grape,Healthy,0.789,successful
+2026-05-25,img_001132,anon_0119,Grape,Powdery mildew,0.577,needs_review
+2026-05-25,img_001133,anon_0333,Corn,Leaf blight,0.678,needs_review
+2026-05-25,img_001134,anon_1107,Corn,Nutrient deficiency,0.698,needs_review
+2026-05-26,img_001135,anon_0866,Grape,Leaf blight,0.762,successful
+2026-05-26,img_001136,anon_1145,Cotton,Pest damage,0.785,successful
+2026-05-26,img_001137,anon_0529,Tomato,Leaf blight,0.829,successful
+2026-05-26,img_001138,anon_0451,Cotton,Powdery mildew,0.892,successful
+2026-05-26,img_001139,anon_0083,Corn,Rust,0.792,successful
+2026-05-26,img_001140,anon_1216,Grape,Powdery mildew,0.797,successful
+2026-05-26,img_001141,anon_0109,Grape,Pest damage,0.68,needs_review
+2026-05-26,img_001142,anon_0566,Pepper,Healthy,0.796,successful
+2026-05-26,img_001143,anon_0566,Cotton,Nutrient deficiency,0.872,successful
+2026-05-26,img_001144,anon_0888,Corn,Rust,0.849,successful
+2026-05-26,img_001145,anon_0043,Pepper,Powdery mildew,0.838,needs_review
+2026-05-26,img_001146,anon_0459,Pepper,Rust,0.738,successful
+2026-05-26,img_001147,anon_0971,Grape,Healthy,0.753,successful
+2026-05-26,img_001148,anon_0463,Potato,Powdery mildew,0.905,successful
+2026-05-26,img_001149,anon_0978,Pepper,Healthy,0.837,needs_review
+2026-05-26,img_001150,anon_0332,Cotton,Rust,0.668,needs_review
+2026-05-26,img_001151,anon_0166,Grape,Nutrient deficiency,0.603,needs_review
+2026-05-26,img_001152,anon_0166,Grape,Pest damage,0.664,needs_review
+2026-05-26,img_001153,anon_0098,Tomato,Powdery mildew,0.793,successful
+2026-05-26,img_001154,anon_0344,Tomato,Rust,0.859,successful
+2026-05-26,img_001155,anon_0932,Potato,Rust,0.809,successful
+2026-05-26,img_001156,anon_1190,Grape,Powdery mildew,0.822,successful
+2026-05-26,img_001157,anon_0199,Tomato,Rust,0.719,successful
+2026-05-26,img_001158,anon_0199,Potato,Rust,0.709,successful
+2026-05-26,img_001159,anon_0879,Cotton,Rust,0.692,needs_review
+2026-05-26,img_001160,anon_0420,Grape,Nutrient deficiency,0.701,successful
+2026-05-26,img_001161,anon_0050,Potato,Rust,0.645,needs_review
+2026-05-26,img_001162,anon_0379,Corn,Healthy,0.739,successful
+2026-05-26,img_001163,anon_0875,Grape,Powdery mildew,0.865,successful
+2026-05-26,img_001164,anon_1023,Corn,Nutrient deficiency,0.838,successful
+2026-05-26,img_001165,anon_1087,Corn,Rust,0.792,needs_review
+2026-05-26,img_001166,anon_0234,Corn,Healthy,0.711,successful
+2026-05-26,img_001167,anon_0244,Tomato,Leaf blight,0.926,successful
+2026-05-26,img_001168,anon_1180,Tomato,Pest damage,0.768,successful
+2026-05-26,img_001169,anon_1073,Pepper,Powdery mildew,0.791,successful
+2026-05-26,img_001170,anon_1202,Potato,Powdery mildew,0.93,successful
+2026-05-26,img_001171,anon_0779,Tomato,Pest damage,0.799,successful
+2026-05-26,img_001172,anon_0494,Pepper,Powdery mildew,0.66,needs_review
+2026-05-26,img_001173,anon_0308,Grape,Healthy,0.916,successful
+2026-05-26,img_001174,anon_0344,Grape,Powdery mildew,0.891,successful
+2026-05-26,img_001175,anon_0737,Pepper,Leaf blight,0.912,successful
+2026-05-27,img_001176,anon_0031,Tomato,Rust,0.919,successful
+2026-05-27,img_001177,anon_0791,Corn,Pest damage,0.772,successful
+2026-05-27,img_001178,anon_0318,Pepper,Powdery mildew,0.829,needs_review
+2026-05-27,img_001179,anon_0761,Pepper,Nutrient deficiency,0.63,needs_review
+2026-05-27,img_001180,anon_0154,Corn,Powdery mildew,0.709,successful
+2026-05-27,img_001181,anon_0327,Cotton,Nutrient deficiency,0.617,needs_review
+2026-05-27,img_001182,anon_0274,Potato,Pest damage,0.538,needs_review
+2026-05-27,img_001183,anon_0274,Grape,Rust,0.788,successful
+2026-05-27,img_001184,anon_0689,Cotton,Nutrient deficiency,0.802,successful
+2026-05-27,img_001185,anon_0450,Grape,Healthy,0.881,successful
+2026-05-27,img_001186,anon_1173,Grape,Healthy,0.865,successful
+2026-05-27,img_001187,anon_0794,Pepper,Nutrient deficiency,0.705,successful
+2026-05-27,img_001188,anon_0809,Grape,Nutrient deficiency,0.893,successful
+2026-05-27,img_001189,anon_1016,Corn,Powdery mildew,0.698,needs_review
+2026-05-27,img_001190,anon_0003,Potato,Nutrient deficiency,0.745,successful
+2026-05-27,img_001191,anon_0365,Potato,Nutrient deficiency,0.736,successful
+2026-05-27,img_001192,anon_0451,Potato,Nutrient deficiency,0.633,needs_review
+2026-05-27,img_001193,anon_0469,Cotton,Leaf blight,0.788,successful
+2026-05-27,img_001194,anon_1210,Pepper,Powdery mildew,0.792,successful
+2026-05-27,img_001195,anon_1138,Corn,Powdery mildew,0.857,successful
+2026-05-27,img_001196,anon_1109,Tomato,Healthy,0.811,successful
+2026-05-27,img_001197,anon_1109,Corn,Nutrient deficiency,0.764,successful
+2026-05-27,img_001198,anon_0203,Tomato,Healthy,0.876,successful
+2026-05-27,img_001199,anon_0776,Pepper,Pest damage,0.668,needs_review
+2026-05-27,img_001200,anon_0639,Grape,Pest damage,0.861,successful
+2026-05-27,img_001201,anon_0067,Corn,Healthy,0.84,successful
+2026-05-27,img_001202,anon_0405,Corn,Rust,0.816,needs_review
+2026-05-27,img_001203,anon_0405,Cotton,Nutrient deficiency,0.665,needs_review
+2026-05-27,img_001204,anon_0665,Corn,Rust,0.772,successful
+2026-05-27,img_001205,anon_0922,Pepper,Powdery mildew,0.689,needs_review
+2026-05-27,img_001206,anon_0871,Corn,Leaf blight,0.858,successful
+2026-05-27,img_001207,anon_0493,Pepper,Pest damage,0.656,needs_review
+2026-05-27,img_001208,anon_1069,Pepper,Powdery mildew,0.656,needs_review
+2026-05-27,img_001209,anon_0609,Potato,Powdery mildew,0.766,successful
+2026-05-27,img_001210,anon_1207,Corn,Powdery mildew,0.94,successful
+2026-05-27,img_001211,anon_1012,Pepper,Leaf blight,0.78,successful
+2026-05-27,img_001212,anon_0671,Corn,Rust,0.83,successful
+2026-05-27,img_001213,anon_1194,Grape,Powdery mildew,0.885,successful
+2026-05-27,img_001214,anon_0053,Corn,Powdery mildew,0.803,successful
+2026-05-27,img_001215,anon_0161,Corn,Healthy,0.965,successful
+2026-05-27,img_001216,anon_0554,Grape,Nutrient deficiency,0.589,needs_review
+2026-05-27,img_001217,anon_0783,Potato,Nutrient deficiency,0.757,successful
+2026-05-27,img_001218,anon_0874,Pepper,Leaf blight,0.669,needs_review
+2026-05-27,img_001219,anon_1158,Pepper,Rust,0.696,needs_review
+2026-05-27,img_001220,anon_0646,Pepper,Leaf blight,0.718,successful
+2026-05-27,img_001221,anon_0356,Grape,Leaf blight,0.933,needs_review
+2026-05-27,img_001222,anon_0825,Corn,Nutrient deficiency,0.758,successful
+2026-05-27,img_001223,anon_0825,Potato,Rust,0.751,successful
+2026-05-28,img_001224,anon_0511,Corn,Healthy,0.907,successful
+2026-05-28,img_001225,anon_0375,Potato,Rust,0.965,successful
+2026-05-28,img_001226,anon_1109,Grape,Leaf blight,0.827,successful
+2026-05-28,img_001227,anon_0263,Cotton,Pest damage,0.82,successful
+2026-05-28,img_001228,anon_0584,Tomato,Nutrient deficiency,0.698,needs_review
+2026-05-28,img_001229,anon_0156,Cotton,Pest damage,0.882,successful
+2026-05-28,img_001230,anon_0456,Cotton,Leaf blight,0.664,needs_review
+2026-05-28,img_001231,anon_1174,Pepper,Leaf blight,0.892,successful
+2026-05-28,img_001232,anon_0279,Grape,Healthy,0.95,successful
+2026-05-28,img_001233,anon_0279,Cotton,Pest damage,0.674,needs_review
+2026-05-28,img_001234,anon_0228,Pepper,Rust,0.754,successful
+2026-05-28,img_001235,anon_0912,Corn,Powdery mildew,0.814,successful
+2026-05-28,img_001236,anon_0377,Grape,Rust,0.696,needs_review
+2026-05-28,img_001237,anon_0163,Corn,Leaf blight,0.828,needs_review
+2026-05-28,img_001238,anon_0228,Tomato,Healthy,0.849,successful
+2026-05-28,img_001239,anon_1019,Grape,Healthy,0.95,needs_review
+2026-05-28,img_001240,anon_0210,Pepper,Healthy,0.812,successful
+2026-05-28,img_001241,anon_0210,Pepper,Powdery mildew,0.601,needs_review
+2026-05-28,img_001242,anon_0098,Corn,Rust,0.769,successful
+2026-05-28,img_001243,anon_0397,Tomato,Pest damage,0.711,successful
+2026-05-28,img_001244,anon_0587,Potato,Leaf blight,0.687,needs_review
+2026-05-28,img_001245,anon_0273,Corn,Healthy,0.906,successful
+2026-05-28,img_001246,anon_0002,Corn,Powdery mildew,0.98,needs_review
+2026-05-28,img_001247,anon_0147,Tomato,Nutrient deficiency,0.716,successful
+2026-05-28,img_001248,anon_0077,Cotton,Powdery mildew,0.843,successful
+2026-05-28,img_001249,anon_0190,Pepper,Leaf blight,0.752,successful
+2026-05-28,img_001250,anon_0402,Cotton,Leaf blight,0.858,successful
+2026-05-28,img_001251,anon_0701,Pepper,Nutrient deficiency,0.699,needs_review
+2026-05-28,img_001252,anon_0510,Tomato,Rust,0.807,successful
+2026-05-28,img_001253,anon_0739,Corn,Rust,0.676,needs_review
+2026-05-28,img_001254,anon_0288,Grape,Pest damage,0.775,successful
+2026-05-28,img_001255,anon_0348,Corn,Pest damage,0.721,successful
+2026-05-28,img_001256,anon_0569,Corn,Powdery mildew,0.875,successful
+2026-05-28,img_001257,anon_0150,Corn,Nutrient deficiency,0.737,successful
+2026-05-28,img_001258,anon_0854,Pepper,Nutrient deficiency,0.72,successful
+2026-05-28,img_001259,anon_0299,Pepper,Powdery mildew,0.821,successful
+2026-05-28,img_001260,anon_0283,Cotton,Nutrient deficiency,0.715,needs_review
+2026-05-28,img_001261,anon_0583,Cotton,Pest damage,0.591,needs_review
+2026-05-28,img_001262,anon_0151,Corn,Leaf blight,0.624,needs_review
+2026-05-28,img_001263,anon_0532,Potato,Leaf blight,0.756,successful
+2026-05-28,img_001264,anon_1198,Pepper,Rust,0.805,successful
+2026-05-28,img_001265,anon_0294,Tomato,Rust,0.731,successful
+2026-05-28,img_001266,anon_0294,Pepper,Powdery mildew,0.634,needs_review
+2026-05-28,img_001267,anon_0755,Tomato,Pest damage,0.723,successful
+2026-05-28,img_001268,anon_0879,Grape,Healthy,0.899,needs_review
+2026-05-28,img_001269,anon_0879,Corn,Powdery mildew,0.963,successful
+2026-05-28,img_001270,anon_0805,Pepper,Pest damage,0.762,successful
+2026-05-28,img_001271,anon_0206,Pepper,Powdery mildew,0.708,successful
+2026-05-28,img_001272,anon_0750,Tomato,Healthy,0.89,successful
+2026-05-28,img_001273,anon_0161,Grape,Powdery mildew,0.786,needs_review
+2026-05-28,img_001274,anon_0158,Corn,Pest damage,0.801,successful
+2026-05-28,img_001275,anon_1039,Potato,Rust,0.844,successful
+2026-05-28,img_001276,anon_0273,Corn,Rust,0.677,needs_review
+2026-05-28,img_001277,anon_0273,Corn,Rust,0.754,successful
+2026-05-28,img_001278,anon_0709,Corn,Leaf blight,0.648,needs_review
+2026-05-28,img_001279,anon_0762,Pepper,Leaf blight,0.716,successful
+2026-05-28,img_001280,anon_1232,Pepper,Powdery mildew,0.98,successful
+2026-05-28,img_001281,anon_0933,Corn,Healthy,0.812,successful
+2026-05-28,img_001282,anon_0035,Pepper,Powdery mildew,0.914,successful
+2026-05-28,img_001283,anon_0258,Tomato,Powdery mildew,0.972,successful
+2026-05-28,img_001284,anon_1014,Tomato,Leaf blight,0.97,needs_review
+2026-05-28,img_001285,anon_0250,Potato,Healthy,0.845,successful
+2026-05-28,img_001286,anon_0250,Tomato,Powdery mildew,0.783,successful
+2026-05-28,img_001287,anon_0517,Tomato,Rust,0.729,successful
+2026-05-28,img_001288,anon_0434,Potato,Powdery mildew,0.771,successful
+2026-05-28,img_001289,anon_0434,Tomato,Rust,0.685,needs_review
+2026-05-29,img_001290,anon_0495,Pepper,Powdery mildew,0.657,needs_review
+2026-05-29,img_001291,anon_0773,Potato,Nutrient deficiency,0.687,needs_review
+2026-05-29,img_001292,anon_0550,Pepper,Leaf blight,0.784,successful
+2026-05-29,img_001293,anon_0369,Pepper,Leaf blight,0.824,successful
+2026-05-29,img_001294,anon_0369,Pepper,Powdery mildew,0.723,successful
+2026-05-29,img_001295,anon_0221,Corn,Nutrient deficiency,0.803,successful
+2026-05-29,img_001296,anon_0717,Cotton,Leaf blight,0.798,successful
+2026-05-29,img_001297,anon_0744,Potato,Healthy,0.599,needs_review
+2026-05-29,img_001298,anon_0507,Pepper,Powdery mildew,0.832,successful
+2026-05-29,img_001299,anon_0507,Tomato,Pest damage,0.867,successful
+2026-05-29,img_001300,anon_0246,Cotton,Powdery mildew,0.722,successful
+2026-05-29,img_001301,anon_1134,Pepper,Pest damage,0.584,needs_review
+2026-05-29,img_001302,anon_0423,Grape,Pest damage,0.691,needs_review
+2026-05-29,img_001303,anon_1040,Cotton,Leaf blight,0.695,needs_review
+2026-05-29,img_001304,anon_0861,Cotton,Leaf blight,0.758,successful
+2026-05-29,img_001305,anon_0484,Tomato,Rust,0.727,successful
+2026-05-29,img_001306,anon_0525,Potato,Powdery mildew,0.786,successful
+2026-05-29,img_001307,anon_0922,Potato,Powdery mildew,0.672,needs_review
+2026-05-29,img_001308,anon_0635,Grape,Rust,0.82,successful
+2026-05-29,img_001309,anon_1157,Grape,Pest damage,0.764,successful
+2026-05-29,img_001310,anon_0024,Grape,Leaf blight,0.762,successful
+2026-05-29,img_001311,anon_0663,Potato,Powdery mildew,0.825,successful
+2026-05-29,img_001312,anon_0394,Pepper,Healthy,0.795,successful
+2026-05-29,img_001313,anon_0302,Potato,Healthy,0.809,successful
+2026-05-29,img_001314,anon_0565,Tomato,Pest damage,0.67,needs_review
+2026-05-29,img_001315,anon_0929,Corn,Rust,0.653,needs_review
+2026-05-29,img_001316,anon_0929,Potato,Powdery mildew,0.882,needs_review
+2026-05-29,img_001317,anon_0997,Tomato,Healthy,0.791,successful
+2026-05-29,img_001318,anon_0069,Corn,Pest damage,0.839,successful
+2026-05-29,img_001319,anon_0028,Corn,Nutrient deficiency,0.718,successful
+2026-05-29,img_001320,anon_0673,Pepper,Rust,0.596,needs_review
+2026-05-29,img_001321,anon_1223,Grape,Powdery mildew,0.737,needs_review
+2026-05-29,img_001322,anon_0358,Tomato,Rust,0.799,successful
+2026-05-29,img_001323,anon_0358,Corn,Pest damage,0.702,successful
+2026-05-29,img_001324,anon_0205,Grape,Rust,0.715,successful
+2026-05-29,img_001325,anon_1000,Cotton,Leaf blight,0.719,successful
+2026-05-29,img_001326,anon_0840,Tomato,Powdery mildew,0.713,successful
+2026-05-29,img_001327,anon_0094,Cotton,Pest damage,0.848,successful
+2026-05-29,img_001328,anon_0372,Potato,Rust,0.744,successful
+2026-05-29,img_001329,anon_0254,Potato,Rust,0.84,successful
+2026-05-29,img_001330,anon_0665,Corn,Leaf blight,0.938,needs_review
+2026-05-29,img_001331,anon_0159,Tomato,Nutrient deficiency,0.744,successful
+2026-05-30,img_001332,anon_0588,Potato,Rust,0.904,successful
+2026-05-30,img_001333,anon_0727,Potato,Rust,0.777,needs_review
+2026-05-30,img_001334,anon_0407,Pepper,Rust,0.787,successful
+2026-05-30,img_001335,anon_1037,Grape,Rust,0.624,needs_review
+2026-05-30,img_001336,anon_0962,Grape,Nutrient deficiency,0.707,successful
+2026-05-30,img_001337,anon_0029,Cotton,Powdery mildew,0.902,successful
+2026-05-30,img_001338,anon_0305,Cotton,Healthy,0.86,successful
+2026-05-30,img_001339,anon_0003,Tomato,Rust,0.73,needs_review
+2026-05-30,img_001340,anon_0080,Tomato,Powdery mildew,0.694,needs_review
+2026-05-30,img_001341,anon_0595,Cotton,Nutrient deficiency,0.731,successful
+2026-05-30,img_001342,anon_1029,Grape,Pest damage,0.717,needs_review
+2026-05-30,img_001343,anon_1121,Corn,Powdery mildew,0.869,successful
+2026-05-30,img_001344,anon_0831,Cotton,Powdery mildew,0.729,successful
+2026-05-30,img_001345,anon_0738,Corn,Nutrient deficiency,0.733,successful
+2026-05-30,img_001346,anon_0759,Potato,Nutrient deficiency,0.57,needs_review
+2026-05-30,img_001347,anon_0027,Tomato,Healthy,0.98,successful
+2026-05-30,img_001348,anon_0027,Corn,Pest damage,0.719,needs_review
+2026-05-30,img_001349,anon_0630,Corn,Pest damage,0.836,successful
+2026-05-30,img_001350,anon_0709,Cotton,Leaf blight,0.608,needs_review
+2026-05-30,img_001351,anon_1131,Corn,Rust,0.785,successful
+2026-05-30,img_001352,anon_0203,Corn,Nutrient deficiency,0.747,successful
+2026-05-30,img_001353,anon_0022,Tomato,Leaf blight,0.774,successful
+2026-05-30,img_001354,anon_0932,Grape,Pest damage,0.783,successful
+2026-05-30,img_001355,anon_0981,Corn,Powdery mildew,0.876,successful
+2026-05-30,img_001356,anon_0883,Cotton,Rust,0.8,successful
+2026-05-30,img_001357,anon_0215,Tomato,Powdery mildew,0.699,needs_review
+2026-05-30,img_001358,anon_0158,Potato,Leaf blight,0.782,successful
+2026-05-30,img_001359,anon_0873,Grape,Pest damage,0.637,needs_review
+2026-05-30,img_001360,anon_0459,Pepper,Nutrient deficiency,0.782,successful
+2026-05-30,img_001361,anon_0019,Potato,Leaf blight,0.825,successful
+2026-05-30,img_001362,anon_0986,Cotton,Leaf blight,0.822,successful
+2026-05-30,img_001363,anon_0097,Pepper,Rust,0.664,needs_review
+2026-05-30,img_001364,anon_0740,Grape,Healthy,0.965,successful
+2026-05-30,img_001365,anon_0209,Tomato,Nutrient deficiency,0.641,needs_review
+2026-05-30,img_001366,anon_0059,Grape,Powdery mildew,0.773,successful
+2026-05-30,img_001367,anon_1160,Tomato,Healthy,0.786,successful
+2026-05-30,img_001368,anon_0634,Potato,Rust,0.661,needs_review
+2026-05-30,img_001369,anon_0375,Pepper,Powdery mildew,0.707,successful
+2026-05-30,img_001370,anon_0789,Grape,Healthy,0.897,successful
+2026-05-30,img_001371,anon_0428,Cotton,Rust,0.694,needs_review
+2026-05-30,img_001372,anon_0019,Potato,Nutrient deficiency,0.751,successful
+2026-05-30,img_001373,anon_1027,Grape,Nutrient deficiency,0.675,needs_review
+2026-05-30,img_001374,anon_0367,Cotton,Healthy,0.844,successful
+2026-05-30,img_001375,anon_1230,Pepper,Healthy,0.769,successful
+2026-05-30,img_001376,anon_1230,Grape,Nutrient deficiency,0.632,needs_review
+2026-05-31,img_001377,anon_0783,Cotton,Rust,0.815,successful
+2026-05-31,img_001378,anon_0783,Tomato,Rust,0.695,needs_review
+2026-05-31,img_001379,anon_0521,Corn,Nutrient deficiency,0.635,needs_review
+2026-05-31,img_001380,anon_1136,Potato,Pest damage,0.707,successful
+2026-05-31,img_001381,anon_0029,Pepper,Healthy,0.82,successful
+2026-05-31,img_001382,anon_0687,Potato,Healthy,0.839,successful
+2026-05-31,img_001383,anon_0652,Cotton,Nutrient deficiency,0.876,successful
+2026-05-31,img_001384,anon_0910,Grape,Pest damage,0.681,needs_review
+2026-05-31,img_001385,anon_0546,Grape,Nutrient deficiency,0.858,successful
+2026-05-31,img_001386,anon_0635,Grape,Pest damage,0.916,successful
+2026-05-31,img_001387,anon_0434,Grape,Leaf blight,0.817,successful
+2026-05-31,img_001388,anon_0837,Pepper,Pest damage,0.518,needs_review
+2026-05-31,img_001389,anon_0837,Grape,Pest damage,0.812,successful
+2026-05-31,img_001390,anon_0229,Tomato,Healthy,0.803,successful
+2026-05-31,img_001391,anon_0900,Corn,Healthy,0.95,successful
+2026-05-31,img_001392,anon_0393,Corn,Rust,0.737,successful
+2026-05-31,img_001393,anon_0884,Pepper,Powdery mildew,0.874,successful
+2026-05-31,img_001394,anon_1139,Grape,Healthy,0.98,successful
+2026-05-31,img_001395,anon_1239,Cotton,Leaf blight,0.763,successful
+2026-05-31,img_001396,anon_1239,Tomato,Nutrient deficiency,0.873,successful
+2026-05-31,img_001397,anon_1036,Corn,Nutrient deficiency,0.86,successful
+2026-05-31,img_001398,anon_1100,Potato,Leaf blight,0.789,successful
+2026-05-31,img_001399,anon_0469,Corn,Rust,0.773,successful
+2026-05-31,img_001400,anon_0076,Potato,Rust,0.648,needs_review
+2026-05-31,img_001401,anon_1028,Potato,Healthy,0.666,needs_review
+2026-05-31,img_001402,anon_1028,Tomato,Leaf blight,0.819,successful
+2026-05-31,img_001403,anon_0989,Tomato,Healthy,0.818,successful
+2026-05-31,img_001404,anon_0232,Corn,Leaf blight,0.805,successful
+2026-05-31,img_001405,anon_1218,Pepper,Leaf blight,0.776,successful
+2026-05-31,img_001406,anon_0309,Tomato,Powdery mildew,0.743,successful
+2026-05-31,img_001407,anon_0467,Potato,Rust,0.807,successful
+2026-05-31,img_001408,anon_0588,Cotton,Powdery mildew,0.776,successful
+2026-05-31,img_001409,anon_0067,Tomato,Leaf blight,0.864,needs_review
+2026-05-31,img_001410,anon_0397,Tomato,Powdery mildew,0.98,successful
+2026-05-31,img_001411,anon_0397,Grape,Pest damage,0.778,successful
+2026-05-31,img_001412,anon_0974,Potato,Rust,0.812,successful
+2026-05-31,img_001413,anon_0991,Grape,Powdery mildew,0.705,successful
+2026-05-31,img_001414,anon_0783,Potato,Healthy,0.764,successful
+2026-05-31,img_001415,anon_0645,Potato,Powdery mildew,0.869,successful
+2026-05-31,img_001416,anon_0186,Grape,Powdery mildew,0.796,successful
+2026-05-31,img_001417,anon_0056,Corn,Powdery mildew,0.901,successful
+2026-05-31,img_001418,anon_0334,Corn,Nutrient deficiency,0.723,successful
+2026-05-31,img_001419,anon_0463,Pepper,Powdery mildew,0.811,successful
+2026-05-31,img_001420,anon_1191,Potato,Rust,0.526,needs_review
+2026-05-31,img_001421,anon_1191,Pepper,Healthy,0.922,successful
+2026-05-31,img_001422,anon_0679,Potato,Leaf blight,0.793,successful
+2026-05-31,img_001423,anon_0847,Cotton,Powdery mildew,0.791,successful
+2026-05-31,img_001424,anon_0336,Grape,Healthy,0.969,successful
+2026-05-31,img_001425,anon_0388,Pepper,Rust,0.633,needs_review
+2026-05-31,img_001426,anon_0315,Pepper,Powdery mildew,0.871,needs_review
+2026-05-31,img_001427,anon_0751,Tomato,Healthy,0.787,successful
+2026-05-31,img_001428,anon_0325,Tomato,Healthy,0.809,successful
+2026-06-01,img_001429,anon_0784,Tomato,Nutrient deficiency,0.803,successful
+2026-06-01,img_001430,anon_0981,Pepper,Powdery mildew,0.856,successful
+2026-06-01,img_001431,anon_0021,Tomato,Healthy,0.829,successful
+2026-06-01,img_001432,anon_0394,Corn,Healthy,0.861,successful
+2026-06-01,img_001433,anon_0870,Pepper,Pest damage,0.791,successful
+2026-06-01,img_001434,anon_1035,Grape,Powdery mildew,0.641,needs_review
+2026-06-01,img_001435,anon_0927,Grape,Powdery mildew,0.953,successful
+2026-06-01,img_001436,anon_0736,Grape,Pest damage,0.824,successful
+2026-06-01,img_001437,anon_0910,Pepper,Powdery mildew,0.611,needs_review
+2026-06-01,img_001438,anon_1095,Tomato,Pest damage,0.778,successful
+2026-06-01,img_001439,anon_0296,Tomato,Healthy,0.77,successful
+2026-06-01,img_001440,anon_0408,Tomato,Pest damage,0.718,successful
+2026-06-01,img_001441,anon_0683,Cotton,Powdery mildew,0.815,successful
+2026-06-01,img_001442,anon_0890,Corn,Rust,0.693,needs_review
+2026-06-01,img_001443,anon_0984,Pepper,Nutrient deficiency,0.694,needs_review
+2026-06-01,img_001444,anon_0455,Cotton,Healthy,0.843,successful
+2026-06-01,img_001445,anon_0240,Pepper,Rust,0.764,successful
+2026-06-01,img_001446,anon_0594,Grape,Leaf blight,0.569,needs_review
+2026-06-01,img_001447,anon_0647,Tomato,Powdery mildew,0.748,successful
+2026-06-01,img_001448,anon_0850,Potato,Nutrient deficiency,0.562,needs_review
+2026-06-01,img_001449,anon_0781,Corn,Rust,0.895,successful
+2026-06-01,img_001450,anon_1072,Tomato,Leaf blight,0.956,successful
+2026-06-01,img_001451,anon_0597,Grape,Leaf blight,0.783,successful
+2026-06-01,img_001452,anon_1167,Tomato,Healthy,0.946,successful
+2026-06-01,img_001453,anon_0869,Grape,Powdery mildew,0.791,successful
+2026-06-01,img_001454,anon_0233,Pepper,Nutrient deficiency,0.663,needs_review
+2026-06-01,img_001455,anon_0213,Potato,Rust,0.642,needs_review
+2026-06-01,img_001456,anon_0348,Tomato,Healthy,0.821,successful
+2026-06-01,img_001457,anon_0865,Potato,Nutrient deficiency,0.777,successful
+2026-06-01,img_001458,anon_0033,Corn,Healthy,0.768,successful
+2026-06-01,img_001459,anon_0577,Corn,Healthy,0.855,successful
+2026-06-01,img_001460,anon_0226,Corn,Nutrient deficiency,0.691,needs_review
+2026-06-01,img_001461,anon_0353,Grape,Nutrient deficiency,0.782,successful
+2026-06-01,img_001462,anon_0254,Pepper,Rust,0.753,successful
+2026-06-01,img_001463,anon_0947,Corn,Pest damage,0.647,needs_review
+2026-06-01,img_001464,anon_0120,Cotton,Powdery mildew,0.932,successful
+2026-06-01,img_001465,anon_0847,Corn,Nutrient deficiency,0.745,needs_review
+2026-06-01,img_001466,anon_0444,Potato,Nutrient deficiency,0.796,needs_review
+2026-06-01,img_001467,anon_0444,Pepper,Leaf blight,0.81,successful
+2026-06-01,img_001468,anon_0444,Corn,Nutrient deficiency,0.679,needs_review
+2026-06-01,img_001469,anon_0350,Cotton,Rust,0.605,needs_review
+2026-06-01,img_001470,anon_0773,Pepper,Nutrient deficiency,0.745,successful
+2026-06-01,img_001471,anon_0633,Cotton,Nutrient deficiency,0.659,needs_review
+2026-06-01,img_001472,anon_0175,Tomato,Pest damage,0.699,needs_review
+2026-06-01,img_001473,anon_1101,Corn,Nutrient deficiency,0.739,successful
+2026-06-01,img_001474,anon_0575,Cotton,Powdery mildew,0.76,successful
+2026-06-01,img_001475,anon_1040,Tomato,Powdery mildew,0.849,successful
+2026-06-01,img_001476,anon_1084,Cotton,Healthy,0.695,needs_review
+2026-06-01,img_001477,anon_1060,Grape,Healthy,0.906,successful
+2026-06-01,img_001478,anon_0591,Tomato,Leaf blight,0.647,needs_review
+2026-06-01,img_001479,anon_0688,Grape,Nutrient deficiency,0.701,successful
+2026-06-01,img_001480,anon_0202,Tomato,Rust,0.904,successful
+2026-06-01,img_001481,anon_0168,Potato,Healthy,0.925,successful
+2026-06-01,img_001482,anon_0947,Corn,Healthy,0.97,needs_review
+2026-06-01,img_001483,anon_0947,Pepper,Healthy,0.88,successful
+2026-06-01,img_001484,anon_0723,Grape,Healthy,0.82,successful
+2026-06-01,img_001485,anon_0310,Potato,Healthy,0.899,successful
+2026-06-01,img_001486,anon_0154,Cotton,Leaf blight,0.794,successful
+2026-06-01,img_001487,anon_0301,Pepper,Rust,0.688,needs_review
+2026-06-01,img_001488,anon_0721,Pepper,Powdery mildew,0.806,successful
+2026-06-01,img_001489,anon_0712,Tomato,Powdery mildew,0.697,needs_review
+2026-06-01,img_001490,anon_1155,Grape,Healthy,0.939,successful
+2026-06-01,img_001491,anon_1155,Grape,Powdery mildew,0.774,successful
+2026-06-01,img_001492,anon_0560,Corn,Pest damage,0.712,successful
+2026-06-01,img_001493,anon_1137,Tomato,Healthy,0.847,successful
+2026-06-01,img_001494,anon_1021,Pepper,Nutrient deficiency,0.718,successful
+2026-06-01,img_001495,anon_0594,Grape,Pest damage,0.768,successful
+2026-06-01,img_001496,anon_0310,Cotton,Healthy,0.785,successful
+2026-06-02,img_001497,anon_0927,Tomato,Rust,0.752,successful
+2026-06-02,img_001498,anon_0826,Potato,Leaf blight,0.714,successful
+2026-06-02,img_001499,anon_1072,Corn,Nutrient deficiency,0.657,needs_review
+2026-06-02,img_001500,anon_0513,Tomato,Pest damage,0.616,needs_review
+2026-06-02,img_001501,anon_0107,Potato,Healthy,0.98,successful
+2026-06-02,img_001502,anon_0289,Cotton,Pest damage,0.637,needs_review
+2026-06-02,img_001503,anon_0272,Grape,Nutrient deficiency,0.749,successful
+2026-06-02,img_001504,anon_0349,Tomato,Leaf blight,0.863,needs_review
+2026-06-02,img_001505,anon_0629,Cotton,Rust,0.81,successful
+2026-06-02,img_001506,anon_0711,Pepper,Leaf blight,0.703,successful
+2026-06-02,img_001507,anon_1127,Tomato,Rust,0.656,needs_review
+2026-06-02,img_001508,anon_1117,Tomato,Powdery mildew,0.836,successful
+2026-06-02,img_001509,anon_1138,Tomato,Powdery mildew,0.98,successful
+2026-06-02,img_001510,anon_0593,Pepper,Healthy,0.895,successful
+2026-06-02,img_001511,anon_0708,Grape,Rust,0.673,needs_review
+2026-06-02,img_001512,anon_0924,Potato,Nutrient deficiency,0.646,needs_review
+2026-06-02,img_001513,anon_0467,Cotton,Leaf blight,0.902,successful
+2026-06-02,img_001514,anon_1050,Corn,Nutrient deficiency,0.746,successful
+2026-06-02,img_001515,anon_0800,Tomato,Leaf blight,0.815,successful
+2026-06-02,img_001516,anon_0656,Pepper,Pest damage,0.686,needs_review
+2026-06-02,img_001517,anon_0229,Pepper,Healthy,0.827,successful
+2026-06-02,img_001518,anon_1063,Corn,Pest damage,0.623,needs_review
+2026-06-02,img_001519,anon_0770,Pepper,Powdery mildew,0.802,successful
+2026-06-02,img_001520,anon_0996,Pepper,Healthy,0.885,successful
+2026-06-02,img_001521,anon_1211,Potato,Leaf blight,0.746,successful
+2026-06-02,img_001522,anon_0201,Grape,Pest damage,0.627,needs_review
+2026-06-02,img_001523,anon_0232,Pepper,Powdery mildew,0.771,successful
+2026-06-02,img_001524,anon_0557,Tomato,Pest damage,0.653,needs_review
+2026-06-02,img_001525,anon_0591,Grape,Leaf blight,0.861,successful
+2026-06-02,img_001526,anon_0818,Pepper,Pest damage,0.692,needs_review
+2026-06-02,img_001527,anon_0820,Corn,Rust,0.908,needs_review
+2026-06-02,img_001528,anon_1183,Pepper,Nutrient deficiency,0.703,successful
+2026-06-02,img_001529,anon_0217,Potato,Pest damage,0.797,successful
+2026-06-02,img_001530,anon_0001,Tomato,Healthy,0.82,successful
+2026-06-02,img_001531,anon_0069,Potato,Leaf blight,0.746,successful
+2026-06-02,img_001532,anon_0653,Corn,Pest damage,0.616,needs_review
+2026-06-02,img_001533,anon_0805,Tomato,Healthy,0.945,successful
+2026-06-02,img_001534,anon_1114,Pepper,Nutrient deficiency,0.725,needs_review
+2026-06-02,img_001535,anon_1114,Tomato,Nutrient deficiency,0.668,needs_review
+2026-06-02,img_001536,anon_0494,Tomato,Nutrient deficiency,0.714,successful
+2026-06-02,img_001537,anon_1193,Corn,Rust,0.713,successful
+2026-06-02,img_001538,anon_0626,Tomato,Rust,0.752,successful
+2026-06-02,img_001539,anon_0386,Cotton,Leaf blight,0.764,needs_review
+2026-06-02,img_001540,anon_0386,Potato,Powdery mildew,0.832,successful
+2026-06-02,img_001541,anon_0463,Pepper,Rust,0.792,successful
+2026-06-02,img_001542,anon_0828,Tomato,Nutrient deficiency,0.737,successful
+2026-06-02,img_001543,anon_0814,Cotton,Nutrient deficiency,0.636,needs_review
+2026-06-02,img_001544,anon_0248,Corn,Pest damage,0.731,successful
+2026-06-02,img_001545,anon_1141,Pepper,Rust,0.738,successful
+2026-06-02,img_001546,anon_1141,Corn,Rust,0.705,successful
+2026-06-02,img_001547,anon_0812,Corn,Pest damage,0.865,successful
+2026-06-02,img_001548,anon_0573,Potato,Healthy,0.911,successful
+2026-06-02,img_001549,anon_0376,Tomato,Nutrient deficiency,0.841,successful
+2026-06-02,img_001550,anon_0261,Potato,Leaf blight,0.704,needs_review
+2026-06-03,img_001551,anon_0866,Tomato,Pest damage,0.63,needs_review
+2026-06-03,img_001552,anon_0962,Pepper,Pest damage,0.568,needs_review
+2026-06-03,img_001553,anon_1177,Grape,Powdery mildew,0.873,successful
+2026-06-03,img_001554,anon_0095,Cotton,Leaf blight,0.734,successful
+2026-06-03,img_001555,anon_1169,Grape,Powdery mildew,0.867,successful
+2026-06-03,img_001556,anon_1132,Grape,Healthy,0.854,successful
+2026-06-03,img_001557,anon_0309,Tomato,Powdery mildew,0.724,successful
+2026-06-03,img_001558,anon_1202,Potato,Rust,0.782,successful
+2026-06-03,img_001559,anon_1202,Tomato,Pest damage,0.763,successful
+2026-06-03,img_001560,anon_0189,Corn,Healthy,0.884,successful
+2026-06-03,img_001561,anon_1209,Potato,Leaf blight,0.744,needs_review
+2026-06-03,img_001562,anon_0271,Corn,Powdery mildew,0.767,needs_review
+2026-06-03,img_001563,anon_1115,Potato,Pest damage,0.889,successful
+2026-06-03,img_001564,anon_0132,Pepper,Powdery mildew,0.787,successful
+2026-06-03,img_001565,anon_0293,Tomato,Nutrient deficiency,0.711,successful
+2026-06-03,img_001566,anon_0308,Grape,Powdery mildew,0.807,successful
+2026-06-03,img_001567,anon_0469,Potato,Rust,0.706,successful
+2026-06-03,img_001568,anon_0615,Cotton,Leaf blight,0.757,successful
+2026-06-03,img_001569,anon_0229,Grape,Pest damage,0.732,successful
+2026-06-03,img_001570,anon_0967,Corn,Leaf blight,0.813,successful
+2026-06-03,img_001571,anon_0421,Tomato,Leaf blight,0.762,successful
+2026-06-03,img_001572,anon_0554,Pepper,Leaf blight,0.824,successful
+2026-06-03,img_001573,anon_0861,Pepper,Healthy,0.837,successful
+2026-06-03,img_001574,anon_0831,Cotton,Powdery mildew,0.705,successful
+2026-06-03,img_001575,anon_0059,Cotton,Rust,0.604,needs_review
+2026-06-03,img_001576,anon_0473,Potato,Healthy,0.894,successful
+2026-06-03,img_001577,anon_0704,Cotton,Powdery mildew,0.821,successful
+2026-06-03,img_001578,anon_0621,Potato,Leaf blight,0.756,successful
+2026-06-03,img_001579,anon_0566,Grape,Pest damage,0.806,successful
+2026-06-03,img_001580,anon_0374,Corn,Powdery mildew,0.95,successful
+2026-06-03,img_001581,anon_0040,Corn,Healthy,0.809,successful
+2026-06-03,img_001582,anon_1074,Potato,Powdery mildew,0.818,successful
+2026-06-03,img_001583,anon_0800,Grape,Pest damage,0.699,needs_review
+2026-06-03,img_001584,anon_0188,Pepper,Leaf blight,0.738,successful
+2026-06-03,img_001585,anon_0122,Corn,Powdery mildew,0.87,successful
+2026-06-03,img_001586,anon_0826,Potato,Healthy,0.873,successful
+2026-06-03,img_001587,anon_1035,Corn,Leaf blight,0.641,needs_review
+2026-06-03,img_001588,anon_0177,Cotton,Pest damage,0.803,needs_review
+2026-06-03,img_001589,anon_0077,Potato,Nutrient deficiency,0.76,needs_review
+2026-06-03,img_001590,anon_0199,Tomato,Powdery mildew,0.808,successful
+2026-06-03,img_001591,anon_1114,Grape,Powdery mildew,0.709,successful
+2026-06-03,img_001592,anon_0176,Tomato,Rust,0.796,successful
+2026-06-03,img_001593,anon_0756,Tomato,Pest damage,0.718,successful
+2026-06-03,img_001594,anon_1165,Grape,Leaf blight,0.771,successful
+2026-06-03,img_001595,anon_0650,Tomato,Nutrient deficiency,0.767,successful
+2026-06-03,img_001596,anon_0877,Grape,Pest damage,0.784,successful
+2026-06-03,img_001597,anon_1171,Tomato,Healthy,0.79,successful
+2026-06-03,img_001598,anon_0800,Pepper,Powdery mildew,0.738,successful
+2026-06-03,img_001599,anon_1134,Potato,Pest damage,0.785,successful
+2026-06-03,img_001600,anon_0506,Grape,Healthy,0.98,successful
+2026-06-03,img_001601,anon_0556,Pepper,Powdery mildew,0.831,needs_review
+2026-06-03,img_001602,anon_0543,Grape,Nutrient deficiency,0.589,needs_review
+2026-06-03,img_001603,anon_0592,Tomato,Powdery mildew,0.843,successful
+2026-06-03,img_001604,anon_0905,Corn,Rust,0.936,successful
+2026-06-03,img_001605,anon_1237,Potato,Powdery mildew,0.804,successful
+2026-06-03,img_001606,anon_1204,Pepper,Pest damage,0.759,successful
+2026-06-03,img_001607,anon_1204,Pepper,Rust,0.795,successful
+2026-06-03,img_001608,anon_0514,Cotton,Rust,0.804,successful
+2026-06-03,img_001609,anon_0042,Corn,Nutrient deficiency,0.825,successful
+2026-06-04,img_001610,anon_0584,Tomato,Healthy,0.875,successful
+2026-06-04,img_001611,anon_0273,Grape,Rust,0.861,successful
+2026-06-04,img_001612,anon_0471,Cotton,Healthy,0.98,successful
+2026-06-04,img_001613,anon_0229,Grape,Nutrient deficiency,0.629,needs_review
+2026-06-04,img_001614,anon_0229,Corn,Healthy,0.786,successful
+2026-06-04,img_001615,anon_0638,Potato,Powdery mildew,0.887,needs_review
+2026-06-04,img_001616,anon_0509,Potato,Nutrient deficiency,0.695,needs_review
+2026-06-04,img_001617,anon_0746,Tomato,Rust,0.74,successful
+2026-06-04,img_001618,anon_1196,Potato,Nutrient deficiency,0.728,successful
+2026-06-04,img_001619,anon_1004,Corn,Healthy,0.838,successful
+2026-06-04,img_001620,anon_0782,Potato,Nutrient deficiency,0.856,successful
+2026-06-04,img_001621,anon_0798,Tomato,Nutrient deficiency,0.686,needs_review
+2026-06-04,img_001622,anon_0509,Potato,Pest damage,0.693,needs_review
+2026-06-04,img_001623,anon_0997,Potato,Powdery mildew,0.829,successful
+2026-06-04,img_001624,anon_0997,Tomato,Healthy,0.601,needs_review
+2026-06-04,img_001625,anon_0937,Potato,Healthy,0.834,successful
+2026-06-04,img_001626,anon_1077,Potato,Healthy,0.98,successful
+2026-06-04,img_001627,anon_0379,Corn,Pest damage,0.826,successful
+2026-06-04,img_001628,anon_0561,Cotton,Healthy,0.719,successful
+2026-06-04,img_001629,anon_0582,Grape,Rust,0.754,successful
+2026-06-04,img_001630,anon_0350,Potato,Rust,0.632,needs_review
+2026-06-04,img_001631,anon_0490,Pepper,Powdery mildew,0.822,successful
+2026-06-04,img_001632,anon_0098,Grape,Leaf blight,0.739,needs_review
+2026-06-04,img_001633,anon_0055,Potato,Pest damage,0.801,successful
+2026-06-04,img_001634,anon_1145,Corn,Nutrient deficiency,0.712,successful
+2026-06-04,img_001635,anon_0376,Tomato,Leaf blight,0.749,successful
+2026-06-04,img_001636,anon_0286,Pepper,Leaf blight,0.843,successful
+2026-06-04,img_001637,anon_0334,Tomato,Rust,0.775,successful
+2026-06-04,img_001638,anon_0347,Potato,Leaf blight,0.724,successful
+2026-06-04,img_001639,anon_1027,Corn,Rust,0.812,successful
+2026-06-04,img_001640,anon_0841,Tomato,Rust,0.684,needs_review
+2026-06-04,img_001641,anon_0625,Grape,Nutrient deficiency,0.646,needs_review
+2026-06-04,img_001642,anon_1074,Pepper,Pest damage,0.817,needs_review
+2026-06-04,img_001643,anon_0698,Corn,Leaf blight,0.757,successful
+2026-06-04,img_001644,anon_0502,Potato,Pest damage,0.724,successful
+2026-06-04,img_001645,anon_0195,Potato,Nutrient deficiency,0.796,successful
+2026-06-04,img_001646,anon_1204,Potato,Healthy,0.79,successful
+2026-06-04,img_001647,anon_1053,Corn,Nutrient deficiency,0.653,needs_review
+2026-06-04,img_001648,anon_1053,Tomato,Pest damage,0.758,successful
+2026-06-04,img_001649,anon_0995,Cotton,Powdery mildew,0.718,successful
+2026-06-04,img_001650,anon_1001,Tomato,Powdery mildew,0.786,successful
+2026-06-04,img_001651,anon_0076,Corn,Pest damage,0.724,successful
+2026-06-04,img_001652,anon_1123,Potato,Nutrient deficiency,0.752,successful
+2026-06-04,img_001653,anon_0292,Pepper,Healthy,0.896,successful
+2026-06-04,img_001654,anon_0627,Pepper,Leaf blight,0.778,successful
+2026-06-04,img_001655,anon_0103,Pepper,Leaf blight,0.752,successful
+2026-06-04,img_001656,anon_0684,Corn,Pest damage,0.972,successful
+2026-06-04,img_001657,anon_1017,Pepper,Rust,0.619,needs_review
+2026-06-04,img_001658,anon_0450,Grape,Healthy,0.938,successful
+2026-06-04,img_001659,anon_0069,Pepper,Pest damage,0.739,successful
+2026-06-04,img_001660,anon_0023,Pepper,Rust,0.922,successful
+2026-06-04,img_001661,anon_0943,Pepper,Rust,0.94,successful
+2026-06-04,img_001662,anon_0333,Grape,Leaf blight,0.853,successful
+2026-06-04,img_001663,anon_0167,Potato,Healthy,0.773,successful
+2026-06-04,img_001664,anon_0748,Cotton,Rust,0.792,successful
+2026-06-04,img_001665,anon_0028,Tomato,Nutrient deficiency,0.772,successful
+2026-06-04,img_001666,anon_0343,Cotton,Nutrient deficiency,0.775,successful
+2026-06-04,img_001667,anon_0514,Grape,Nutrient deficiency,0.782,successful
+2026-06-04,img_001668,anon_0825,Pepper,Nutrient deficiency,0.687,needs_review
+2026-06-04,img_001669,anon_0511,Grape,Leaf blight,0.914,successful
+2026-06-04,img_001670,anon_0511,Tomato,Leaf blight,0.8,successful
+2026-06-04,img_001671,anon_0197,Potato,Pest damage,0.698,needs_review
+2026-06-04,img_001672,anon_0992,Tomato,Rust,0.889,successful
+2026-06-04,img_001673,anon_0992,Potato,Healthy,0.827,successful
+2026-06-04,img_001674,anon_0514,Tomato,Nutrient deficiency,0.732,successful
+2026-06-04,img_001675,anon_0402,Corn,Nutrient deficiency,0.564,needs_review
+2026-06-04,img_001676,anon_0913,Tomato,Healthy,0.879,needs_review
+2026-06-04,img_001677,anon_0905,Potato,Pest damage,0.776,successful
+2026-06-04,img_001678,anon_0091,Cotton,Rust,0.905,successful
+2026-06-04,img_001679,anon_0925,Cotton,Powdery mildew,0.827,successful
+2026-06-05,img_001680,anon_0727,Corn,Healthy,0.871,successful
+2026-06-05,img_001681,anon_0325,Pepper,Powdery mildew,0.828,successful
+2026-06-05,img_001682,anon_0091,Tomato,Nutrient deficiency,0.693,needs_review
+2026-06-05,img_001683,anon_0541,Grape,Leaf blight,0.744,needs_review
+2026-06-05,img_001684,anon_0821,Corn,Nutrient deficiency,0.705,successful
+2026-06-05,img_001685,anon_0823,Grape,Leaf blight,0.62,needs_review
+2026-06-05,img_001686,anon_0267,Cotton,Rust,0.794,successful
+2026-06-05,img_001687,anon_0728,Cotton,Pest damage,0.74,successful
+2026-06-05,img_001688,anon_0037,Potato,Rust,0.607,needs_review
+2026-06-05,img_001689,anon_0067,Pepper,Powdery mildew,0.979,needs_review
+2026-06-05,img_001690,anon_0308,Grape,Healthy,0.817,successful
+2026-06-05,img_001691,anon_0597,Pepper,Powdery mildew,0.813,successful
+2026-06-05,img_001692,anon_0167,Pepper,Leaf blight,0.688,needs_review
+2026-06-05,img_001693,anon_1015,Corn,Nutrient deficiency,0.652,needs_review
+2026-06-05,img_001694,anon_0694,Tomato,Powdery mildew,0.98,successful
+2026-06-05,img_001695,anon_0946,Pepper,Pest damage,0.732,successful
+2026-06-05,img_001696,anon_0738,Potato,Leaf blight,0.758,successful
+2026-06-05,img_001697,anon_0738,Cotton,Powdery mildew,0.775,successful
+2026-06-05,img_001698,anon_1026,Pepper,Healthy,0.98,successful
+2026-06-05,img_001699,anon_1026,Corn,Pest damage,0.761,needs_review
+2026-06-05,img_001700,anon_0204,Grape,Leaf blight,0.717,successful
+2026-06-05,img_001701,anon_0879,Cotton,Pest damage,0.825,successful
+2026-06-05,img_001702,anon_0879,Corn,Powdery mildew,0.739,successful
+2026-06-05,img_001703,anon_0879,Corn,Powdery mildew,0.901,successful
+2026-06-05,img_001704,anon_1031,Corn,Powdery mildew,0.687,needs_review
+2026-06-05,img_001705,anon_0247,Tomato,Powdery mildew,0.871,successful
+2026-06-05,img_001706,anon_0965,Corn,Healthy,0.833,successful
+2026-06-05,img_001707,anon_0881,Cotton,Leaf blight,0.678,needs_review
+2026-06-05,img_001708,anon_0767,Potato,Nutrient deficiency,0.674,needs_review
+2026-06-05,img_001709,anon_0265,Corn,Pest damage,0.738,successful
+2026-06-05,img_001710,anon_0464,Pepper,Powdery mildew,0.85,successful
+2026-06-05,img_001711,anon_0956,Corn,Healthy,0.934,successful
+2026-06-05,img_001712,anon_0774,Corn,Rust,0.813,successful
+2026-06-05,img_001713,anon_1073,Grape,Healthy,0.754,successful
+2026-06-05,img_001714,anon_1073,Corn,Powdery mildew,0.935,successful
+2026-06-05,img_001715,anon_1097,Cotton,Rust,0.556,needs_review
+2026-06-05,img_001716,anon_1097,Tomato,Pest damage,0.574,needs_review
+2026-06-05,img_001717,anon_0406,Grape,Powdery mildew,0.98,successful
+2026-06-05,img_001718,anon_0048,Tomato,Healthy,0.804,needs_review
+2026-06-05,img_001719,anon_1213,Grape,Healthy,0.837,successful
+2026-06-05,img_001720,anon_0396,Tomato,Powdery mildew,0.722,successful
+2026-06-05,img_001721,anon_0677,Grape,Leaf blight,0.899,successful
+2026-06-05,img_001722,anon_1171,Cotton,Rust,0.705,successful
+2026-06-05,img_001723,anon_0677,Corn,Rust,0.714,successful
+2026-06-05,img_001724,anon_1201,Grape,Rust,0.847,successful
+2026-06-05,img_001725,anon_0925,Pepper,Leaf blight,0.909,successful
+2026-06-05,img_001726,anon_0808,Corn,Rust,0.86,successful
+2026-06-05,img_001727,anon_1218,Grape,Nutrient deficiency,0.662,needs_review
+2026-06-05,img_001728,anon_0317,Corn,Healthy,0.854,successful
+2026-06-05,img_001729,anon_0574,Tomato,Pest damage,0.664,needs_review
+2026-06-05,img_001730,anon_1185,Corn,Leaf blight,0.67,needs_review
+2026-06-05,img_001731,anon_0877,Tomato,Leaf blight,0.797,successful
+2026-06-05,img_001732,anon_0247,Tomato,Nutrient deficiency,0.757,successful
+2026-06-05,img_001733,anon_1180,Grape,Rust,0.838,successful
+2026-06-05,img_001734,anon_0801,Potato,Pest damage,0.624,needs_review
+2026-06-05,img_001735,anon_0820,Pepper,Powdery mildew,0.726,successful
+2026-06-05,img_001736,anon_0906,Grape,Powdery mildew,0.902,successful
+2026-06-05,img_001737,anon_0486,Tomato,Leaf blight,0.767,successful
+2026-06-05,img_001738,anon_0974,Potato,Rust,0.779,successful
+2026-06-05,img_001739,anon_0402,Grape,Pest damage,0.735,successful
+2026-06-05,img_001740,anon_0269,Tomato,Leaf blight,0.792,successful
+2026-06-05,img_001741,anon_0124,Grape,Nutrient deficiency,0.657,needs_review
+2026-06-05,img_001742,anon_0457,Tomato,Nutrient deficiency,0.692,needs_review
+2026-06-05,img_001743,anon_0887,Pepper,Healthy,0.955,successful
+2026-06-06,img_001744,anon_0342,Grape,Leaf blight,0.853,needs_review
+2026-06-06,img_001745,anon_0830,Grape,Healthy,0.818,successful
+2026-06-06,img_001746,anon_0192,Cotton,Nutrient deficiency,0.796,successful
+2026-06-06,img_001747,anon_1076,Pepper,Nutrient deficiency,0.699,needs_review
+2026-06-06,img_001748,anon_0789,Cotton,Nutrient deficiency,0.805,successful
+2026-06-06,img_001749,anon_0925,Cotton,Nutrient deficiency,0.734,successful
+2026-06-06,img_001750,anon_0472,Cotton,Healthy,0.98,successful
+2026-06-06,img_001751,anon_0835,Tomato,Pest damage,0.779,successful
+2026-06-06,img_001752,anon_0234,Tomato,Leaf blight,0.789,successful
+2026-06-06,img_001753,anon_1026,Pepper,Rust,0.801,successful
+2026-06-06,img_001754,anon_1048,Grape,Healthy,0.915,successful
+2026-06-06,img_001755,anon_1139,Cotton,Pest damage,0.732,successful
+2026-06-06,img_001756,anon_0477,Tomato,Powdery mildew,0.917,successful
+2026-06-06,img_001757,anon_0640,Grape,Nutrient deficiency,0.755,successful
+2026-06-06,img_001758,anon_0043,Corn,Healthy,0.98,successful
+2026-06-06,img_001759,anon_0267,Corn,Powdery mildew,0.774,successful
+2026-06-06,img_001760,anon_0479,Pepper,Leaf blight,0.681,needs_review
+2026-06-06,img_001761,anon_0148,Cotton,Leaf blight,0.775,successful
+2026-06-06,img_001762,anon_1140,Corn,Pest damage,0.641,needs_review
+2026-06-06,img_001763,anon_1140,Grape,Powdery mildew,0.786,successful
+2026-06-06,img_001764,anon_0136,Tomato,Powdery mildew,0.736,successful
+2026-06-06,img_001765,anon_0642,Grape,Pest damage,0.47,needs_review
+2026-06-06,img_001766,anon_0471,Grape,Pest damage,0.663,needs_review
+2026-06-06,img_001767,anon_0153,Tomato,Rust,0.648,needs_review
+2026-06-06,img_001768,anon_0816,Cotton,Pest damage,0.595,needs_review
+2026-06-06,img_001769,anon_0408,Potato,Healthy,0.823,successful
+2026-06-06,img_001770,anon_0320,Grape,Powdery mildew,0.78,successful
+2026-06-06,img_001771,anon_0916,Pepper,Healthy,0.908,successful
+2026-06-06,img_001772,anon_0574,Grape,Leaf blight,0.647,needs_review
+2026-06-06,img_001773,anon_1008,Tomato,Powdery mildew,0.82,successful
+2026-06-06,img_001774,anon_0460,Corn,Pest damage,0.624,needs_review
+2026-06-06,img_001775,anon_0460,Tomato,Pest damage,0.64,needs_review
+2026-06-06,img_001776,anon_0514,Corn,Rust,0.606,needs_review
+2026-06-06,img_001777,anon_0266,Tomato,Healthy,0.886,needs_review
+2026-06-06,img_001778,anon_0266,Tomato,Leaf blight,0.855,successful
+2026-06-06,img_001779,anon_0828,Potato,Pest damage,0.741,successful
+2026-06-06,img_001780,anon_0828,Grape,Healthy,0.932,successful
+2026-06-06,img_001781,anon_0474,Grape,Powdery mildew,0.756,successful
+2026-06-06,img_001782,anon_1083,Potato,Leaf blight,0.724,successful
+2026-06-06,img_001783,anon_0670,Cotton,Pest damage,0.673,needs_review
+2026-06-06,img_001784,anon_0217,Tomato,Rust,0.706,successful
+2026-06-06,img_001785,anon_0979,Grape,Powdery mildew,0.868,successful
+2026-06-06,img_001786,anon_0567,Cotton,Nutrient deficiency,0.837,successful
+2026-06-06,img_001787,anon_0999,Corn,Rust,0.771,needs_review
+2026-06-06,img_001788,anon_0979,Potato,Pest damage,0.648,needs_review
+2026-06-06,img_001789,anon_0747,Tomato,Pest damage,0.965,successful
+2026-06-06,img_001790,anon_0657,Corn,Nutrient deficiency,0.73,successful
+2026-06-06,img_001791,anon_0579,Grape,Leaf blight,0.833,successful
+2026-06-06,img_001792,anon_0900,Corn,Nutrient deficiency,0.768,successful
+2026-06-06,img_001793,anon_0074,Pepper,Powdery mildew,0.803,successful
+2026-06-06,img_001794,anon_1169,Cotton,Nutrient deficiency,0.679,needs_review
+2026-06-06,img_001795,anon_0787,Corn,Powdery mildew,0.725,successful
+2026-06-06,img_001796,anon_0966,Potato,Nutrient deficiency,0.93,successful
+2026-06-06,img_001797,anon_0966,Cotton,Rust,0.781,successful
+2026-06-06,img_001798,anon_0305,Potato,Powdery mildew,0.852,successful
+2026-06-06,img_001799,anon_0761,Tomato,Leaf blight,0.715,successful
+2026-06-06,img_001800,anon_1250,Tomato,Powdery mildew,0.699,needs_review
+2026-06-06,img_001801,anon_1250,Potato,Pest damage,0.657,needs_review
+2026-06-06,img_001802,anon_1250,Tomato,Rust,0.637,needs_review
+2026-06-06,img_001803,anon_0851,Potato,Rust,0.905,successful
+2026-06-06,img_001804,anon_0556,Corn,Leaf blight,0.726,successful
+2026-06-06,img_001805,anon_0794,Pepper,Healthy,0.905,successful
+2026-06-06,img_001806,anon_0108,Corn,Healthy,0.77,successful
+2026-06-06,img_001807,anon_1145,Pepper,Pest damage,0.828,successful
+2026-06-06,img_001808,anon_0834,Cotton,Rust,0.732,successful
+2026-06-07,img_001809,anon_0404,Potato,Powdery mildew,0.951,successful
+2026-06-07,img_001810,anon_0722,Pepper,Leaf blight,0.971,successful
+2026-06-07,img_001811,anon_0480,Grape,Pest damage,0.691,needs_review
+2026-06-07,img_001812,anon_0241,Pepper,Nutrient deficiency,0.569,needs_review
+2026-06-07,img_001813,anon_1042,Cotton,Nutrient deficiency,0.834,successful
+2026-06-07,img_001814,anon_0502,Pepper,Leaf blight,0.748,successful
+2026-06-07,img_001815,anon_1114,Cotton,Rust,0.779,successful
+2026-06-07,img_001816,anon_1227,Grape,Pest damage,0.576,needs_review
+2026-06-07,img_001817,anon_0664,Corn,Powdery mildew,0.823,successful
+2026-06-07,img_001818,anon_0206,Grape,Rust,0.962,successful
+2026-06-07,img_001819,anon_0579,Cotton,Healthy,0.817,needs_review
+2026-06-07,img_001820,anon_0153,Tomato,Healthy,0.75,successful
+2026-06-07,img_001821,anon_0758,Grape,Pest damage,0.842,successful
+2026-06-07,img_001822,anon_0360,Tomato,Healthy,0.702,successful
+2026-06-07,img_001823,anon_0256,Pepper,Healthy,0.799,successful
+2026-06-07,img_001824,anon_0769,Cotton,Powdery mildew,0.738,successful
+2026-06-07,img_001825,anon_0552,Grape,Leaf blight,0.766,successful
+2026-06-07,img_001826,anon_0169,Grape,Nutrient deficiency,0.607,needs_review
+2026-06-07,img_001827,anon_0057,Grape,Pest damage,0.839,successful
+2026-06-07,img_001828,anon_0359,Grape,Healthy,0.812,successful
+2026-06-07,img_001829,anon_0653,Tomato,Powdery mildew,0.811,successful
+2026-06-07,img_001830,anon_1179,Potato,Healthy,0.939,needs_review
+2026-06-07,img_001831,anon_0891,Cotton,Powdery mildew,0.913,successful
+2026-06-07,img_001832,anon_0046,Pepper,Rust,0.813,successful
+2026-06-07,img_001833,anon_0857,Grape,Powdery mildew,0.8,successful
+2026-06-07,img_001834,anon_1059,Cotton,Leaf blight,0.613,needs_review
+2026-06-07,img_001835,anon_1096,Tomato,Rust,0.664,needs_review
+2026-06-07,img_001836,anon_0415,Corn,Powdery mildew,0.894,successful
+2026-06-07,img_001837,anon_0155,Potato,Rust,0.724,successful
+2026-06-07,img_001838,anon_1165,Pepper,Leaf blight,0.758,successful
+2026-06-07,img_001839,anon_0140,Corn,Powdery mildew,0.81,needs_review
+2026-06-07,img_001840,anon_0431,Corn,Nutrient deficiency,0.725,successful
+2026-06-07,img_001841,anon_0421,Grape,Pest damage,0.705,successful
+2026-06-07,img_001842,anon_0421,Pepper,Leaf blight,0.864,successful
+2026-06-07,img_001843,anon_0358,Tomato,Powdery mildew,0.886,successful
+2026-06-07,img_001844,anon_0090,Cotton,Pest damage,0.813,successful
+2026-06-07,img_001845,anon_0924,Tomato,Pest damage,0.607,needs_review
+2026-06-07,img_001846,anon_0942,Cotton,Pest damage,0.751,successful
+2026-06-07,img_001847,anon_0709,Grape,Leaf blight,0.764,successful
+2026-06-07,img_001848,anon_0107,Grape,Leaf blight,0.767,successful
+2026-06-07,img_001849,anon_0600,Cotton,Pest damage,0.722,successful
+2026-06-07,img_001850,anon_0541,Tomato,Pest damage,0.808,successful
+2026-06-07,img_001851,anon_0031,Tomato,Powdery mildew,0.957,successful
+2026-06-07,img_001852,anon_1075,Cotton,Powdery mildew,0.827,successful
+2026-06-07,img_001853,anon_1025,Pepper,Pest damage,0.781,successful
+2026-06-07,img_001854,anon_1014,Cotton,Rust,0.729,successful
+2026-06-07,img_001855,anon_0250,Grape,Nutrient deficiency,0.784,successful
+2026-06-07,img_001856,anon_0407,Pepper,Nutrient deficiency,0.849,successful
+2026-06-07,img_001857,anon_1026,Grape,Pest damage,0.602,needs_review
+2026-06-07,img_001858,anon_0510,Tomato,Nutrient deficiency,0.684,needs_review
+2026-06-07,img_001859,anon_0031,Potato,Nutrient deficiency,0.541,needs_review
+2026-06-07,img_001860,anon_0379,Cotton,Nutrient deficiency,0.855,successful
+2026-06-07,img_001861,anon_0511,Cotton,Nutrient deficiency,0.764,successful
+2026-06-07,img_001862,anon_0845,Corn,Nutrient deficiency,0.813,successful
+2026-06-07,img_001863,anon_0486,Cotton,Leaf blight,0.708,successful
+2026-06-07,img_001864,anon_0263,Cotton,Rust,0.716,successful
+2026-06-07,img_001865,anon_0351,Grape,Rust,0.759,successful
+2026-06-07,img_001866,anon_0559,Pepper,Pest damage,0.719,successful
+2026-06-07,img_001867,anon_1236,Cotton,Leaf blight,0.755,successful
+2026-06-07,img_001868,anon_0441,Potato,Pest damage,0.641,needs_review
+2026-06-07,img_001869,anon_0017,Potato,Nutrient deficiency,0.696,needs_review
+2026-06-07,img_001870,anon_0017,Tomato,Rust,0.705,successful
+2026-06-07,img_001871,anon_1080,Corn,Rust,0.748,successful
+2026-06-07,img_001872,anon_0248,Cotton,Rust,0.728,successful
+2026-06-07,img_001873,anon_0165,Pepper,Pest damage,0.716,successful
+2026-06-07,img_001874,anon_0984,Cotton,Healthy,0.761,successful
+2026-06-07,img_001875,anon_0984,Cotton,Leaf blight,0.727,successful
+2026-06-07,img_001876,anon_1136,Pepper,Healthy,0.581,needs_review
+2026-06-07,img_001877,anon_1156,Potato,Powdery mildew,0.786,successful
+2026-06-07,img_001878,anon_1027,Pepper,Pest damage,0.808,successful
+2026-06-07,img_001879,anon_0459,Tomato,Healthy,0.98,successful
+2026-06-07,img_001880,anon_0149,Corn,Pest damage,0.638,needs_review
+2026-06-07,img_001881,anon_0359,Cotton,Powdery mildew,0.938,needs_review
+2026-06-08,img_001882,anon_0387,Pepper,Leaf blight,0.71,successful
+2026-06-08,img_001883,anon_1094,Tomato,Nutrient deficiency,0.668,needs_review
+2026-06-08,img_001884,anon_1094,Cotton,Nutrient deficiency,0.612,needs_review
+2026-06-08,img_001885,anon_1076,Pepper,Leaf blight,0.707,successful
+2026-06-08,img_001886,anon_1030,Grape,Rust,0.786,successful
+2026-06-08,img_001887,anon_0246,Potato,Powdery mildew,0.773,successful
+2026-06-08,img_001888,anon_0368,Cotton,Nutrient deficiency,0.596,needs_review
+2026-06-08,img_001889,anon_0188,Pepper,Healthy,0.862,successful
+2026-06-08,img_001890,anon_0156,Cotton,Healthy,0.943,successful
+2026-06-08,img_001891,anon_1168,Grape,Nutrient deficiency,0.833,needs_review
+2026-06-08,img_001892,anon_1203,Grape,Pest damage,0.506,needs_review
+2026-06-08,img_001893,anon_1025,Corn,Pest damage,0.726,successful
+2026-06-08,img_001894,anon_0073,Corn,Pest damage,0.686,needs_review
+2026-06-08,img_001895,anon_0905,Tomato,Rust,0.692,needs_review
+2026-06-08,img_001896,anon_1046,Grape,Rust,0.9,successful
+2026-06-08,img_001897,anon_0177,Pepper,Rust,0.765,successful
+2026-06-08,img_001898,anon_0573,Pepper,Healthy,0.98,successful
+2026-06-08,img_001899,anon_1044,Grape,Nutrient deficiency,0.797,successful
+2026-06-08,img_001900,anon_1044,Corn,Healthy,0.831,successful
+2026-06-08,img_001901,anon_0493,Cotton,Powdery mildew,0.679,needs_review
+2026-06-08,img_001902,anon_0493,Tomato,Nutrient deficiency,0.684,needs_review
+2026-06-08,img_001903,anon_0556,Pepper,Healthy,0.724,successful
+2026-06-08,img_001904,anon_0287,Tomato,Healthy,0.827,needs_review
+2026-06-08,img_001905,anon_1107,Grape,Pest damage,0.708,successful
+2026-06-08,img_001906,anon_1221,Pepper,Leaf blight,0.677,needs_review
+2026-06-08,img_001907,anon_0827,Potato,Powdery mildew,0.683,needs_review
+2026-06-08,img_001908,anon_0174,Corn,Rust,0.722,successful
+2026-06-08,img_001909,anon_0245,Pepper,Nutrient deficiency,0.766,successful
+2026-06-08,img_001910,anon_0109,Tomato,Powdery mildew,0.85,successful
+2026-06-08,img_001911,anon_0109,Grape,Leaf blight,0.787,successful
+2026-06-08,img_001912,anon_0608,Potato,Rust,0.82,successful
+2026-06-08,img_001913,anon_0213,Pepper,Nutrient deficiency,0.869,successful
+2026-06-08,img_001914,anon_1003,Tomato,Healthy,0.902,successful
+2026-06-08,img_001915,anon_1222,Cotton,Pest damage,0.707,successful
+2026-06-08,img_001916,anon_0231,Potato,Leaf blight,0.859,successful
+2026-06-08,img_001917,anon_0936,Cotton,Leaf blight,0.929,successful
+2026-06-08,img_001918,anon_0060,Corn,Pest damage,0.676,needs_review
+2026-06-08,img_001919,anon_1107,Cotton,Healthy,0.924,successful
+2026-06-08,img_001920,anon_0107,Pepper,Nutrient deficiency,0.721,successful
+2026-06-08,img_001921,anon_0021,Potato,Rust,0.738,successful
+2026-06-08,img_001922,anon_0036,Potato,Powdery mildew,0.794,successful
+2026-06-08,img_001923,anon_1119,Grape,Nutrient deficiency,0.809,successful
+2026-06-08,img_001924,anon_0463,Tomato,Healthy,0.867,successful
+2026-06-08,img_001925,anon_0463,Tomato,Pest damage,0.702,successful
+2026-06-08,img_001926,anon_1122,Corn,Rust,0.618,needs_review
+2026-06-08,img_001927,anon_1160,Corn,Powdery mildew,0.951,successful
+2026-06-08,img_001928,anon_0258,Pepper,Healthy,0.911,successful
+2026-06-08,img_001929,anon_0336,Potato,Nutrient deficiency,0.508,needs_review
+2026-06-08,img_001930,anon_1049,Pepper,Healthy,0.814,successful
+2026-06-08,img_001931,anon_1049,Cotton,Leaf blight,0.727,successful
+2026-06-08,img_001932,anon_1198,Grape,Nutrient deficiency,0.642,needs_review
+2026-06-08,img_001933,anon_0745,Corn,Leaf blight,0.786,needs_review
+2026-06-08,img_001934,anon_0174,Cotton,Healthy,0.975,successful
+2026-06-08,img_001935,anon_0907,Tomato,Healthy,0.734,successful
+2026-06-08,img_001936,anon_1208,Grape,Healthy,0.968,successful
+2026-06-08,img_001937,anon_1184,Potato,Nutrient deficiency,0.827,successful
+2026-06-08,img_001938,anon_0108,Pepper,Nutrient deficiency,0.758,successful
+2026-06-08,img_001939,anon_0064,Cotton,Leaf blight,0.853,successful
+2026-06-08,img_001940,anon_0024,Corn,Pest damage,0.591,needs_review
+2026-06-08,img_001941,anon_1038,Cotton,Rust,0.811,successful
+2026-06-08,img_001942,anon_0489,Cotton,Rust,0.849,successful
+2026-06-08,img_001943,anon_0021,Tomato,Pest damage,0.821,successful
+2026-06-08,img_001944,anon_0338,Cotton,Pest damage,0.793,successful
+2026-06-08,img_001945,anon_0026,Grape,Powdery mildew,0.723,successful
+2026-06-08,img_001946,anon_1036,Corn,Powdery mildew,0.93,successful
+2026-06-08,img_001947,anon_1036,Cotton,Pest damage,0.755,successful
+2026-06-08,img_001948,anon_0120,Cotton,Healthy,0.767,successful
+2026-06-08,img_001949,anon_1093,Pepper,Nutrient deficiency,0.757,successful
+2026-06-08,img_001950,anon_0689,Cotton,Leaf blight,0.848,successful
+2026-06-08,img_001951,anon_0919,Grape,Pest damage,0.742,successful
+2026-06-08,img_001952,anon_0919,Tomato,Nutrient deficiency,0.627,needs_review
+2026-06-08,img_001953,anon_0742,Tomato,Healthy,0.744,successful
+2026-06-08,img_001954,anon_0421,Pepper,Powdery mildew,0.825,successful
+2026-06-08,img_001955,anon_0083,Grape,Healthy,0.758,needs_review
+2026-06-08,img_001956,anon_0727,Potato,Healthy,0.873,successful
+2026-06-08,img_001957,anon_1231,Corn,Nutrient deficiency,0.641,needs_review
+2026-06-08,img_001958,anon_0150,Corn,Powdery mildew,0.774,successful
+2026-06-09,img_001959,anon_0340,Potato,Nutrient deficiency,0.712,successful
+2026-06-09,img_001960,anon_0834,Potato,Healthy,0.861,successful
+2026-06-09,img_001961,anon_0803,Potato,Healthy,0.98,successful
+2026-06-09,img_001962,anon_0699,Pepper,Leaf blight,0.802,needs_review
+2026-06-09,img_001963,anon_0460,Cotton,Healthy,0.783,successful
+2026-06-09,img_001964,anon_0227,Tomato,Powdery mildew,0.925,successful
+2026-06-09,img_001965,anon_0367,Potato,Healthy,0.98,successful
+2026-06-09,img_001966,anon_1042,Grape,Nutrient deficiency,0.716,successful
+2026-06-09,img_001967,anon_0254,Pepper,Rust,0.642,needs_review
+2026-06-09,img_001968,anon_0743,Corn,Leaf blight,0.826,successful
+2026-06-09,img_001969,anon_0940,Potato,Powdery mildew,0.852,successful
+2026-06-09,img_001970,anon_0423,Cotton,Nutrient deficiency,0.893,successful
+2026-06-09,img_001971,anon_0423,Corn,Healthy,0.888,successful
+2026-06-09,img_001972,anon_0510,Corn,Pest damage,0.827,needs_review
+2026-06-09,img_001973,anon_1094,Cotton,Pest damage,0.593,needs_review
+2026-06-09,img_001974,anon_0315,Grape,Pest damage,0.626,needs_review
+2026-06-09,img_001975,anon_0799,Tomato,Leaf blight,0.742,successful
+2026-06-09,img_001976,anon_0326,Corn,Leaf blight,0.881,successful
+2026-06-09,img_001977,anon_0349,Tomato,Pest damage,0.688,needs_review
+2026-06-09,img_001978,anon_0564,Potato,Rust,0.76,successful
+2026-06-09,img_001979,anon_0571,Tomato,Powdery mildew,0.786,successful
+2026-06-09,img_001980,anon_0767,Corn,Pest damage,0.667,needs_review
+2026-06-09,img_001981,anon_1023,Grape,Nutrient deficiency,0.794,successful
+2026-06-09,img_001982,anon_0095,Cotton,Leaf blight,0.638,needs_review
+2026-06-09,img_001983,anon_1097,Tomato,Rust,0.899,successful
+2026-06-09,img_001984,anon_0526,Tomato,Pest damage,0.803,successful
+2026-06-09,img_001985,anon_0364,Grape,Leaf blight,0.845,successful
+2026-06-09,img_001986,anon_0364,Tomato,Leaf blight,0.883,successful
+2026-06-09,img_001987,anon_0638,Tomato,Pest damage,0.894,successful
+2026-06-09,img_001988,anon_0848,Corn,Powdery mildew,0.741,successful
+2026-06-09,img_001989,anon_0848,Potato,Leaf blight,0.889,successful
+2026-06-09,img_001990,anon_0027,Grape,Pest damage,0.654,needs_review
+2026-06-09,img_001991,anon_0700,Corn,Nutrient deficiency,0.691,needs_review
+2026-06-09,img_001992,anon_0464,Grape,Powdery mildew,0.892,successful
+2026-06-09,img_001993,anon_0919,Cotton,Powdery mildew,0.759,successful
+2026-06-09,img_001994,anon_0438,Grape,Nutrient deficiency,0.694,needs_review
+2026-06-09,img_001995,anon_1022,Corn,Leaf blight,0.674,needs_review
+2026-06-09,img_001996,anon_1200,Tomato,Healthy,0.926,successful
+2026-06-09,img_001997,anon_0081,Tomato,Healthy,0.941,successful
+2026-06-09,img_001998,anon_0762,Grape,Nutrient deficiency,0.774,successful
+2026-06-09,img_001999,anon_0762,Grape,Powdery mildew,0.799,successful
+2026-06-09,img_002000,anon_0005,Pepper,Powdery mildew,0.732,successful
+2026-06-09,img_002001,anon_0015,Grape,Leaf blight,0.76,successful
+2026-06-09,img_002002,anon_0892,Pepper,Healthy,0.832,successful
+2026-06-09,img_002003,anon_0325,Grape,Leaf blight,0.809,successful
+2026-06-09,img_002004,anon_0214,Corn,Healthy,0.826,successful
+2026-06-09,img_002005,anon_0094,Cotton,Nutrient deficiency,0.744,successful
+2026-06-09,img_002006,anon_0605,Grape,Pest damage,0.672,needs_review
+2026-06-09,img_002007,anon_0673,Grape,Leaf blight,0.775,successful
+2026-06-09,img_002008,anon_0553,Potato,Powdery mildew,0.927,successful
+2026-06-09,img_002009,anon_0009,Potato,Powdery mildew,0.836,successful
+2026-06-09,img_002010,anon_0780,Grape,Healthy,0.888,successful
+2026-06-09,img_002011,anon_1159,Potato,Leaf blight,0.763,successful
+2026-06-09,img_002012,anon_1042,Grape,Nutrient deficiency,0.763,successful
+2026-06-09,img_002013,anon_0405,Corn,Nutrient deficiency,0.704,successful
+2026-06-09,img_002014,anon_1168,Grape,Rust,0.64,needs_review
+2026-06-09,img_002015,anon_1168,Corn,Rust,0.748,successful
+2026-06-09,img_002016,anon_0365,Cotton,Leaf blight,0.693,needs_review
+2026-06-09,img_002017,anon_0969,Cotton,Pest damage,0.585,needs_review
+2026-06-09,img_002018,anon_0555,Pepper,Leaf blight,0.898,successful
+2026-06-09,img_002019,anon_0645,Tomato,Nutrient deficiency,0.787,successful
+2026-06-09,img_002020,anon_0718,Grape,Healthy,0.883,successful
+2026-06-09,img_002021,anon_0348,Pepper,Healthy,0.93,successful
+2026-06-09,img_002022,anon_0401,Grape,Healthy,0.944,successful
+2026-06-09,img_002023,anon_0726,Cotton,Leaf blight,0.799,successful
+2026-06-09,img_002024,anon_0286,Pepper,Pest damage,0.783,successful
+2026-06-09,img_002025,anon_1133,Corn,Pest damage,0.673,needs_review
+2026-06-09,img_002026,anon_0679,Corn,Powdery mildew,0.698,needs_review
+2026-06-09,img_002027,anon_0901,Grape,Rust,0.839,successful
+2026-06-09,img_002028,anon_0512,Cotton,Healthy,0.77,successful
+2026-06-09,img_002029,anon_0773,Tomato,Healthy,0.859,successful
+2026-06-09,img_002030,anon_0163,Grape,Leaf blight,0.799,successful
+2026-06-09,img_002031,anon_0839,Corn,Rust,0.856,successful
+2026-06-10,img_002032,anon_0386,Grape,Leaf blight,0.603,needs_review
+2026-06-10,img_002033,anon_0018,Corn,Nutrient deficiency,0.781,needs_review
+2026-06-10,img_002034,anon_0925,Corn,Pest damage,0.575,needs_review
+2026-06-10,img_002035,anon_0208,Pepper,Pest damage,0.744,successful
+2026-06-10,img_002036,anon_0049,Tomato,Nutrient deficiency,0.681,needs_review
+2026-06-10,img_002037,anon_0149,Corn,Nutrient deficiency,0.607,needs_review
+2026-06-10,img_002038,anon_0123,Potato,Powdery mildew,0.789,successful
+2026-06-10,img_002039,anon_0158,Corn,Nutrient deficiency,0.673,needs_review
+2026-06-10,img_002040,anon_0158,Potato,Rust,0.724,successful
+2026-06-10,img_002041,anon_0716,Pepper,Rust,0.872,successful
+2026-06-10,img_002042,anon_0894,Cotton,Powdery mildew,0.705,successful
+2026-06-10,img_002043,anon_0894,Pepper,Nutrient deficiency,0.619,needs_review
+2026-06-10,img_002044,anon_0745,Tomato,Powdery mildew,0.722,successful
+2026-06-10,img_002045,anon_0474,Pepper,Nutrient deficiency,0.802,successful
+2026-06-10,img_002046,anon_1090,Potato,Pest damage,0.595,needs_review
+2026-06-10,img_002047,anon_0271,Cotton,Rust,0.837,successful
+2026-06-10,img_002048,anon_0683,Tomato,Leaf blight,0.98,successful
+2026-06-10,img_002049,anon_0194,Tomato,Healthy,0.97,successful
+2026-06-10,img_002050,anon_0398,Pepper,Nutrient deficiency,0.86,successful
+2026-06-10,img_002051,anon_0727,Corn,Nutrient deficiency,0.785,successful
+2026-06-10,img_002052,anon_0727,Potato,Pest damage,0.663,needs_review
+2026-06-10,img_002053,anon_0084,Cotton,Rust,0.939,successful
+2026-06-10,img_002054,anon_0748,Tomato,Powdery mildew,0.808,needs_review
+2026-06-10,img_002055,anon_0965,Grape,Pest damage,0.781,successful
+2026-06-10,img_002056,anon_0608,Potato,Nutrient deficiency,0.638,needs_review
+2026-06-10,img_002057,anon_0017,Tomato,Pest damage,0.803,successful
+2026-06-10,img_002058,anon_1063,Pepper,Leaf blight,0.725,successful
+2026-06-10,img_002059,anon_0043,Cotton,Nutrient deficiency,0.658,needs_review
+2026-06-10,img_002060,anon_0795,Cotton,Nutrient deficiency,0.621,needs_review
+2026-06-10,img_002061,anon_0438,Corn,Rust,0.747,successful
+2026-06-10,img_002062,anon_0621,Grape,Rust,0.701,successful
+2026-06-10,img_002063,anon_1003,Corn,Leaf blight,0.873,successful
+2026-06-10,img_002064,anon_1090,Grape,Powdery mildew,0.775,successful
+2026-06-10,img_002065,anon_0789,Tomato,Rust,0.898,successful
+2026-06-10,img_002066,anon_1149,Cotton,Powdery mildew,0.78,successful
+2026-06-10,img_002067,anon_0755,Grape,Healthy,0.895,successful
+2026-06-10,img_002068,anon_0755,Tomato,Powdery mildew,0.738,successful
+2026-06-10,img_002069,anon_0765,Potato,Healthy,0.912,successful
+2026-06-10,img_002070,anon_1102,Grape,Pest damage,0.842,successful
+2026-06-10,img_002071,anon_0290,Potato,Healthy,0.758,successful
+2026-06-10,img_002072,anon_0990,Tomato,Nutrient deficiency,0.631,needs_review
+2026-06-10,img_002073,anon_0202,Cotton,Nutrient deficiency,0.785,needs_review
+2026-06-10,img_002074,anon_0529,Grape,Leaf blight,0.885,successful
+2026-06-10,img_002075,anon_0529,Corn,Leaf blight,0.98,successful
+2026-06-10,img_002076,anon_0441,Tomato,Powdery mildew,0.674,needs_review
+2026-06-10,img_002077,anon_0441,Potato,Nutrient deficiency,0.793,successful
+2026-06-10,img_002078,anon_0322,Corn,Nutrient deficiency,0.534,needs_review
+2026-06-10,img_002079,anon_0967,Pepper,Healthy,0.749,successful
+2026-06-10,img_002080,anon_0933,Potato,Powdery mildew,0.905,successful
+2026-06-10,img_002081,anon_1014,Cotton,Powdery mildew,0.871,successful
+2026-06-10,img_002082,anon_0878,Potato,Rust,0.937,successful
+2026-06-10,img_002083,anon_0878,Cotton,Rust,0.817,successful
+2026-06-10,img_002084,anon_1112,Grape,Powdery mildew,0.846,successful
+2026-06-10,img_002085,anon_1112,Pepper,Powdery mildew,0.809,successful
+2026-06-10,img_002086,anon_0426,Pepper,Pest damage,0.647,needs_review
+2026-06-10,img_002087,anon_0484,Tomato,Powdery mildew,0.816,successful
+2026-06-10,img_002088,anon_0803,Corn,Healthy,0.875,successful
+2026-06-10,img_002089,anon_0380,Potato,Healthy,0.875,successful
+2026-06-10,img_002090,anon_1237,Potato,Nutrient deficiency,0.653,needs_review
+2026-06-10,img_002091,anon_0259,Corn,Pest damage,0.607,needs_review
+2026-06-10,img_002092,anon_1032,Cotton,Powdery mildew,0.744,successful
+2026-06-10,img_002093,anon_0095,Grape,Healthy,0.957,successful
+2026-06-10,img_002094,anon_1208,Pepper,Nutrient deficiency,0.766,successful
+2026-06-10,img_002095,anon_0349,Grape,Leaf blight,0.786,successful
+2026-06-10,img_002096,anon_0215,Pepper,Nutrient deficiency,0.827,successful
+2026-06-10,img_002097,anon_0690,Tomato,Leaf blight,0.904,successful
+2026-06-10,img_002098,anon_0927,Pepper,Healthy,0.813,successful
+2026-06-10,img_002099,anon_0230,Potato,Powdery mildew,0.773,successful
+2026-06-10,img_002100,anon_0230,Corn,Powdery mildew,0.78,successful
+2026-06-10,img_002101,anon_0230,Grape,Pest damage,0.818,successful
+2026-06-10,img_002102,anon_0185,Grape,Leaf blight,0.72,successful
+2026-06-10,img_002103,anon_0044,Pepper,Healthy,0.947,successful
+2026-06-10,img_002104,anon_0502,Corn,Leaf blight,0.862,successful
+2026-06-10,img_002105,anon_0353,Cotton,Leaf blight,0.979,successful
+2026-06-10,img_002106,anon_0676,Grape,Pest damage,0.702,successful
+2026-06-10,img_002107,anon_0494,Tomato,Nutrient deficiency,0.739,successful
+2026-06-10,img_002108,anon_1191,Potato,Powdery mildew,0.561,needs_review
+2026-06-10,img_002109,anon_0533,Corn,Leaf blight,0.888,successful
+2026-06-10,img_002110,anon_0283,Tomato,Nutrient deficiency,0.862,successful
+2026-06-10,img_002111,anon_0004,Potato,Rust,0.732,needs_review
+2026-06-10,img_002112,anon_1226,Grape,Healthy,0.889,successful
+2026-06-10,img_002113,anon_0549,Grape,Nutrient deficiency,0.714,needs_review
+2026-06-10,img_002114,anon_0071,Corn,Powdery mildew,0.781,successful
+2026-06-10,img_002115,anon_0894,Cotton,Nutrient deficiency,0.81,successful
+2026-06-10,img_002116,anon_0549,Potato,Pest damage,0.852,successful
+2026-06-10,img_002117,anon_0037,Cotton,Pest damage,0.707,successful
+2026-06-10,img_002118,anon_0037,Tomato,Leaf blight,0.835,successful
+2026-06-10,img_002119,anon_0504,Potato,Nutrient deficiency,0.612,needs_review
+2026-06-10,img_002120,anon_0762,Cotton,Pest damage,0.747,needs_review
+2026-06-10,img_002121,anon_1106,Corn,Pest damage,0.88,successful
+2026-06-10,img_002122,anon_0099,Grape,Powdery mildew,0.887,successful
+2026-06-10,img_002123,anon_0579,Tomato,Healthy,0.756,successful
+2026-06-10,img_002124,anon_0433,Pepper,Powdery mildew,0.861,successful
+2026-06-11,img_002125,anon_0040,Cotton,Nutrient deficiency,0.701,successful
+2026-06-11,img_002126,anon_0296,Grape,Leaf blight,0.922,successful
+2026-06-11,img_002127,anon_0296,Grape,Leaf blight,0.758,successful
+2026-06-11,img_002128,anon_0637,Corn,Healthy,0.801,successful
+2026-06-11,img_002129,anon_0017,Cotton,Powdery mildew,0.899,successful
+2026-06-11,img_002130,anon_0908,Potato,Rust,0.707,successful
+2026-06-11,img_002131,anon_0836,Pepper,Powdery mildew,0.871,successful
+2026-06-11,img_002132,anon_0964,Cotton,Powdery mildew,0.765,successful
+2026-06-11,img_002133,anon_0710,Pepper,Powdery mildew,0.716,successful
+2026-06-11,img_002134,anon_0325,Pepper,Nutrient deficiency,0.531,needs_review
+2026-06-11,img_002135,anon_0768,Cotton,Pest damage,0.672,needs_review
+2026-06-11,img_002136,anon_1095,Cotton,Healthy,0.953,successful
+2026-06-11,img_002137,anon_1183,Potato,Nutrient deficiency,0.729,successful
+2026-06-11,img_002138,anon_1104,Potato,Powdery mildew,0.57,needs_review
+2026-06-11,img_002139,anon_1104,Potato,Nutrient deficiency,0.846,successful
+2026-06-11,img_002140,anon_0714,Cotton,Leaf blight,0.854,successful
+2026-06-11,img_002141,anon_1232,Potato,Healthy,0.923,successful
+2026-06-11,img_002142,anon_0462,Potato,Leaf blight,0.653,needs_review
+2026-06-11,img_002143,anon_1057,Grape,Nutrient deficiency,0.74,needs_review
+2026-06-11,img_002144,anon_0546,Grape,Powdery mildew,0.755,successful
+2026-06-11,img_002145,anon_0714,Corn,Healthy,0.676,needs_review
+2026-06-11,img_002146,anon_1013,Potato,Rust,0.908,needs_review
+2026-06-11,img_002147,anon_1143,Corn,Pest damage,0.98,successful
+2026-06-11,img_002148,anon_0104,Grape,Powdery mildew,0.732,successful
+2026-06-11,img_002149,anon_0630,Pepper,Powdery mildew,0.632,needs_review
+2026-06-11,img_002150,anon_0324,Potato,Pest damage,0.864,successful
+2026-06-11,img_002151,anon_0251,Tomato,Powdery mildew,0.691,needs_review
+2026-06-11,img_002152,anon_0251,Potato,Powdery mildew,0.867,successful
+2026-06-11,img_002153,anon_0029,Corn,Nutrient deficiency,0.631,needs_review
+2026-06-11,img_002154,anon_0968,Potato,Pest damage,0.692,needs_review
+2026-06-11,img_002155,anon_1212,Cotton,Healthy,0.898,successful
+2026-06-11,img_002156,anon_0937,Corn,Rust,0.804,successful
+2026-06-11,img_002157,anon_0494,Potato,Pest damage,0.656,needs_review
+2026-06-11,img_002158,anon_0041,Pepper,Pest damage,0.644,needs_review
+2026-06-11,img_002159,anon_0206,Corn,Nutrient deficiency,0.86,successful
+2026-06-11,img_002160,anon_0614,Cotton,Powdery mildew,0.812,successful
+2026-06-11,img_002161,anon_0782,Cotton,Nutrient deficiency,0.837,successful
+2026-06-11,img_002162,anon_0630,Pepper,Healthy,0.727,successful
+2026-06-11,img_002163,anon_0831,Corn,Nutrient deficiency,0.69,needs_review
+2026-06-11,img_002164,anon_0848,Potato,Pest damage,0.594,needs_review
+2026-06-11,img_002165,anon_1031,Tomato,Pest damage,0.559,needs_review
+2026-06-11,img_002166,anon_0971,Pepper,Healthy,0.98,successful
+2026-06-11,img_002167,anon_1235,Grape,Pest damage,0.811,successful
+2026-06-11,img_002168,anon_0755,Corn,Leaf blight,0.777,successful
+2026-06-11,img_002169,anon_0084,Cotton,Healthy,0.766,successful
+2026-06-11,img_002170,anon_0084,Potato,Rust,0.717,successful
+2026-06-11,img_002171,anon_0755,Cotton,Pest damage,0.778,successful
+2026-06-11,img_002172,anon_0783,Tomato,Powdery mildew,0.759,needs_review
+2026-06-11,img_002173,anon_0196,Cotton,Nutrient deficiency,0.833,successful
+2026-06-11,img_002174,anon_0523,Grape,Pest damage,0.717,successful
+2026-06-11,img_002175,anon_0921,Pepper,Rust,0.853,successful
+2026-06-11,img_002176,anon_0184,Cotton,Rust,0.617,needs_review
+2026-06-11,img_002177,anon_0649,Potato,Rust,0.847,successful
+2026-06-11,img_002178,anon_0649,Tomato,Nutrient deficiency,0.831,successful
+2026-06-11,img_002179,anon_0599,Cotton,Healthy,0.98,successful
+2026-06-11,img_002180,anon_0262,Grape,Healthy,0.856,successful
+2026-06-11,img_002181,anon_0922,Pepper,Nutrient deficiency,0.691,needs_review
+2026-06-11,img_002182,anon_0904,Potato,Healthy,0.887,successful
+2026-06-11,img_002183,anon_0971,Corn,Healthy,0.753,successful
+2026-06-11,img_002184,anon_0213,Corn,Rust,0.842,successful
+2026-06-11,img_002185,anon_0316,Cotton,Rust,0.819,successful
+2026-06-11,img_002186,anon_1245,Cotton,Powdery mildew,0.915,successful
+2026-06-11,img_002187,anon_1245,Grape,Nutrient deficiency,0.785,successful
+2026-06-11,img_002188,anon_0592,Cotton,Nutrient deficiency,0.56,needs_review
+2026-06-11,img_002189,anon_0083,Potato,Healthy,0.733,successful
+2026-06-11,img_002190,anon_0726,Potato,Healthy,0.773,successful
+2026-06-11,img_002191,anon_0820,Potato,Rust,0.702,successful
+2026-06-11,img_002192,anon_0494,Corn,Nutrient deficiency,0.949,needs_review
+2026-06-11,img_002193,anon_0965,Pepper,Leaf blight,0.784,successful
+2026-06-11,img_002194,anon_0083,Corn,Nutrient deficiency,0.529,needs_review
+2026-06-11,img_002195,anon_1205,Grape,Powdery mildew,0.825,successful
+2026-06-11,img_002196,anon_0043,Potato,Powdery mildew,0.856,successful
+2026-06-11,img_002197,anon_0384,Potato,Nutrient deficiency,0.733,successful
+2026-06-11,img_002198,anon_1166,Corn,Rust,0.662,needs_review
+2026-06-11,img_002199,anon_1035,Grape,Rust,0.7,successful
+2026-06-11,img_002200,anon_0340,Tomato,Rust,0.786,successful
+2026-06-11,img_002201,anon_0397,Pepper,Pest damage,0.808,successful
+2026-06-11,img_002202,anon_1161,Grape,Healthy,0.971,successful
+2026-06-11,img_002203,anon_1168,Corn,Powdery mildew,0.69,needs_review
+2026-06-11,img_002204,anon_0395,Potato,Leaf blight,0.929,successful
+2026-06-11,img_002205,anon_0453,Potato,Powdery mildew,0.786,successful
+2026-06-11,img_002206,anon_1057,Pepper,Powdery mildew,0.881,successful
+2026-06-11,img_002207,anon_1004,Pepper,Leaf blight,0.948,successful
+2026-06-11,img_002208,anon_0252,Cotton,Rust,0.96,successful
+2026-06-11,img_002209,anon_0080,Cotton,Pest damage,0.647,needs_review
+2026-06-11,img_002210,anon_0106,Cotton,Pest damage,0.673,needs_review
+2026-06-11,img_002211,anon_0901,Tomato,Pest damage,0.943,successful
+2026-06-11,img_002212,anon_0208,Grape,Rust,0.675,needs_review
+2026-06-11,img_002213,anon_0297,Potato,Rust,0.592,needs_review
+2026-06-11,img_002214,anon_1159,Cotton,Rust,0.829,successful
+2026-06-11,img_002215,anon_0488,Pepper,Rust,0.673,needs_review
+2026-06-12,img_002216,anon_0824,Tomato,Pest damage,0.761,successful
+2026-06-12,img_002217,anon_0882,Cotton,Nutrient deficiency,0.79,successful
+2026-06-12,img_002218,anon_1058,Grape,Powdery mildew,0.914,successful
+2026-06-12,img_002219,anon_0283,Corn,Healthy,0.75,needs_review
+2026-06-12,img_002220,anon_0063,Potato,Healthy,0.922,needs_review
+2026-06-12,img_002221,anon_0095,Corn,Pest damage,0.779,successful
+2026-06-12,img_002222,anon_0624,Cotton,Leaf blight,0.697,needs_review
+2026-06-12,img_002223,anon_0455,Corn,Leaf blight,0.926,successful
+2026-06-12,img_002224,anon_1080,Cotton,Nutrient deficiency,0.865,successful
+2026-06-12,img_002225,anon_0434,Potato,Powdery mildew,0.803,successful
+2026-06-12,img_002226,anon_0217,Potato,Nutrient deficiency,0.773,needs_review
+2026-06-12,img_002227,anon_1171,Cotton,Powdery mildew,0.801,successful
+2026-06-12,img_002228,anon_0547,Potato,Healthy,0.854,successful
+2026-06-12,img_002229,anon_0122,Pepper,Leaf blight,0.749,successful
+2026-06-12,img_002230,anon_0530,Cotton,Powdery mildew,0.761,successful
+2026-06-12,img_002231,anon_0683,Tomato,Rust,0.668,needs_review
+2026-06-12,img_002232,anon_0875,Grape,Leaf blight,0.601,needs_review
+2026-06-12,img_002233,anon_0136,Pepper,Leaf blight,0.693,needs_review
+2026-06-12,img_002234,anon_0917,Pepper,Rust,0.642,needs_review
+2026-06-12,img_002235,anon_0889,Tomato,Pest damage,0.675,needs_review
+2026-06-12,img_002236,anon_1236,Pepper,Pest damage,0.578,needs_review
+2026-06-12,img_002237,anon_0796,Potato,Rust,0.775,successful
+2026-06-12,img_002238,anon_0073,Cotton,Rust,0.821,successful
+2026-06-12,img_002239,anon_0565,Corn,Powdery mildew,0.813,successful
+2026-06-12,img_002240,anon_0270,Tomato,Nutrient deficiency,0.857,successful
+2026-06-12,img_002241,anon_0270,Potato,Powdery mildew,0.727,successful
+2026-06-12,img_002242,anon_0884,Potato,Rust,0.781,successful
+2026-06-12,img_002243,anon_0755,Grape,Powdery mildew,0.837,successful
+2026-06-12,img_002244,anon_0959,Pepper,Rust,0.694,needs_review
+2026-06-12,img_002245,anon_0983,Grape,Powdery mildew,0.753,successful
+2026-06-12,img_002246,anon_0460,Potato,Healthy,0.903,successful
+2026-06-12,img_002247,anon_0870,Potato,Powdery mildew,0.844,successful
+2026-06-12,img_002248,anon_0907,Pepper,Leaf blight,0.89,needs_review
+2026-06-12,img_002249,anon_0227,Tomato,Pest damage,0.745,successful
+2026-06-12,img_002250,anon_0590,Corn,Rust,0.827,successful
+2026-06-12,img_002251,anon_0101,Potato,Healthy,0.79,successful
+2026-06-12,img_002252,anon_0442,Potato,Healthy,0.868,successful
+2026-06-12,img_002253,anon_0144,Corn,Rust,0.781,successful
+2026-06-12,img_002254,anon_1009,Pepper,Powdery mildew,0.665,needs_review
+2026-06-12,img_002255,anon_0398,Potato,Powdery mildew,0.802,successful
+2026-06-12,img_002256,anon_0437,Tomato,Pest damage,0.888,successful
+2026-06-12,img_002257,anon_0312,Cotton,Healthy,0.764,successful
+2026-06-12,img_002258,anon_0225,Tomato,Healthy,0.98,successful
+2026-06-12,img_002259,anon_0668,Tomato,Rust,0.899,successful
+2026-06-12,img_002260,anon_0238,Potato,Powdery mildew,0.778,successful
+2026-06-12,img_002261,anon_0914,Corn,Healthy,0.98,successful
+2026-06-12,img_002262,anon_0355,Potato,Nutrient deficiency,0.784,successful
+2026-06-12,img_002263,anon_0332,Grape,Rust,0.691,needs_review
+2026-06-12,img_002264,anon_0459,Grape,Healthy,0.973,successful
+2026-06-12,img_002265,anon_0384,Cotton,Rust,0.707,successful
+2026-06-12,img_002266,anon_0913,Corn,Leaf blight,0.88,successful
+2026-06-12,img_002267,anon_0317,Pepper,Pest damage,0.645,needs_review
+2026-06-12,img_002268,anon_1120,Corn,Healthy,0.781,successful
+2026-06-12,img_002269,anon_0991,Corn,Nutrient deficiency,0.652,needs_review
+2026-06-12,img_002270,anon_0517,Cotton,Healthy,0.98,successful
+2026-06-12,img_002271,anon_0224,Corn,Healthy,0.828,successful
+2026-06-12,img_002272,anon_1164,Grape,Healthy,0.916,successful
+2026-06-12,img_002273,anon_0393,Pepper,Leaf blight,0.89,successful
+2026-06-12,img_002274,anon_0493,Corn,Powdery mildew,0.98,successful
+2026-06-12,img_002275,anon_0515,Cotton,Powdery mildew,0.901,successful
+2026-06-12,img_002276,anon_1035,Grape,Nutrient deficiency,0.719,needs_review
+2026-06-12,img_002277,anon_0653,Corn,Healthy,0.7,needs_review
+2026-06-12,img_002278,anon_0360,Pepper,Rust,0.722,successful
+2026-06-12,img_002279,anon_0219,Tomato,Leaf blight,0.723,successful
+2026-06-12,img_002280,anon_0219,Grape,Nutrient deficiency,0.767,needs_review
+2026-06-12,img_002281,anon_0875,Corn,Powdery mildew,0.765,successful
+2026-06-12,img_002282,anon_0420,Pepper,Rust,0.896,successful
+2026-06-12,img_002283,anon_1001,Potato,Pest damage,0.634,needs_review
+2026-06-12,img_002284,anon_0422,Potato,Nutrient deficiency,0.878,successful
+2026-06-12,img_002285,anon_0554,Corn,Nutrient deficiency,0.493,needs_review
+2026-06-12,img_002286,anon_0618,Pepper,Leaf blight,0.7,successful
+2026-06-12,img_002287,anon_0154,Potato,Leaf blight,0.817,successful
+2026-06-12,img_002288,anon_0478,Pepper,Rust,0.866,successful
+2026-06-12,img_002289,anon_1025,Corn,Rust,0.713,successful
+2026-06-12,img_002290,anon_0058,Potato,Healthy,0.766,successful
+2026-06-13,img_002291,anon_0026,Cotton,Leaf blight,0.613,needs_review
+2026-06-13,img_002292,anon_0287,Potato,Healthy,0.98,successful
+2026-06-13,img_002293,anon_0287,Grape,Powdery mildew,0.73,successful
+2026-06-13,img_002294,anon_0669,Potato,Nutrient deficiency,0.64,needs_review
+2026-06-13,img_002295,anon_0231,Cotton,Healthy,0.781,needs_review
+2026-06-13,img_002296,anon_0608,Cotton,Rust,0.797,successful
+2026-06-13,img_002297,anon_0321,Pepper,Leaf blight,0.98,successful
+2026-06-13,img_002298,anon_1149,Corn,Powdery mildew,0.894,successful
+2026-06-13,img_002299,anon_0973,Grape,Powdery mildew,0.735,successful
+2026-06-13,img_002300,anon_0446,Cotton,Powdery mildew,0.855,successful
+2026-06-13,img_002301,anon_0446,Corn,Rust,0.692,needs_review
+2026-06-13,img_002302,anon_0020,Tomato,Healthy,0.824,needs_review
+2026-06-13,img_002303,anon_0133,Corn,Pest damage,0.712,successful
+2026-06-13,img_002304,anon_1155,Cotton,Leaf blight,0.692,needs_review
+2026-06-13,img_002305,anon_0043,Corn,Rust,0.845,successful
+2026-06-13,img_002306,anon_0135,Potato,Powdery mildew,0.882,successful
+2026-06-13,img_002307,anon_0191,Corn,Powdery mildew,0.98,successful
+2026-06-13,img_002308,anon_0165,Tomato,Powdery mildew,0.91,successful
+2026-06-13,img_002309,anon_0945,Cotton,Nutrient deficiency,0.849,successful
+2026-06-13,img_002310,anon_1168,Corn,Nutrient deficiency,0.644,needs_review
+2026-06-13,img_002311,anon_1042,Corn,Leaf blight,0.682,needs_review
+2026-06-13,img_002312,anon_0317,Cotton,Healthy,0.98,successful
+2026-06-13,img_002313,anon_0281,Cotton,Pest damage,0.693,needs_review
+2026-06-13,img_002314,anon_1103,Cotton,Healthy,0.96,successful
+2026-06-13,img_002315,anon_0431,Grape,Powdery mildew,0.895,successful
+2026-06-13,img_002316,anon_0609,Corn,Powdery mildew,0.886,successful
+2026-06-13,img_002317,anon_0446,Cotton,Healthy,0.788,successful
+2026-06-13,img_002318,anon_0651,Pepper,Nutrient deficiency,0.76,successful
+2026-06-13,img_002319,anon_0366,Potato,Leaf blight,0.804,successful
+2026-06-13,img_002320,anon_1158,Grape,Pest damage,0.779,successful
+2026-06-13,img_002321,anon_1158,Cotton,Nutrient deficiency,0.779,successful
+2026-06-13,img_002322,anon_1119,Cotton,Pest damage,0.634,needs_review
+2026-06-13,img_002323,anon_0082,Pepper,Healthy,0.98,needs_review
+2026-06-13,img_002324,anon_0802,Grape,Powdery mildew,0.911,successful
+2026-06-13,img_002325,anon_0028,Tomato,Powdery mildew,0.768,successful
+2026-06-13,img_002326,anon_0206,Potato,Leaf blight,0.842,successful
+2026-06-13,img_002327,anon_0768,Cotton,Powdery mildew,0.773,successful
+2026-06-13,img_002328,anon_0680,Pepper,Healthy,0.931,successful
+2026-06-13,img_002329,anon_0999,Potato,Healthy,0.891,successful
+2026-06-13,img_002330,anon_0200,Tomato,Rust,0.697,needs_review
+2026-06-13,img_002331,anon_0763,Pepper,Leaf blight,0.922,successful
+2026-06-13,img_002332,anon_0332,Grape,Powdery mildew,0.779,successful
+2026-06-13,img_002333,anon_1141,Pepper,Nutrient deficiency,0.55,needs_review
+2026-06-13,img_002334,anon_1132,Potato,Powdery mildew,0.759,successful
+2026-06-13,img_002335,anon_0915,Grape,Pest damage,0.73,successful
+2026-06-13,img_002336,anon_0335,Tomato,Healthy,0.933,successful
+2026-06-13,img_002337,anon_0880,Corn,Leaf blight,0.598,needs_review
+2026-06-13,img_002338,anon_0848,Cotton,Leaf blight,0.758,successful
+2026-06-13,img_002339,anon_0435,Tomato,Nutrient deficiency,0.685,needs_review
+2026-06-13,img_002340,anon_0501,Grape,Powdery mildew,0.842,successful
+2026-06-13,img_002341,anon_1115,Pepper,Powdery mildew,0.784,successful
+2026-06-13,img_002342,anon_0095,Pepper,Powdery mildew,0.783,successful
+2026-06-13,img_002343,anon_1129,Potato,Rust,0.938,successful
+2026-06-13,img_002344,anon_1016,Cotton,Nutrient deficiency,0.62,needs_review
+2026-06-13,img_002345,anon_0694,Tomato,Healthy,0.902,successful
+2026-06-13,img_002346,anon_0667,Pepper,Nutrient deficiency,0.749,successful
+2026-06-13,img_002347,anon_0234,Cotton,Rust,0.683,needs_review
+2026-06-13,img_002348,anon_0424,Tomato,Pest damage,0.662,needs_review
+2026-06-13,img_002349,anon_1210,Tomato,Nutrient deficiency,0.792,successful
+2026-06-13,img_002350,anon_1109,Pepper,Powdery mildew,0.693,needs_review
+2026-06-14,img_002351,anon_0820,Pepper,Healthy,0.937,successful
+2026-06-14,img_002352,anon_0706,Grape,Rust,0.826,successful
+2026-06-14,img_002353,anon_0360,Grape,Powdery mildew,0.793,successful
+2026-06-14,img_002354,anon_1101,Grape,Nutrient deficiency,0.734,successful
+2026-06-14,img_002355,anon_1219,Tomato,Powdery mildew,0.851,needs_review
+2026-06-14,img_002356,anon_0731,Pepper,Pest damage,0.639,needs_review
+2026-06-14,img_002357,anon_0579,Pepper,Powdery mildew,0.688,needs_review
+2026-06-14,img_002358,anon_0181,Tomato,Healthy,0.865,successful
+2026-06-14,img_002359,anon_0196,Grape,Pest damage,0.58,needs_review
+2026-06-14,img_002360,anon_1048,Potato,Rust,0.85,successful
+2026-06-14,img_002361,anon_0882,Potato,Leaf blight,0.941,needs_review
+2026-06-14,img_002362,anon_0574,Cotton,Pest damage,0.828,successful
+2026-06-14,img_002363,anon_0306,Pepper,Nutrient deficiency,0.807,successful
+2026-06-14,img_002364,anon_0517,Corn,Rust,0.683,needs_review
+2026-06-14,img_002365,anon_0342,Tomato,Nutrient deficiency,0.752,successful
+2026-06-14,img_002366,anon_1222,Tomato,Leaf blight,0.876,successful
+2026-06-14,img_002367,anon_1089,Pepper,Healthy,0.609,needs_review
+2026-06-14,img_002368,anon_0333,Tomato,Pest damage,0.778,successful
+2026-06-14,img_002369,anon_0620,Cotton,Nutrient deficiency,0.885,needs_review
+2026-06-14,img_002370,anon_0386,Potato,Leaf blight,0.833,successful
+2026-06-14,img_002371,anon_0339,Potato,Pest damage,0.774,successful
+2026-06-14,img_002372,anon_0610,Potato,Healthy,0.763,successful
+2026-06-14,img_002373,anon_0544,Pepper,Rust,0.727,successful
+2026-06-14,img_002374,anon_0481,Tomato,Healthy,0.918,successful
+2026-06-14,img_002375,anon_0609,Grape,Powdery mildew,0.749,successful
+2026-06-14,img_002376,anon_0352,Corn,Leaf blight,0.768,successful
+2026-06-14,img_002377,anon_1201,Cotton,Leaf blight,0.924,needs_review
+2026-06-14,img_002378,anon_1201,Corn,Rust,0.832,successful
+2026-06-14,img_002379,anon_0619,Grape,Healthy,0.737,successful
+2026-06-14,img_002380,anon_0848,Grape,Nutrient deficiency,0.98,successful
+2026-06-14,img_002381,anon_0695,Tomato,Nutrient deficiency,0.689,needs_review
+2026-06-14,img_002382,anon_0544,Tomato,Leaf blight,0.704,successful
+2026-06-14,img_002383,anon_0595,Tomato,Healthy,0.834,successful
+2026-06-14,img_002384,anon_1042,Potato,Pest damage,0.766,successful
+2026-06-14,img_002385,anon_0311,Cotton,Nutrient deficiency,0.761,successful
+2026-06-14,img_002386,anon_0617,Tomato,Nutrient deficiency,0.843,successful
+2026-06-14,img_002387,anon_0238,Tomato,Healthy,0.857,successful
+2026-06-14,img_002388,anon_0238,Potato,Powdery mildew,0.938,successful
+2026-06-14,img_002389,anon_0810,Tomato,Pest damage,0.739,needs_review
+2026-06-14,img_002390,anon_0810,Cotton,Nutrient deficiency,0.693,needs_review
+2026-06-14,img_002391,anon_0863,Cotton,Healthy,0.832,successful
+2026-06-14,img_002392,anon_0817,Corn,Healthy,0.98,successful
+2026-06-14,img_002393,anon_1073,Corn,Nutrient deficiency,0.734,successful
+2026-06-14,img_002394,anon_0058,Grape,Powdery mildew,0.79,successful
+2026-06-14,img_002395,anon_0010,Tomato,Powdery mildew,0.76,successful
+2026-06-14,img_002396,anon_0579,Cotton,Nutrient deficiency,0.767,successful
+2026-06-14,img_002397,anon_0449,Grape,Powdery mildew,0.891,successful
+2026-06-14,img_002398,anon_0105,Cotton,Healthy,0.879,successful
+2026-06-14,img_002399,anon_0760,Grape,Healthy,0.909,successful
+2026-06-14,img_002400,anon_0633,Pepper,Healthy,0.918,successful
+2026-06-14,img_002401,anon_0022,Pepper,Nutrient deficiency,0.88,successful
+2026-06-14,img_002402,anon_0276,Tomato,Leaf blight,0.638,needs_review
+2026-06-14,img_002403,anon_0065,Grape,Pest damage,0.756,successful
+2026-06-14,img_002404,anon_0053,Grape,Leaf blight,0.749,successful
+2026-06-14,img_002405,anon_0251,Pepper,Nutrient deficiency,0.689,needs_review
+2026-06-14,img_002406,anon_0625,Corn,Leaf blight,0.713,successful
+2026-06-14,img_002407,anon_1188,Cotton,Powdery mildew,0.728,successful
+2026-06-14,img_002408,anon_0681,Pepper,Nutrient deficiency,0.752,successful
+2026-06-14,img_002409,anon_0884,Potato,Rust,0.767,successful
+2026-06-14,img_002410,anon_0791,Cotton,Pest damage,0.822,successful
+2026-06-14,img_002411,anon_0389,Corn,Leaf blight,0.838,successful
+2026-06-14,img_002412,anon_0883,Grape,Healthy,0.809,successful
+2026-06-14,img_002413,anon_0906,Potato,Powdery mildew,0.814,needs_review
+2026-06-14,img_002414,anon_0900,Cotton,Leaf blight,0.863,successful
+2026-06-14,img_002415,anon_1127,Potato,Rust,0.845,successful
+2026-06-14,img_002416,anon_0477,Corn,Pest damage,0.752,successful
+2026-06-14,img_002417,anon_1119,Cotton,Powdery mildew,0.78,successful
+2026-06-14,img_002418,anon_1195,Pepper,Powdery mildew,0.812,successful
+2026-06-14,img_002419,anon_1180,Corn,Nutrient deficiency,0.713,successful
+2026-06-14,img_002420,anon_1114,Tomato,Leaf blight,0.829,successful
+2026-06-14,img_002421,anon_0697,Grape,Rust,0.627,needs_review
+2026-06-14,img_002422,anon_0323,Corn,Leaf blight,0.829,successful
+2026-06-15,img_002423,anon_0432,Potato,Healthy,0.897,successful
+2026-06-15,img_002424,anon_0626,Grape,Pest damage,0.694,needs_review
+2026-06-15,img_002425,anon_0657,Cotton,Healthy,0.852,successful
+2026-06-15,img_002426,anon_0788,Pepper,Rust,0.655,needs_review
+2026-06-15,img_002427,anon_0863,Corn,Pest damage,0.624,needs_review
+2026-06-15,img_002428,anon_0958,Cotton,Nutrient deficiency,0.876,needs_review
+2026-06-15,img_002429,anon_0737,Grape,Nutrient deficiency,0.594,needs_review
+2026-06-15,img_002430,anon_0287,Cotton,Leaf blight,0.749,successful
+2026-06-15,img_002431,anon_0316,Tomato,Rust,0.72,successful
+2026-06-15,img_002432,anon_1179,Grape,Pest damage,0.666,needs_review
+2026-06-15,img_002433,anon_0789,Grape,Leaf blight,0.773,successful
+2026-06-15,img_002434,anon_0365,Tomato,Pest damage,0.739,successful
+2026-06-15,img_002435,anon_0526,Pepper,Healthy,0.776,successful
+2026-06-15,img_002436,anon_0674,Pepper,Nutrient deficiency,0.806,successful
+2026-06-15,img_002437,anon_0627,Grape,Healthy,0.859,successful
+2026-06-15,img_002438,anon_0619,Grape,Nutrient deficiency,0.889,successful
+2026-06-15,img_002439,anon_0619,Pepper,Leaf blight,0.812,needs_review
+2026-06-15,img_002440,anon_0378,Pepper,Healthy,0.883,successful
+2026-06-15,img_002441,anon_0129,Corn,Leaf blight,0.667,needs_review
+2026-06-15,img_002442,anon_0129,Potato,Powdery mildew,0.748,successful
+2026-06-15,img_002443,anon_0758,Potato,Leaf blight,0.778,successful
+2026-06-15,img_002444,anon_0325,Grape,Pest damage,0.666,needs_review
+2026-06-15,img_002445,anon_0498,Cotton,Leaf blight,0.713,successful
+2026-06-15,img_002446,anon_0254,Cotton,Healthy,0.69,needs_review
+2026-06-15,img_002447,anon_0756,Corn,Healthy,0.815,successful
+2026-06-15,img_002448,anon_1081,Potato,Healthy,0.874,successful
+2026-06-15,img_002449,anon_0717,Tomato,Pest damage,0.804,successful
+2026-06-15,img_002450,anon_0085,Corn,Healthy,0.949,successful
+2026-06-15,img_002451,anon_1176,Corn,Nutrient deficiency,0.689,needs_review
+2026-06-15,img_002452,anon_0902,Tomato,Pest damage,0.581,needs_review
+2026-06-15,img_002453,anon_1179,Grape,Nutrient deficiency,0.66,needs_review
+2026-06-15,img_002454,anon_0689,Potato,Nutrient deficiency,0.72,successful
+2026-06-15,img_002455,anon_0839,Potato,Powdery mildew,0.589,needs_review
+2026-06-15,img_002456,anon_1031,Cotton,Rust,0.932,successful
+2026-06-15,img_002457,anon_0662,Pepper,Rust,0.834,successful
+2026-06-15,img_002458,anon_0635,Cotton,Leaf blight,0.707,successful
+2026-06-15,img_002459,anon_0034,Grape,Pest damage,0.691,needs_review
+2026-06-15,img_002460,anon_1229,Corn,Pest damage,0.797,successful
+2026-06-15,img_002461,anon_0820,Cotton,Nutrient deficiency,0.795,successful
+2026-06-15,img_002462,anon_0559,Cotton,Rust,0.709,successful
+2026-06-15,img_002463,anon_1168,Grape,Nutrient deficiency,0.66,needs_review
+2026-06-15,img_002464,anon_0559,Cotton,Rust,0.787,successful
+2026-06-15,img_002465,anon_0355,Grape,Pest damage,0.726,successful
+2026-06-15,img_002466,anon_1050,Cotton,Pest damage,0.73,successful
+2026-06-15,img_002467,anon_0264,Cotton,Pest damage,0.67,needs_review
+2026-06-15,img_002468,anon_0186,Cotton,Healthy,0.783,successful
+2026-06-15,img_002469,anon_0637,Cotton,Nutrient deficiency,0.608,needs_review
+2026-06-15,img_002470,anon_0821,Pepper,Powdery mildew,0.852,successful
+2026-06-15,img_002471,anon_0436,Pepper,Leaf blight,0.682,needs_review
+2026-06-15,img_002472,anon_0121,Tomato,Rust,0.819,successful
+2026-06-15,img_002473,anon_0200,Cotton,Leaf blight,0.856,successful
+2026-06-15,img_002474,anon_0010,Cotton,Healthy,0.924,successful
+2026-06-15,img_002475,anon_0590,Pepper,Nutrient deficiency,0.806,successful
+2026-06-15,img_002476,anon_0809,Pepper,Healthy,0.98,successful
+2026-06-15,img_002477,anon_0870,Tomato,Healthy,0.876,needs_review
+2026-06-15,img_002478,anon_0752,Corn,Pest damage,0.783,successful
+2026-06-15,img_002479,anon_0977,Potato,Leaf blight,0.752,successful
+2026-06-15,img_002480,anon_1170,Cotton,Healthy,0.786,successful
+2026-06-15,img_002481,anon_0519,Grape,Healthy,0.933,successful
+2026-06-15,img_002482,anon_0237,Grape,Leaf blight,0.852,successful
+2026-06-15,img_002483,anon_0197,Cotton,Pest damage,0.722,successful
+2026-06-15,img_002484,anon_1011,Tomato,Nutrient deficiency,0.727,needs_review
+2026-06-15,img_002485,anon_1011,Tomato,Rust,0.693,needs_review
+2026-06-15,img_002486,anon_0694,Cotton,Leaf blight,0.714,successful
+2026-06-15,img_002487,anon_0020,Cotton,Pest damage,0.602,needs_review
+2026-06-15,img_002488,anon_1003,Corn,Leaf blight,0.897,successful
+2026-06-15,img_002489,anon_0675,Corn,Rust,0.825,successful
+2026-06-15,img_002490,anon_0675,Tomato,Healthy,0.98,successful
+2026-06-15,img_002491,anon_1234,Grape,Pest damage,0.622,needs_review
+2026-06-15,img_002492,anon_0428,Potato,Leaf blight,0.866,needs_review
+2026-06-15,img_002493,anon_0869,Tomato,Rust,0.668,needs_review
+2026-06-15,img_002494,anon_1071,Cotton,Healthy,0.76,successful
+2026-06-15,img_002495,anon_0473,Corn,Healthy,0.845,successful
+2026-06-15,img_002496,anon_0870,Corn,Nutrient deficiency,0.871,successful
+2026-06-15,img_002497,anon_1227,Corn,Nutrient deficiency,0.624,needs_review
+2026-06-15,img_002498,anon_0547,Corn,Healthy,0.826,successful
+2026-06-15,img_002499,anon_0184,Potato,Pest damage,0.766,successful
+2026-06-15,img_002500,anon_0833,Grape,Powdery mildew,0.846,successful
+2026-06-15,img_002501,anon_0901,Potato,Rust,0.844,successful
+2026-06-15,img_002502,anon_0749,Cotton,Healthy,0.784,successful
+2026-06-15,img_002503,anon_0275,Tomato,Powdery mildew,0.718,successful
+2026-06-15,img_002504,anon_0275,Pepper,Leaf blight,0.754,successful
